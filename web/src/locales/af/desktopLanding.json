@@ -4,10 +4,28 @@
   "messenger": "Boodskapper",
   "messengerKinds": "Gereedskap soos Slack · Microsoft Teams · Discord",
   "building": "In aanbou",
-  "messengerBuilding": "Die boodskapper word gebou. Sodra dit gereed is, open dit hier.",
+  "messengerBuilding": "Die boodskapper word gebou.",
+  "messengerSoon": "Binnekort",
   "opening": "Besig om in jou blaaier oop te maak…",
   "opened": "In jou blaaier oopgemaak.",
   "openFailed": "Kon dit nie in jou blaaier oopmaak nie. Druk weer.",
+  "openAsApp": "Open as 'n app",
+  "openInBrowser": "Open in die blaaier",
+  "openingApp": "Besig om as 'n app oop te maak…",
+  "openedInstalled": "In die geïnstalleerde app oopgemaak.",
+  "openedWindow": "As 'n app oopgemaak.",
+  "openAppFailed": "Kon dit nie oopmaak nie. Druk weer.",
+  "pagesWindow": {
+    "title": "Bladsye as 'n app oopmaak",
+    "help": "Bladsye, kennisgewings en skakels open in 'n venster wat alleen aan Leafen behoort, sonder oortjies of adresbalk — die app wat Chrome of Edge geïnstalleer het, of sy app-venster — eerder as in 'n blaaier-oortjie.",
+    "noAppBrowser": "Daar is geen Chrome of Edge op hierdie Mac om bladsye as 'n app oop te maak nie, so hulle open in jou blaaier. In Safari kan jy met Lêer › Voeg by Dock… 'n app daarvan maak."
+  },
+  "installOffer": {
+    "title": "Installeer Leafen as 'n app",
+    "detailMac": "Ná installasie kry dit sy eie ikoon in die Dock en in ⌘Tab, en die bureaublad-app maak bladsye daarin oop.",
+    "detailWindows": "Ná installasie kry dit sy eie ikoon op die taakbalk en in die Start-kieslys, en die bureaublad-app maak bladsye daarin oop.",
+    "install": "Installeer"
+  },
   "serverTitle": "Server",
   "server": {
     "updateWaits": "’n Nuwer weergawe is gereed"

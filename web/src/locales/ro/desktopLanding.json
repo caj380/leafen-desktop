@@ -4,10 +4,28 @@
   "messenger": "Mesager",
   "messengerKinds": "Instrumente ca Slack · Microsoft Teams · Discord",
   "building": "În construcție",
-  "messengerBuilding": "Mesagerul este în construcție. Când va fi gata, se va deschide aici.",
+  "messengerBuilding": "Mesagerul este în construcție.",
+  "messengerSoon": "În curând",
   "opening": "Se deschide în browserul tău…",
   "opened": "S-a deschis în browserul tău.",
   "openFailed": "Nu s-a putut deschide în browserul tău. Apasă din nou.",
+  "openAsApp": "Deschide ca aplicație",
+  "openInBrowser": "Deschide în browser",
+  "openingApp": "Se deschide ca aplicație…",
+  "openedInstalled": "Deschis în aplicația instalată.",
+  "openedWindow": "Deschis ca aplicație.",
+  "openAppFailed": "Nu l-am putut deschide. Apasă din nou.",
+  "pagesWindow": {
+    "title": "Deschiderea paginilor ca aplicație",
+    "help": "Paginile, notificările și linkurile se deschid într-o fereastră numai a Leafen, fără file și fără bară de adrese — aplicația instalată de Chrome sau Edge, sau fereastra ei — în loc de o filă de browser.",
+    "noAppBrowser": "Pe acest Mac nu există Chrome sau Edge ca să deschizi paginile ca aplicație, așa că se deschid în browser. În Safari, Fișier › Adaugă în Dock… le transformă în aplicație."
+  },
+  "installOffer": {
+    "title": "Instalează Leafen ca aplicație",
+    "detailMac": "După instalare, are propria pictogramă în Dock și în ⌘Tab, iar aplicația desktop deschide paginile în ea.",
+    "detailWindows": "După instalare, are propria pictogramă pe bara de activități și în meniul Start, iar aplicația desktop deschide paginile în ea.",
+    "install": "Instalează"
+  },
   "serverTitle": "Server",
   "server": {
     "updateWaits": "O versiune nouă este disponibilă"

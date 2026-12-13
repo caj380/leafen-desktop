@@ -4,10 +4,28 @@
   "messenger": "Messenger",
   "messengerKinds": "Kayan aiki kamar Slack · Microsoft Teams · Discord",
   "building": "Ana gini",
-  "messengerBuilding": "Ana gina Messenger ɗin. Da zarar ya shirya, zai buɗe a nan.",
+  "messengerBuilding": "Ana gina messenger ɗin.",
+  "messengerSoon": "Ba da jimawa ba",
   "opening": "Ana buɗewa a cikin burauza…",
   "opened": "An buɗe a cikin burauza.",
   "openFailed": "An kasa buɗe shi a cikin burauza. Sake danna.",
+  "openAsApp": "Buɗe a matsayin manhaja",
+  "openInBrowser": "Buɗe a cikin burauza",
+  "openingApp": "Ana buɗewa a matsayin manhaja…",
+  "openedInstalled": "An buɗe a cikin manhajar da aka shigar.",
+  "openedWindow": "An buɗe a matsayin manhaja.",
+  "openAppFailed": "An kasa buɗe shi. Sake dannawa.",
+  "pagesWindow": {
+    "title": "Buɗe shafuka a matsayin manhaja",
+    "help": "Shafuka, sanarwa da hanyoyin haɗi suna buɗewa a cikin taga da ta ke ta Leafen kaɗai, ba tare da tab ko sandar adireshi ba — manhajar da Chrome ko Edge suka shigar, ko tagar manhajarta — maimakon tab na burauza.",
+    "noAppBrowser": "Babu Chrome ko Edge a wannan Mac ɗin don buɗe shafuka a matsayin manhaja, don haka suna buɗewa a burauzarka. A Safari, Fayil › Ƙara zuwa Dock… yana mai da su manhaja."
+  },
+  "installOffer": {
+    "title": "Shigar da Leafen a matsayin manhaja",
+    "detailMac": "Da zarar an shigar da shi, yana samun alamarsa a cikin Dock da kuma a ⌘Tab, kuma manhajar kwamfutar tebur tana buɗe shafuka a ciki.",
+    "detailWindows": "Da zarar an shigar da shi, yana samun alamarsa a kan sandar ayyuka da kuma a cikin menu na Start, kuma manhajar kwamfutar tebur tana buɗe shafuka a ciki.",
+    "install": "Shigar da"
+  },
   "serverTitle": "Sabar",
   "server": {
     "updateWaits": "Akwai sabon siga"

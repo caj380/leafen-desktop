@@ -4,10 +4,28 @@
   "messenger": "መልእክተኛ",
   "messengerKinds": "እንደ Slack · Microsoft Teams · Discord ያሉ መሣሪያዎች",
   "building": "በግንባታ ላይ",
-  "messengerBuilding": "መልእክተኛው እየተሰራ ነው። ዝግጁ ሲሆን እዚህ ይከፈታል።",
+  "messengerBuilding": "መልዕክተኛው በመገንባት ላይ ነው።",
+  "messengerSoon": "በቅርቡ ይመጣል",
   "opening": "በአሳሽዎ ውስጥ በመክፈት ላይ…",
   "opened": "በአሳሽዎ ውስጥ ተከፍቷል።",
   "openFailed": "በአሳሽዎ ውስጥ መክፈት አልተቻለም። እንደገና ይጫኑ።",
+  "openAsApp": "እንደ መተግበሪያ ክፈት",
+  "openInBrowser": "በአሳሽ ክፈት",
+  "openingApp": "እንደ መተግበሪያ በመክፈት ላይ…",
+  "openedInstalled": "በተጫነው መተግበሪያ ተከፍቷል።",
+  "openedWindow": "እንደ መተግበሪያ ተከፍቷል።",
+  "openAppFailed": "ሊከፍተው አልቻለም። እንደገና ይጫኑ።",
+  "pagesWindow": {
+    "title": "ገጾችን እንደ መተግበሪያ ክፈት",
+    "help": "ገጾች፣ ማሳወቂያዎች እና አገናኞች ከአሳሽ ትር ይልቅ ትሮች ወይም የአድራሻ አሞሌ በሌለው የLeafen ብቻ የሆነ መስኮት — Chrome ወይም Edge የጫነው መተግበሪያ፣ ወይም የመተግበሪያ መስኮቱ — ውስጥ ይከፈታሉ።",
+    "noAppBrowser": "ይህ ማክ ገጾችን እንደ መተግበሪያ ለመክፈት Chrome ወይም Edge ስለሌለው በአሳሽዎ ውስጥ ይከፈታሉ። በSafari ውስጥ ፋይል › ወደ Dock አክል… በማድረግ መተግበሪያ ማድረግ ይችላሉ።"
+  },
+  "installOffer": {
+    "title": "Leafenን እንደ መተግበሪያ ጫን",
+    "detailMac": "ከተጫነ በኋላ በDock እና በ⌘Tab ውስጥ የራሱ አዶ ይኖረዋል፣ የዴስክቶፕ መተግበሪያም ገጾችን በውስጡ ይከፍታል።",
+    "detailWindows": "ከተጫነ በኋላ በተግባር አሞሌ እና በመጀመሪያ ምናሌ ውስጥ የራሱ አዶ ይኖረዋል፣ የዴስክቶፕ መተግበሪያም ገጾችን በውስጡ ይከፍታል።",
+    "install": "ጫን"
+  },
   "serverTitle": "አገልጋይ",
   "server": {
     "updateWaits": "አዲስ ስሪት ዝግጁ ነው"

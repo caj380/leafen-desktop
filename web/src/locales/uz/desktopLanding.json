@@ -4,10 +4,28 @@
   "messenger": "Messenjer",
   "messengerKinds": "Slack · Microsoft Teams · Discord kabi vositalar",
   "building": "Ishlab chiqilmoqda",
-  "messengerBuilding": "Messenjer ishlab chiqilmoqda. Tayyor bo‘lgach, shu yerda ochiladi.",
+  "messengerBuilding": "Messenjer yaratilmoqda.",
+  "messengerSoon": "Tez orada",
   "opening": "Brauzeringizda ochilmoqda…",
   "opened": "Brauzeringizda ochildi.",
   "openFailed": "Brauzeringizda ochib bo‘lmadi. Qayta bosing.",
+  "openAsApp": "Ilova sifatida ochish",
+  "openInBrowser": "Brauzerda ochish",
+  "openingApp": "Ilova sifatida ochilmoqda…",
+  "openedInstalled": "O‘rnatilgan ilovada ochildi.",
+  "openedWindow": "Ilova sifatida ochildi.",
+  "openAppFailed": "Ochib bo‘lmadi. Yana bosing.",
+  "pagesWindow": {
+    "title": "Sahifalarni ilova sifatida ochish",
+    "help": "Sahifalar, bildirishnomalar va havolalar brauzer yorlig‘i o‘rniga Leafen’ning o‘z oynasida — Chrome yoki Edge o‘rnatgan ilovada yoki uning ilova oynasida — yorliq va manzil qatorisiz ochiladi.",
+    "noAppBrowser": "Bu Mac’da sahifalarni ilova sifatida ochish uchun Chrome yoki Edge yo‘q, shuning uchun ular brauzeringizda ochiladi. Safari’da Fayl › Dock’ga qo‘shish… orqali ularni ilovaga aylantirish mumkin."
+  },
+  "installOffer": {
+    "title": "Leafen’ni ilova sifatida o‘rnatish",
+    "detailMac": "O‘rnatilgach, u Dock’da va ⌘Tab’da o‘z belgisiga ega bo‘ladi, ish stoli ilovasi esa sahifalarni shu ilovada ochadi.",
+    "detailWindows": "O‘rnatilgach, u vazifalar panelida va Boshlash menyusida o‘z belgisiga ega bo‘ladi, ish stoli ilovasi esa sahifalarni shu ilovada ochadi.",
+    "install": "O‘rnatish"
+  },
   "serverTitle": "Server",
   "server": {
     "updateWaits": "Yangi versiya tayyor"

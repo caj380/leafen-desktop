@@ -4,10 +4,28 @@
   "messenger": "Klepetalnik",
   "messengerKinds": "Orodja, kot so Slack · Microsoft Teams · Discord",
   "building": "V izdelavi",
-  "messengerBuilding": "Klepetalnik je v izdelavi. Ko bo pripravljen, se bo odprl tukaj.",
+  "messengerBuilding": "Messenger je v izdelavi.",
+  "messengerSoon": "Kmalu na voljo",
   "opening": "Odpiranje v brskalniku…",
   "opened": "Odprto v brskalniku.",
   "openFailed": "Ni bilo mogoče odpreti v brskalniku. Pritisnite znova.",
+  "openAsApp": "Odpri kot aplikacijo",
+  "openInBrowser": "Odpri v brskalniku",
+  "openingApp": "Odpiranje kot aplikacija …",
+  "openedInstalled": "Odprto v nameščeni aplikaciji.",
+  "openedWindow": "Odprto kot aplikacija.",
+  "openAppFailed": "Ni bilo mogoče odpreti. Pritisnite znova.",
+  "pagesWindow": {
+    "title": "Odpiranje strani kot aplikacija",
+    "help": "Strani, obvestila in povezave se namesto v zavihku brskalnika odprejo v oknu, ki je samo Leafenovo, brez zavihkov in naslovne vrstice — v aplikaciji, ki jo je namestil Chrome ali Edge, ali v njenem oknu aplikacije.",
+    "noAppBrowser": "Na tem Macu ni brskalnikov Chrome in Edge, s katerimi bi strani odprli kot aplikacijo, zato se odprejo v brskalniku. V Safariju jih z ukazom Datoteka › Dodaj v Dock … spremenite v aplikacijo."
+  },
+  "installOffer": {
+    "title": "Namestitev Leafena kot aplikacije",
+    "detailMac": "Ko je nameščen, dobi svojo ikono v Docku in v ⌘Tab, namizna aplikacija pa strani odpira v njem.",
+    "detailWindows": "Ko je nameščen, dobi svojo ikono v opravilni vrstici in v meniju Start, namizna aplikacija pa strani odpira v njem.",
+    "install": "Namesti"
+  },
   "serverTitle": "Strežnik",
   "server": {
     "updateWaits": "Novejša različica je pripravljena"

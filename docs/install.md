@@ -407,7 +407,13 @@ they are given.
 4. Choose **Start new on this computer** (or **Log in** for a Leafen you use
    already) and enter your name. That is the first account. The app's window
    then shows its start screen, whose **Pages** opens your workspace in this
-   computer's browser, logged in.
+   computer's browser, logged in. **Open as an app** in its corner opens it
+   once in a window of its own instead of a browser tab: the app Chrome or
+   Edge installed from it, else their app window, which offers to install
+   it. To open pages, notifications and links that way every time, turn on
+   **Open pages as an app** in the app's preferences; the corner then says
+   **Open in the browser**. On a Mac without Chrome or Edge they open in the
+   browser, where Safari's File › Add to Dock… makes them an app.
 
 To use it from a phone or another computer, choose the workspace name in the
 browser's sidebar › **Add a device** (also in Settings › Account, the row with your

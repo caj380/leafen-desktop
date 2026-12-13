@@ -11,8 +11,6 @@ import (
 	"strings"
 	"time"
 
-	"github.com/wailsapp/wails/v3/pkg/application"
-
 	"leafen.org/leafen/internal/app"
 )
 
@@ -24,7 +22,8 @@ import (
 // it has one that reaches it, else where the app asks it (the app's own
 // server here), on the page of a one-time device code the app makes there
 // with the notice's account's sign-in; where no code can be made, at the
-// page itself, which its own sign-in guards.
+// page itself, which its own sign-in guards. Either opens in a window of its
+// own where the person chose so (page_window.go).
 
 // noticeOpenWait is how long a notice pressed may take to open.
 const noticeOpenWait = 20 * time.Second
@@ -45,7 +44,7 @@ func openNoticePage(profile, user, address string) {
 		ctx, cancel := context.WithTimeout(context.Background(), noticeOpenWait)
 		defer cancel()
 		if page := signedInNoticePage(ctx, profile, user, address); page != "" {
-			_ = application.Get().Browser.OpenURL(page)
+			_ = openServerPage(page)
 		}
 	}()
 }

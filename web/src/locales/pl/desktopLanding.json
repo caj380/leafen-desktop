@@ -4,10 +4,28 @@
   "messenger": "Komunikator",
   "messengerKinds": "Narzędzia takie jak Slack · Microsoft Teams · Discord",
   "building": "W budowie",
-  "messengerBuilding": "Komunikator jest w budowie. Gdy będzie gotowy, otworzy się tutaj.",
+  "messengerBuilding": "Komunikator jest w budowie.",
+  "messengerSoon": "Wkrótce",
   "opening": "Otwieranie w przeglądarce…",
   "opened": "Otwarto w przeglądarce.",
   "openFailed": "Nie udało się otworzyć w przeglądarce. Naciśnij ponownie.",
+  "openAsApp": "Otwórz jako aplikację",
+  "openInBrowser": "Otwórz w przeglądarce",
+  "openingApp": "Otwieranie jako aplikację…",
+  "openedInstalled": "Otwarto w zainstalowanej aplikacji.",
+  "openedWindow": "Otwarto jako aplikację.",
+  "openAppFailed": "Nie udało się otworzyć. Naciśnij ponownie.",
+  "pagesWindow": {
+    "title": "Otwieranie stron jako aplikacji",
+    "help": "Strony, powiadomienia i linki otwierają się w oknie należącym tylko do Leafen, bez kart i paska adresu — w aplikacji zainstalowanej przez Chrome’a lub Edge’a albo w jej oknie — zamiast w karcie przeglądarki.",
+    "noAppBrowser": "Na tym Macu nie ma Chrome'a ani Edge'a, aby otwierać strony jako aplikację, więc otwierają się w przeglądarce. W Safari polecenie Plik › Dodaj do Docka… zamienia je w aplikację."
+  },
+  "installOffer": {
+    "title": "Zainstaluj Leafen jako aplikację",
+    "detailMac": "Po instalacji zyskuje własną ikonę w Docku i w ⌘Tab, a aplikacja desktopowa otwiera w niej strony.",
+    "detailWindows": "Po instalacji zyskuje własną ikonę na pasku zadań i w menu Start, a aplikacja desktopowa otwiera w niej strony.",
+    "install": "Zainstaluj"
+  },
   "serverTitle": "Serwer",
   "server": {
     "updateWaits": "Dostępna jest nowsza wersja"

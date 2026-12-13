@@ -4,10 +4,28 @@
   "messenger": "通訊軟體",
   "messengerKinds": "Slack · Microsoft Teams · Discord 等工具",
   "building": "建置中",
-  "messengerBuilding": "通訊軟體正在建置中。準備好後會在此處開啟。",
+  "messengerBuilding": "即時通訊功能正在建置中。",
+  "messengerSoon": "即將推出",
   "opening": "正在瀏覽器中開啟…",
   "opened": "已在瀏覽器中開啟。",
   "openFailed": "無法在瀏覽器中開啟，請再按一次。",
+  "openAsApp": "以應用程式開啟",
+  "openInBrowser": "在瀏覽器中開啟",
+  "openingApp": "正在以應用程式開啟…",
+  "openedInstalled": "已在安裝好的應用程式中開啟。",
+  "openedWindow": "已以應用程式開啟。",
+  "openAppFailed": "無法開啟，請再按一次。",
+  "pagesWindow": {
+    "title": "以應用程式形式開啟頁面",
+    "help": "頁面、通知和連結會在 Leafen 專屬的視窗中開啟，沒有分頁或網址列（也就是 Chrome 或 Edge 安裝的應用程式，或其應用程式視窗），而不是在瀏覽器分頁中開啟。",
+    "noAppBrowser": "這台 Mac 上沒有 Chrome 或 Edge，無法將頁面當作應用程式開啟，因此頁面會在瀏覽器中開啟。在 Safari 中，可透過「檔案」›「加入 Dock…」將其變成應用程式。"
+  },
+  "installOffer": {
+    "title": "將 Leafen 安裝為應用程式",
+    "detailMac": "安裝後，它會在 Dock 和 ⌘Tab 中擁有專屬圖示，桌面版應用程式也會在其中開啟頁面。",
+    "detailWindows": "安裝後，它會在工具列和開始功能表中擁有專屬圖示，桌面版應用程式也會在其中開啟頁面。",
+    "install": "安裝"
+  },
   "serverTitle": "伺服器",
   "server": {
     "updateWaits": "新版本已就緒"

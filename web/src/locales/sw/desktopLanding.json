@@ -4,10 +4,28 @@
   "messenger": "Mjumbe",
   "messengerKinds": "Zana kama Slack · Microsoft Teams · Discord",
   "building": "Inajengwa",
-  "messengerBuilding": "Programu ya mjumbe inajengwa. Ikikamilika, itafunguka hapa.",
+  "messengerBuilding": "Mjumbe anajengwa.",
+  "messengerSoon": "Inakuja hivi karibuni",
   "opening": "Inafunguka kwenye kivinjari chako…",
   "opened": "Imefunguliwa kwenye kivinjari chako.",
   "openFailed": "Imeshindwa kufunguliwa kwenye kivinjari chako. Bonyeza tena.",
+  "openAsApp": "Fungua kama programu",
+  "openInBrowser": "Fungua kwenye kivinjari",
+  "openingApp": "Inafungua kama programu…",
+  "openedInstalled": "Imefunguliwa kwenye programu iliyosakinishwa.",
+  "openedWindow": "Imefunguliwa kama programu.",
+  "openAppFailed": "Imeshindwa kuifungua. Bonyeza tena.",
+  "pagesWindow": {
+    "title": "Fungua kurasa kama programu",
+    "help": "Kurasa, arifa na viungo hufunguka kwenye dirisha ambalo ni la Leafen pekee, lisilo na vichupo au upau wa anwani — programu iliyosakinishwa na Chrome au Edge, au dirisha lake la programu — badala ya kichupo cha kivinjari.",
+    "noAppBrowser": "Kwenye Mac hii hakuna Chrome au Edge ya kufungua kurasa kama programu, kwa hivyo hufunguka kwenye kivinjari chako. Katika Safari, Faili › Ongeza kwenye Dock… huzifanya kuwa programu."
+  },
+  "installOffer": {
+    "title": "Sakinisha Leafen kama programu",
+    "detailMac": "Ikisakinishwa, hupata aikoni yake kwenye Dock na kwenye ⌘Tab, na programu ya kompyuta hufungua kurasa ndani yake.",
+    "detailWindows": "Ikisakinishwa, hupata aikoni yake kwenye upau wa kazi na kwenye menyu ya Kuanza, na programu ya kompyuta hufungua kurasa ndani yake.",
+    "install": "Sakinisha"
+  },
   "serverTitle": "Seva",
   "server": {
     "updateWaits": "Toleo jipya zaidi lipo tayari"

@@ -4,10 +4,28 @@
   "messenger": "Pemesej",
   "messengerKinds": "Alat seperti Slack · Microsoft Teams · Discord",
   "building": "Dalam pembinaan",
-  "messengerBuilding": "Pemesej sedang dibina. Apabila sedia, ia akan dibuka di sini.",
+  "messengerBuilding": "Messenger sedang dibina.",
+  "messengerSoon": "Akan datang",
   "opening": "Membuka dalam pelayar anda…",
   "opened": "Dibuka dalam pelayar anda.",
   "openFailed": "Tidak dapat membukanya dalam pelayar anda. Tekan lagi.",
+  "openAsApp": "Buka sebagai aplikasi",
+  "openInBrowser": "Buka dalam pelayar",
+  "openingApp": "Membuka sebagai aplikasi…",
+  "openedInstalled": "Dibuka dalam aplikasi yang dipasang.",
+  "openedWindow": "Dibuka sebagai aplikasi.",
+  "openAppFailed": "Tidak dapat membukanya. Tekan lagi.",
+  "pagesWindow": {
+    "title": "Buka halaman sebagai aplikasi",
+    "help": "Halaman, pemberitahuan dan pautan dibuka dalam tetingkap khas Leafen, tanpa tab atau bar alamat — aplikasi yang dipasang oleh Chrome atau Edge, atau tetingkap aplikasinya — dan bukannya dalam tab pelayar.",
+    "noAppBrowser": "Tiada Chrome atau Edge pada Mac ini untuk membuka halaman sebagai aplikasi, jadi halaman akan dibuka dalam pelayar anda. Dalam Safari, Fail › Tambah ke Dock… menjadikannya aplikasi."
+  },
+  "installOffer": {
+    "title": "Pasang Leafen sebagai aplikasi",
+    "detailMac": "Setelah dipasang, ia mendapat ikonnya sendiri dalam Dock dan dalam ⌘Tab, dan aplikasi desktop membuka halaman di dalamnya.",
+    "detailWindows": "Setelah dipasang, ia mendapat ikonnya sendiri pada bar tugas dan dalam menu Mula, dan aplikasi desktop membuka halaman di dalamnya.",
+    "install": "Pasang"
+  },
   "serverTitle": "Pelayan",
   "server": {
     "updateWaits": "Versi baharu sudah sedia"

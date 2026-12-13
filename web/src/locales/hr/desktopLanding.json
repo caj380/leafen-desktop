@@ -4,10 +4,28 @@
   "messenger": "Poruke",
   "messengerKinds": "Alati kao što su Slack · Microsoft Teams · Discord",
   "building": "U izradi",
-  "messengerBuilding": "Aplikacija za razmjenu poruka se izrađuje. Kad bude spremna, otvorit će se ovdje.",
+  "messengerBuilding": "Messenger se gradi.",
+  "messengerSoon": "Uskoro",
   "opening": "Otvaranje u pregledniku…",
   "opened": "Otvoreno u pregledniku.",
   "openFailed": "Nije moguće otvoriti u pregledniku. Pritisnite ponovno.",
+  "openAsApp": "Otvori kao aplikaciju",
+  "openInBrowser": "Otvori u pregledniku",
+  "openingApp": "Otvara se kao aplikacija…",
+  "openedInstalled": "Otvoreno u instaliranoj aplikaciji.",
+  "openedWindow": "Otvoreno kao aplikacija.",
+  "openAppFailed": "Nije moguće otvoriti. Pritisni ponovno.",
+  "pagesWindow": {
+    "title": "Otvaranje stranica kao aplikacije",
+    "help": "Stranice, obavijesti i poveznice otvaraju se u prozoru samo za Leafen, bez kartica i adresne trake — u aplikaciji koju je instalirao Chrome ili Edge ili u njezinu prozoru aplikacije — umjesto u kartici preglednika.",
+    "noAppBrowser": "Na ovom Macu nema Chromea ni Edgea za otvaranje stranica kao aplikacije pa se otvaraju u pregledniku. U Safariju ih možete pretvoriti u aplikaciju pomoću Datoteka › Dodaj u Dock…"
+  },
+  "installOffer": {
+    "title": "Instaliraj Leafen kao aplikaciju",
+    "detailMac": "Kad se instalira, dobiva vlastitu ikonu u Docku i u ⌘Tab, a stolna aplikacija otvara stranice u njoj.",
+    "detailWindows": "Kad se instalira, dobiva vlastitu ikonu na programskoj traci i u izborniku Start, a stolna aplikacija otvara stranice u njoj.",
+    "install": "Instaliraj"
+  },
   "serverTitle": "Server",
   "server": {
     "updateWaits": "Dostupna je novija verzija"

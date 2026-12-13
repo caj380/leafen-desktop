@@ -4,10 +4,28 @@
   "messenger": "Mensageiro",
   "messengerKinds": "Ferramentas como Slack · Microsoft Teams · Discord",
   "building": "Em construção",
-  "messengerBuilding": "O mensageiro está sendo construído. Assim que estiver pronto, ele abrirá aqui.",
+  "messengerBuilding": "O mensageiro está sendo criado.",
+  "messengerSoon": "Em breve",
   "opening": "Abrindo no navegador…",
   "opened": "Aberto no navegador.",
   "openFailed": "Não foi possível abrir no navegador. Pressione novamente.",
+  "openAsApp": "Abrir como aplicativo",
+  "openInBrowser": "Abrir no navegador",
+  "openingApp": "Abrindo como aplicativo…",
+  "openedInstalled": "Aberto no aplicativo instalado.",
+  "openedWindow": "Aberto como aplicativo.",
+  "openAppFailed": "Não foi possível abrir. Pressione novamente.",
+  "pagesWindow": {
+    "title": "Abrir páginas como aplicativo",
+    "help": "Páginas, notificações e links abrem em uma janela só do Leafen, sem abas nem barra de endereço — o aplicativo que o Chrome ou o Edge instalou, ou a janela do aplicativo — em vez de uma aba do navegador.",
+    "noAppBrowser": "Não há Chrome nem Edge neste Mac para abrir páginas como aplicativo, então elas abrem no seu navegador. No Safari, Arquivo › Adicionar ao Dock… transforma as páginas em aplicativo."
+  },
+  "installOffer": {
+    "title": "Instalar o Leafen como aplicativo",
+    "detailMac": "Depois de instalado, ele ganha o próprio ícone no Dock e no ⌘Tab, e o aplicativo para computador abre as páginas nele.",
+    "detailWindows": "Depois de instalado, ele ganha o próprio ícone na barra de tarefas e no menu Iniciar, e o aplicativo para computador abre as páginas nele.",
+    "install": "Instalar"
+  },
   "serverTitle": "Servidor",
   "server": {
     "updateWaits": "Uma versão mais recente está pronta"

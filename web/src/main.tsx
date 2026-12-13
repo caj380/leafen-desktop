@@ -7,6 +7,8 @@ import { keepDroppedFilesInApp } from "./lib/fileDropGuard";
 import { composePastedText } from "./lib/composedPastes";
 import { appStylesReady } from "./lib/appStyles";
 import { KeychainPromptNotice } from "@/components/loading/KeychainPromptNotice";
+import { InstallOffer } from "@/components/loading/InstallOffer";
+import { watchInstallOffer } from "@/lib/installOffer";
 import { ProductLoadingScreen } from "@/components/loading/ProductLoadingScreen";
 import { ServerKeyChangedScreen } from "@/components/loading/ServerKeyChangedScreen";
 import { StartupRecoveryScreen } from "@/components/loading/StartupRecoveryScreen";
@@ -90,6 +92,8 @@ startLocalBundleFreshnessWatch();
 startEachInputFresh();
 // A press waits behind the words typed before it, still on their way to their place.
 watchPressesBehindHeldTyping();
+// A window of its own the desktop app opened the pages in offers to install them (installOffer.ts).
+watchInstallOffer();
 
 const rootElement = document.getElementById("root");
 
@@ -137,7 +141,7 @@ const styles = appStylesReady();
 let drawn = false;
 const root = { render: (node: ReactNode) => {
   drawn = true;
-  void styles.then(() => reactRoot.render(<AppLocale>{node}<KeychainPromptNotice /></AppLocale>));
+  void styles.then(() => reactRoot.render(<AppLocale>{node}<KeychainPromptNotice /><InstallOffer /></AppLocale>));
 } };
 // Before anything is drawn — the app opening another server waits on its
 // sign-in kept there — the loading screen comes up to say it.

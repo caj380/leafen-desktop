@@ -1,4 +1,12 @@
-import { DeviceMobile as PhosphorDeviceMobile, Laptop as PhosphorLaptop, Monitor as PhosphorMonitor, Moon as PhosphorMoon, QrCode as PhosphorQrCode, Sun as PhosphorSun } from "@phosphor-icons/react";
+import {
+  AppWindow as PhosphorAppWindow,
+  DeviceMobile as PhosphorDeviceMobile,
+  Laptop as PhosphorLaptop,
+  Monitor as PhosphorMonitor,
+  Moon as PhosphorMoon,
+  QrCode as PhosphorQrCode,
+  Sun as PhosphorSun,
+} from "@phosphor-icons/react";
 import { PhosphorIconSvg, type LeafenIconProps } from "./iconPrimitives";
 
 // A signed-in device in the account's device table: a laptop for a computer,
@@ -29,4 +37,10 @@ export const SunIcon = (p: LeafenIconProps) => (
 
 export const MoonIcon = (p: LeafenIconProps) => (
   <PhosphorIconSvg {...p} icon={PhosphorMoon} />
+);
+
+// A window of its own, no tabs or address bar: pages opened as an app from
+// the desktop app's start screen.
+export const AppWindowIcon = (p: LeafenIconProps) => (
+  <PhosphorIconSvg {...p} icon={PhosphorAppWindow} />
 );

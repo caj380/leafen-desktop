@@ -4,10 +4,28 @@
   "messenger": "Chatt",
   "messengerKinds": "Verktyg som Slack · Microsoft Teams · Discord",
   "building": "Under uppbyggnad",
-  "messengerBuilding": "Chatten byggs just nu. När den är klar öppnas den här.",
+  "messengerBuilding": "Messengern håller på att byggas.",
+  "messengerSoon": "Kommer snart",
   "opening": "Öppnar i din webbläsare …",
   "opened": "Öppnades i din webbläsare.",
   "openFailed": "Det gick inte att öppna den i din webbläsare. Tryck igen.",
+  "openAsApp": "Öppna som app",
+  "openInBrowser": "Öppna i webbläsaren",
+  "openingApp": "Öppnar som app …",
+  "openedInstalled": "Öppnades i den installerade appen.",
+  "openedWindow": "Öppnades som app.",
+  "openAppFailed": "Det gick inte att öppna. Tryck igen.",
+  "pagesWindow": {
+    "title": "Öppna sidor som app",
+    "help": "Sidor, aviseringar och länkar öppnas i ett fönster som är Leafens eget, utan flikar eller adressfält – den app som Chrome eller Edge installerade, eller dess appfönster – i stället för i en webbläsarflik.",
+    "noAppBrowser": "Det finns varken Chrome eller Edge på den här Macen för att öppna sidor som en app, så de öppnas i webbläsaren. I Safari kan du göra dem till en app med Arkiv › Lägg till i Dock …."
+  },
+  "installOffer": {
+    "title": "Installera Leafen som app",
+    "detailMac": "När den är installerad får den en egen ikon i Dock och i ⌘Tab, och skrivbordsappen öppnar sidor i den.",
+    "detailWindows": "När den är installerad får den en egen ikon i aktivitetsfältet och i Startmenyn, och skrivbordsappen öppnar sidor i den.",
+    "install": "Installera"
+  },
   "serverTitle": "Server",
   "server": {
     "updateWaits": "En nyare version är klar"

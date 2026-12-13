@@ -4,10 +4,28 @@
   "messenger": "メッセンジャー",
   "messengerKinds": "Slack · Microsoft Teams · Discord などのツール",
   "building": "準備中",
-  "messengerBuilding": "メッセンジャーは現在準備中です。準備ができ次第、ここで開きます。",
+  "messengerBuilding": "メッセンジャーを構築しています。",
+  "messengerSoon": "近日公開",
   "opening": "ブラウザで開いています…",
   "opened": "ブラウザで開きました。",
   "openFailed": "ブラウザで開けませんでした。もう一度押してください。",
+  "openAsApp": "アプリとして開く",
+  "openInBrowser": "ブラウザで開く",
+  "openingApp": "アプリとして開いています…",
+  "openedInstalled": "インストール済みのアプリで開きました。",
+  "openedWindow": "アプリとして開きました。",
+  "openAppFailed": "開けませんでした。もう一度押してください。",
+  "pagesWindow": {
+    "title": "ページをアプリとして開く",
+    "help": "ページ、通知、リンクは、ブラウザのタブではなく、タブもアドレスバーもないLeafen専用のウィンドウ（ChromeまたはEdgeがインストールしたアプリ、またはそのアプリウィンドウ）で開きます。",
+    "noAppBrowser": "このMacにはページをアプリとして開くChromeやEdgeがないため、ブラウザで開きます。Safariでは「ファイル」＞「Dockに追加…」でアプリにできます。"
+  },
+  "installOffer": {
+    "title": "Leafenをアプリとしてインストール",
+    "detailMac": "インストールすると、Dockと⌘Tabに専用のアイコンが表示され、デスクトップアプリがページをそのアプリで開くようになります。",
+    "detailWindows": "インストールすると、タスクバーとスタートメニューに専用のアイコンが表示され、デスクトップアプリがページをそのアプリで開くようになります。",
+    "install": "インストール"
+  },
   "serverTitle": "サーバー",
   "server": {
     "updateWaits": "新しいバージョンが利用可能です"

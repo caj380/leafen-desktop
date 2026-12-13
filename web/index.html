@@ -73,16 +73,20 @@
          as large weighed on the small screen. Opened as an installed app on a
          touch screen, but an iPhone's, the page comes after the launch screen
          Android's Chrome draws first: the app's maskable icon in the middle of
-         the window at Android's launch-screen size, cut to the launcher's
-         shape. The maskable icons hold the picture at three eighths of their
-         side on the launch screen's own ground (the light manifest's and the
-         dark one's), so that screen shows the picture alone at a modest size
-         rather than a 240dp square of it, and the mark carries on from it as
-         large and in the same place, so nothing jumps when the page takes over
-         (seen on a Galaxy A90, One UI 4, Chrome 158: the picture 276 device px
-         wide on the launch screen, the 105px mark 274, both centred at 1175).
-         The home screen's icon is the same maskable icon, the picture inside
-         the launcher's shape. The offline worker keeps that icon too. -->
+         the window at Android's launch-screen size, 240dp, cut to the
+         launcher's shape. The browser takes the smallest maskable icon at
+         least that size, so the manifests' large ones (480 to 1024 px, past
+         any launcher's or desktop's size) are the launch screen's: they hold
+         the picture at three eighths of their side on the launch screen's
+         own ground (the light manifest's and the dark one's), so that screen
+         shows the picture alone at a modest size rather than a 240dp square
+         of it, and the mark carries on from it as large and in the same
+         place, so nothing jumps when the page takes over (seen on a Galaxy
+         A90, One UI 4, Chrome 158: the picture 276 device px wide on the
+         launch screen, the 105px mark 274, both centred at 1175). The smaller
+         maskable icons (192 to 512 px) are the full-bleed picture, for the
+         home screen's launcher and a desktop's dock or taskbar, which cut
+         their own shape; the offline worker keeps those. -->
     <style>
       @media (display-mode:standalone) and (hover:none) and (pointer:coarse){@supports not (-webkit-touch-callout:none){
         img[data-launch-mark],#boot-screen img[data-launch-mark]{width:105px;height:105px;content:url(/icon-512.png)}

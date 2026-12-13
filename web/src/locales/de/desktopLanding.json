@@ -4,10 +4,28 @@
   "messenger": "Messenger",
   "messengerKinds": "Tools wie Slack · Microsoft Teams · Discord",
   "building": "Im Aufbau",
-  "messengerBuilding": "Der Messenger wird gerade entwickelt. Sobald er fertig ist, öffnet er sich hier.",
+  "messengerBuilding": "Der Messenger wird gerade entwickelt.",
+  "messengerSoon": "Demnächst verfügbar",
   "opening": "Wird im Browser geöffnet…",
   "opened": "Im Browser geöffnet.",
   "openFailed": "Konnte nicht im Browser geöffnet werden. Versuche es erneut.",
+  "openAsApp": "Als App öffnen",
+  "openInBrowser": "Im Browser öffnen",
+  "openingApp": "Wird als App geöffnet …",
+  "openedInstalled": "In der installierten App geöffnet.",
+  "openedWindow": "Als App geöffnet.",
+  "openAppFailed": "Konnte nicht geöffnet werden. Erneut drücken.",
+  "pagesWindow": {
+    "title": "Seiten als App öffnen",
+    "help": "Seiten, Benachrichtigungen und Links öffnen sich in einem Fenster, das allein Leafen gehört, ohne Tabs und Adressleiste – die von Chrome oder Edge installierte App oder deren App-Fenster – statt in einem Browser-Tab.",
+    "noAppBrowser": "Auf diesem Mac gibt es kein Chrome oder Edge, um Seiten als App zu öffnen, daher werden sie in deinem Browser geöffnet. In Safari kannst du sie mit „Datei“ › „Zum Dock hinzufügen …“ zu einer App machen."
+  },
+  "installOffer": {
+    "title": "Leafen als App installieren",
+    "detailMac": "Installiert bekommt sie ein eigenes Symbol im Dock und in ⌘Tab, und die Desktop-App öffnet Seiten darin.",
+    "detailWindows": "Installiert bekommt sie ein eigenes Symbol auf der Taskleiste und im Startmenü, und die Desktop-App öffnet Seiten darin.",
+    "install": "Installieren"
+  },
   "serverTitle": "Server",
   "server": {
     "updateWaits": "Eine neuere Version ist bereit"

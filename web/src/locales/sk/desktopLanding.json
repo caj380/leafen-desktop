@@ -4,10 +4,28 @@
   "messenger": "Messenger",
   "messengerKinds": "Nástroje ako Slack · Microsoft Teams · Discord",
   "building": "Vo výstavbe",
-  "messengerBuilding": "Messenger sa pripravuje. Keď bude hotový, otvorí sa tu.",
+  "messengerBuilding": "Messenger sa pripravuje.",
+  "messengerSoon": "Čoskoro",
   "opening": "Otvára sa v prehliadači…",
   "opened": "Otvorilo sa v prehliadači.",
   "openFailed": "Nepodarilo sa ho otvoriť v prehliadači. Stlačte znova.",
+  "openAsApp": "Otvoriť ako aplikáciu",
+  "openInBrowser": "Otvoriť v prehliadači",
+  "openingApp": "Otvára sa ako aplikácia…",
+  "openedInstalled": "Otvorené v nainštalovanej aplikácii.",
+  "openedWindow": "Otvorené ako aplikácia.",
+  "openAppFailed": "Nepodarilo sa ho otvoriť. Stlačte znova.",
+  "pagesWindow": {
+    "title": "Otvoriť stránky ako aplikáciu",
+    "help": "Stránky, oznámenia a odkazy sa namiesto karty v prehliadači otvárajú v okne, ktoré patrí iba Leafenu, bez kariet a adresného riadka — v aplikácii, ktorú nainštaloval Chrome alebo Edge, alebo v okne tejto aplikácie.",
+    "noAppBrowser": "Na tomto Macu nie je Chrome ani Edge, ktoré by otvárali stránky ako aplikáciu, takže sa otvárajú v prehliadači. V Safari z nich cez Súbor › Pridať do Docku… urobíte aplikáciu."
+  },
+  "installOffer": {
+    "title": "Nainštalovať Leafen ako aplikáciu",
+    "detailMac": "Po nainštalovaní získa vlastnú ikonu v Docku a v ⌘Tab a desktopová aplikácia v nej otvára stránky.",
+    "detailWindows": "Po nainštalovaní získa vlastnú ikonu na paneli úloh a v ponuke Štart a desktopová aplikácia v nej otvára stránky.",
+    "install": "Inštalovať"
+  },
   "serverTitle": "Server",
   "server": {
     "updateWaits": "K dispozícii je novšia verzia"

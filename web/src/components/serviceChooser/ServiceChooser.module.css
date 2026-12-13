@@ -77,22 +77,39 @@ section.panel {
   font: inherit;
 }
 
-/* The two cards side by side; one over the other where the window is narrow. */
+/* The two cards side by side; one over the other where the window is
+   narrow. */
 .cards {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-areas: "pages messenger";
   gap: 12px;
+}
+
+/* The pages' card with its corner over it, the card filling the cell. */
+.pagesCard {
+  grid-area: pages;
+  position: relative;
+  display: grid;
+  container-type: inline-size;
+}
+
+.messengerCard {
+  grid-area: messenger;
 }
 
 @media (max-width: 520px) {
   .cards {
     grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "pages" "messenger";
   }
 }
 
-/* A card is one button: its title over a line naming tools of its kind. */
+/* A card is one button: its title over a line naming tools of its kind,
+   and at its foot what a press did. */
 .card {
   display: grid;
+  grid-template-rows: auto auto 1fr;
   align-content: start;
   gap: 6px;
   min-height: 112px;
@@ -151,20 +168,89 @@ section.panel {
   line-height: 18px;
 }
 
-/* What a press did, in the card or under the server's line. */
-.line,
-.lineFailed {
-  margin: 4px 0 0;
+/* What a press did, on the card's last line: one line, kept even while
+   empty so the card never changes its height; words longer than the card
+   end in an ellipsis, whole in its title. */
+.cardLine,
+.cardLineFailed {
+  align-self: end;
+  min-width: 0;
+  overflow: hidden;
   font-size: 12px;
   line-height: 1.4;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
-.line {
-  color: var(--text-secondary);
+.cardLine {
+  color: var(--text-tertiary);
 }
 
-.lineFailed {
+.cardLineFailed {
   color: var(--danger);
+}
+
+/* The pages the other way this once, in the card's top corner beside its
+   title: small, quiet words after a mark of the way. Where the card is too
+   narrow for the words only the mark stays (its title and name keep them). */
+.corner {
+  position: absolute;
+  inset-block-start: 14px;
+  inset-inline-end: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  max-width: calc(100% - 80px);
+  height: 28px;
+  padding: 0 8px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--text-secondary);
+  font: inherit;
+  font-size: 12px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.corner:hover:not(:disabled) {
+  border-color: var(--button-outline);
+  background: var(--bg-elevated);
+  color: var(--text-default);
+}
+
+.corner:disabled {
+  cursor: default;
+}
+
+.corner > svg {
+  flex: none;
+}
+
+.cornerWords {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+@container (max-width: 220px) {
+  .cornerWords {
+    display: none;
+  }
+
+  .corner {
+    justify-content: center;
+    width: 28px;
+    padding: 0;
+  }
+}
+
+/* The server management link that couldn't open, under its line. */
+.lineFailed {
+  margin: 4px 0 0;
+  color: var(--danger);
+  font-size: 12px;
+  line-height: 1.4;
 }
 
 /* The server management page's link, for its administrators. */
@@ -214,7 +300,18 @@ section.panel {
   cursor: progress;
 }
 
-/* The app's own preferences over the screen. */
+/* The app's own preferences over the screen: each of its parts — a row of
+   its own or a group under a heading — 48px after the one before, as one
+   settings group stands after another. The pages' row, first, starts under
+   the window's 닫기 so its switch keeps clear of it. */
 .preferences {
   padding: 24px 24px 32px;
+}
+
+.preferences > [data-desktop-pages-window] {
+  margin-block: 24px 48px;
+}
+
+.preferences > [data-app-auto-update] {
+  margin-block-start: 48px;
 }

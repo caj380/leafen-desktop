@@ -4,10 +4,28 @@
   "messenger": "Üzenetküldő",
   "messengerKinds": "Olyan eszközök, mint a Slack · Microsoft Teams · Discord",
   "building": "Épül",
-  "messengerBuilding": "Az üzenetküldő készül. Amint elkészül, itt nyílik meg.",
+  "messengerBuilding": "A messenger készül.",
+  "messengerSoon": "Hamarosan",
   "opening": "Megnyitás a böngésződben…",
   "opened": "Megnyitva a böngésződben.",
   "openFailed": "Nem sikerült megnyitni a böngésződben. Nyomd meg újra.",
+  "openAsApp": "Megnyitás alkalmazásként",
+  "openInBrowser": "Megnyitás böngészőben",
+  "openingApp": "Megnyitás alkalmazásként…",
+  "openedInstalled": "Telepített alkalmazásban megnyitva.",
+  "openedWindow": "Alkalmazásként megnyitva.",
+  "openAppFailed": "Nem sikerült megnyitni. Nyomd meg újra.",
+  "pagesWindow": {
+    "title": "Oldalak megnyitása alkalmazásként",
+    "help": "Az oldalakat, értesítéseket és hivatkozásokat böngészőlap helyett egy kizárólag a Leafen saját ablaka nyitja meg, fülek és címsor nélkül — ez a Chrome vagy az Edge által telepített alkalmazás, illetve annak alkalmazásablaka.",
+    "noAppBrowser": "Ezen a Macen nincs Chrome vagy Edge, amellyel az oldalakat alkalmazásként nyithatnád, ezért a böngésződben nyílnak meg. A Safariban a Fájl › Hozzáadás a Dockhoz… menüponttal alkalmazássá teheted őket."
+  },
+  "installOffer": {
+    "title": "A Leafen telepítése alkalmazásként",
+    "detailMac": "Telepítve saját ikont kap a Dockban és a ⌘Tab váltóban, és az asztali alkalmazás ebben nyitja meg az oldalakat.",
+    "detailWindows": "Telepítve saját ikont kap a tálcán és a Start menüben, és az asztali alkalmazás ebben nyitja meg az oldalakat.",
+    "install": "Telepítés"
+  },
   "serverTitle": "Szerver",
   "server": {
     "updateWaits": "Újabb verzió érhető el"

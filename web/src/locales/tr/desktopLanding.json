@@ -4,10 +4,28 @@
   "messenger": "Mesajlaşma",
   "messengerKinds": "Slack · Microsoft Teams · Discord gibi araçlar",
   "building": "Yapım aşamasında",
-  "messengerBuilding": "Mesajlaşma uygulaması geliştiriliyor. Hazır olduğunda burada açılır.",
+  "messengerBuilding": "Messenger şu anda geliştiriliyor.",
+  "messengerSoon": "Yakında",
   "opening": "Tarayıcınızda açılıyor…",
   "opened": "Tarayıcınızda açıldı.",
   "openFailed": "Tarayıcınızda açılamadı. Tekrar basın.",
+  "openAsApp": "Uygulama olarak aç",
+  "openInBrowser": "Tarayıcıda aç",
+  "openingApp": "Uygulama olarak açılıyor…",
+  "openedInstalled": "Yüklü uygulamada açıldı.",
+  "openedWindow": "Uygulama olarak açıldı.",
+  "openAppFailed": "Açılamadı. Tekrar basın.",
+  "pagesWindow": {
+    "title": "Sayfaları uygulama olarak aç",
+    "help": "Sayfalar, bildirimler ve bağlantılar tarayıcı sekmesi yerine, sekmeleri ve adres çubuğu olmayan, yalnızca Leafen'a ait bir pencerede açılır — Chrome veya Edge'in yüklediği uygulama ya da onun uygulama penceresi.",
+    "noAppBrowser": "Bu Mac'te sayfaları uygulama olarak açmak için Chrome veya Edge yok; bu yüzden sayfalar tarayıcınızda açılır. Safari'de Dosya › Dock'a Ekle… bunları uygulamaya dönüştürür."
+  },
+  "installOffer": {
+    "title": "Leafen'ı uygulama olarak yükle",
+    "detailMac": "Yüklendiğinde Dock'ta ve ⌘Tab'ta kendi simgesini alır ve masaüstü uygulaması sayfaları orada açar.",
+    "detailWindows": "Yüklendiğinde görev çubuğunda ve Başlat menüsünde kendi simgesini alır ve masaüstü uygulaması sayfaları orada açar.",
+    "install": "Yükle"
+  },
   "serverTitle": "Sunucu",
   "server": {
     "updateWaits": "Daha yeni bir sürüm hazır"

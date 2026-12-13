@@ -4,10 +4,28 @@
   "messenger": "即时通讯",
   "messengerKinds": "Slack · Microsoft Teams · Discord 等工具",
   "building": "建设中",
-  "messengerBuilding": "即时通讯正在构建中。准备好后会在此处打开。",
+  "messengerBuilding": "消息应用正在构建中。",
+  "messengerSoon": "即将推出",
   "opening": "正在浏览器中打开…",
   "opened": "已在浏览器中打开。",
   "openFailed": "无法在浏览器中打开。请再按一次。",
+  "openAsApp": "以应用形式打开",
+  "openInBrowser": "在浏览器中打开",
+  "openingApp": "正在以应用形式打开…",
+  "openedInstalled": "已在安装的应用中打开。",
+  "openedWindow": "已作为应用打开。",
+  "openAppFailed": "无法打开。请再按一次。",
+  "pagesWindow": {
+    "title": "以应用形式打开页面",
+    "help": "页面、通知和链接会在 Leafen 专属的窗口中打开，其中没有选项卡和地址栏（即由 Chrome 或 Edge 安装的应用，或该应用的应用窗口），而不会在浏览器选项卡中打开。",
+    "noAppBrowser": "此 Mac 上没有 Chrome 或 Edge，无法将页面作为应用打开，因此页面会在浏览器中打开。在 Safari 中，通过“文件”›“添加到程序坞…”即可将其变为应用。"
+  },
+  "installOffer": {
+    "title": "将 Leafen 安装为应用",
+    "detailMac": "安装后，它会在程序坞和 ⌘Tab 中有自己的图标，桌面应用会在其中打开页面。",
+    "detailWindows": "安装后，它会在任务栏和开始菜单中有自己的图标，桌面应用会在其中打开页面。",
+    "install": "安装"
+  },
   "serverTitle": "服务器",
   "server": {
     "updateWaits": "新版本已就绪"

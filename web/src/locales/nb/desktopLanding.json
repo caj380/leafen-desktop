@@ -4,10 +4,28 @@
   "messenger": "Meldingsapp",
   "messengerKinds": "Verktøy som Slack · Microsoft Teams · Discord",
   "building": "Under bygging",
-  "messengerBuilding": "Meldingsappen bygges. Når den er klar, åpnes den her.",
+  "messengerBuilding": "Meldingstjenesten bygges.",
+  "messengerSoon": "Kommer snart",
   "opening": "Åpner i nettleseren …",
   "opened": "Åpnet i nettleseren.",
   "openFailed": "Kunne ikke åpne det i nettleseren. Trykk på nytt.",
+  "openAsApp": "Åpne som app",
+  "openInBrowser": "Åpne i nettleseren",
+  "openingApp": "Åpner som app …",
+  "openedInstalled": "Åpnet i den installerte appen.",
+  "openedWindow": "Åpnet som app.",
+  "openAppFailed": "Kunne ikke åpne den. Trykk på nytt.",
+  "pagesWindow": {
+    "title": "Åpne sider som app",
+    "help": "Sider, varsler og lenker åpnes i et vindu som er Leafens eget, uten faner eller adressefelt – appen som Chrome eller Edge installerte, eller appvinduet – i stedet for en fane i nettleseren.",
+    "noAppBrowser": "Det finnes ingen Chrome eller Edge på denne Macen som kan åpne sider som app, så de åpnes i nettleseren. I Safari kan du velge Arkiv › Legg til i Dock … for å gjøre dem til en app."
+  },
+  "installOffer": {
+    "title": "Installer Leafen som app",
+    "detailMac": "Når den er installert, får den sitt eget ikon i Dock og i ⌘Tab, og skrivebordsappen åpner sider i den.",
+    "detailWindows": "Når den er installert, får den sitt eget ikon på oppgavelinjen og i Start-menyen, og skrivebordsappen åpner sider i den.",
+    "install": "Installer"
+  },
   "serverTitle": "Server",
   "server": {
     "updateWaits": "En nyere versjon er klar"

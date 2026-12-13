@@ -8,7 +8,7 @@ import SyncStatusBadge from "@/components/SyncStatusBadge";
 import { useAppUpdateNotice } from "@/components/product/AppUpdateNotice";
 import { useFirstRun } from "@/components/product/useFirstRun";
 import { useNativeSyncStatus } from "@/components/product/useNativeSyncStatus";
-import { openInBrowserAt, openInBrowserSignedIn, serverPagesPath } from "@/lib/desktopBrowserOpen";
+import { openInBrowserAt, openInBrowserSignedIn, serverPagesPath, type OpenOnce } from "@/lib/desktopBrowserOpen";
 import { takeHandoffNotice } from "@/lib/desktopHandoff";
 import { onDesktopSettingsCommand, packagedWindows } from "@/lib/desktopMenuCommands";
 import { usePersonNotices } from "@/lib/appNotices";
@@ -25,7 +25,8 @@ import type { Session } from "@/types";
 import css from "./ServiceChooser.module.css";
 import { ChooserServerStatus } from "./ChooserServerStatus";
 import { SERVER_ADMIN_PATH, serverAdminAddress, serverAdminSections } from "@/components/serverAdmin/serverAdminModel";
-import { DesktopPreferences } from "./DesktopPreferences";
+import { DesktopPreferences, usePreferencesAhead } from "./DesktopPreferences";
+import { PagesOtherWayCorner, pagesOpenedKey, usePagesWindow } from "./pagesWindow";
 
 type Opening = "" | "busy" | "opened" | "failed";
 
@@ -33,14 +34,18 @@ type Opening = "" | "busy" | "opened" | "failed";
  * The server's service chooser: one screen, the same at the server's root in
  * a browser and in the Mac and Windows app's window in place of the pages —
  * the server's state in one line; two cards, "페이지" and "메신저", under
- * construction, which says so in its card when pressed; and for the server's
+ * construction, which says so in its card's last line when pressed; and for the server's
  * administrators one link to the server management page, with the dot its
  * Updates section shows while a newer version marks it (updatesSeen.ts). Each card is one button, its title
  * over a line naming tools of its kind. Only a press differs: in a browser
  * the chooser moves in place, "페이지" to the pages' entrance, which opens
  * the start page (lib/pagesEntrance.ts), the server management link to that
  * page; the app's window opens them in this computer's browser,
- * signed in. The first run's steps that are left show over it, as they did
+ * signed in, or in a window of their own where the person chose so — the
+ * corner of the "페이지" card opens them the other way this once, the
+ * choice kept as it was (pagesWindow.tsx). What a press did says itself on
+ * its card's last line, kept even while empty so no card changes its
+ * height. The first run's steps that are left show over it, as they did
  * over the pages; the changes kept unsent here still go to the server
  * (useNativeSyncStatus), and a lost connection says itself as it does there
  * (SyncStatusBadge). In the app's window, the window still hands the
@@ -68,7 +73,16 @@ export function ServiceChooser({ session, onSession, outbox, inApp }: {
   const [updateWaits, setUpdateWaits] = useState(false);
   const [workspaceIds, setWorkspaceIds] = useState<string[]>([]);
   const [preferences, setPreferences] = useState(false);
-  const closePreferences = useCallback(() => setPreferences(false), []);
+  // The preferences' values, read ahead so ⌘, draws them at once; again
+  // once they close, with what was changed in them.
+  const preferencesAhead = usePreferencesAhead(inApp);
+  const takePreferencesAhead = preferencesAhead.take;
+  const closePreferences = useCallback(() => {
+    setPreferences(false);
+    if (inApp) takePreferencesAhead();
+  }, [inApp, takePreferencesAhead]);
+  // A window of their own for the pages, or the browser (pagesWindow.tsx).
+  const pagesWindow = usePagesWindow(inApp);
 
   // The window and its tab are named Leafen, not the page a tab last showed.
   useLayoutEffect(() => resetDocumentChrome(), []);
@@ -139,7 +153,7 @@ export function ServiceChooser({ session, onSession, outbox, inApp }: {
   const serverAdmin = serverAdminSections({ administrator, appPlatform: true }).length > 0;
   const firstRun = useFirstRun({ session, workspaceId: workspaceIds[0] ?? null, onSession, onCloseSettings: closePreferences });
 
-  const openPath = useCallback(async (path: string, show: (state: Opening) => void, asItIs = false) => {
+  const openPath = useCallback(async (path: string, show: (state: Opening) => void, asItIs = false, once: OpenOnce = "") => {
     // A browser moves in place, as a link there does: the press shows first,
     // and the pages — a large screen to draw — come past its frame.
     if (!inApp) {
@@ -149,7 +163,7 @@ export function ServiceChooser({ session, onSession, outbox, inApp }: {
     }
     show("busy");
     try {
-      await (asItIs ? openInBrowserAt(path) : openInBrowserSignedIn(session, path));
+      await (asItIs ? openInBrowserAt(path) : openInBrowserSignedIn(session, path, once));
       show("opened");
       return true;
     } catch {
@@ -159,15 +173,26 @@ export function ServiceChooser({ session, onSession, outbox, inApp }: {
   }, [inApp, session]);
   // "페이지": the pages' entrance, where they open on the start page; from the
   // app's window, the one its server names, which a server of a version
-  // before the chooser names none of, opening its pages at its root.
-  const openPages = useCallback(() => {
+  // before the chooser names none of, opening its pages at its root. The
+  // card opens them the way the person chose; its corner the other way,
+  // this once. The card's line says the way the press took, kept as it was
+  // pressed (pressedAsApp) even if the choice changes after.
+  const asApp = inApp && pagesWindow.state?.asApp === true;
+  const [pressedAsApp, setPressedAsApp] = useState(false);
+  const openPages = useCallback((once: OpenOnce = "") => {
+    setPressedAsApp(once === "" ? asApp : once === "app");
     if (!inApp) {
       void openPath(PAGES_PATH, setPages);
       return;
     }
     setPages("busy");
-    void serverPagesPath().catch(() => "/").then((path) => openPath(path, setPages));
-  }, [inApp, openPath]);
+    void serverPagesPath().catch(() => "/").then((path) => openPath(path, setPages, false, once));
+  }, [asApp, inApp, openPath]);
+  const pagesLine = pages === "failed" ? t("openAppFailed")
+    : pages === "busy" && inApp ? t(pressedAsApp ? "openingApp" : "opening")
+    : pages === "opened" ? t(pagesOpenedKey(inApp && pagesWindow.state ? { ...pagesWindow.state, asApp: pressedAsApp } : null))
+    : "";
+  const messengerLine = t(messenger ? "messengerBuilding" : "messengerSoon");
 
   // A page the window is asked to show — a link the app was opened with,
   // `leafen setup notion`'s import, an address it started over at — opens
@@ -234,24 +259,26 @@ export function ServiceChooser({ session, onSession, outbox, inApp }: {
         ) : null}
         <ChooserServerStatus session={session} inApp={inApp} />
         <div className={css.cards}>
-          <button type="button" className={css.card} disabled={pages === "busy"} aria-describedby="desktop-landing-pages-kinds"
-            onClick={openPages} data-desktop-landing-card="pages" data-desktop-landing-opening={pages || undefined}>
-            <span className={css.cardTitle}>{t("pages")}</span>
-            <span id="desktop-landing-pages-kinds" className={css.kinds}>{t("pagesKinds")}</span>
-            {pages && pages !== "busy" ? (
-              <span className={pages === "failed" ? css.lineFailed : css.line} role={pages === "failed" ? "alert" : "status"}>
-                {t(pages === "failed" ? "openFailed" : "opened")}
-              </span>
-            ) : pages === "busy" && inApp ? <span className={css.line} role="status">{t("opening")}</span> : null}
-          </button>
-          <button type="button" className={`${css.card} ${css.building}`} aria-describedby="desktop-landing-messenger-kinds"
+          <div className={css.pagesCard}>
+            <button type="button" className={css.card} disabled={pages === "busy"} aria-describedby="desktop-landing-pages-kinds"
+              onClick={() => openPages()} data-desktop-landing-card="pages" data-desktop-landing-opening={pages || undefined}>
+              <span className={css.cardTitle}>{t("pages")}</span>
+              <span id="desktop-landing-pages-kinds" className={css.kinds}>{t("pagesKinds")}</span>
+              <span className={pages === "failed" ? css.cardLineFailed : css.cardLine} role={pages === "failed" ? "alert" : "status"}
+                title={pagesLine || undefined}>{pagesLine || "\u00a0"}</span>
+            </button>
+            {inApp && pagesWindow.state ? (
+              <PagesOtherWayCorner asApp={asApp} noAppBrowser={pagesWindow.state.way === "browser"} disabled={pages === "busy"} onOpen={openPages} />
+            ) : null}
+          </div>
+          <button type="button" className={`${css.card} ${css.messengerCard} ${css.building}`} aria-describedby="desktop-landing-messenger-kinds"
             onClick={() => setMessenger(true)} data-desktop-landing-card="messenger">
             <span className={css.cardHead}>
               <span className={css.cardTitle}>{t("messenger")}</span>
               <span className={css.badge}>{t("building")}</span>
             </span>
             <span id="desktop-landing-messenger-kinds" className={css.kinds}>{t("messengerKinds")}</span>
-            {messenger ? <span className={css.line} role="status">{t("messengerBuilding")}</span> : null}
+            <span className={css.cardLine} role="status" title={messengerLine}>{messengerLine}</span>
           </button>
         </div>
         {serverAdmin ? (
@@ -265,7 +292,10 @@ export function ServiceChooser({ session, onSession, outbox, inApp }: {
         ) : null}
         {place === "failed" ? <p className={css.lineFailed} role="alert">{t("openFailed")}</p> : null}
       </section>
-      {inApp && preferences ? <DesktopPreferences onClose={closePreferences} /> : null}
+      {inApp && preferences ? (
+        <DesktopPreferences ahead={preferencesAhead.read} onClose={closePreferences} pagesWindow={pagesWindow.state}
+          onPagesWindow={(asApp) => void pagesWindow.choose(asApp).catch(() => undefined)} />
+      ) : null}
       {firstRun}
       <SyncStatusBadge bounds={syncStatus.bounds} degraded={syncStatus.degraded} service={syncStatus.service} userId={session.user.id} realtimeLost={false} />
     </main>

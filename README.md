@@ -112,7 +112,7 @@ says which. More in [Differences from Notion](docs/guide/differences-from-notion
 
 ## Where it is now
 
-This is the 0.9.0 release. My company already runs on it: its Notion
+This is the 0.9.1 release. My company already runs on it: its Notion
 workspace came in through Leafen's Notion import, its staff use it, and
 agents work in it over MCP.
 
@@ -260,7 +260,8 @@ on Windows from the Microsoft Store, or the zip below it on a PC without the
 Store; on macOS from the latest release. A Windows zip of 0.7.2 or earlier
 doesn't say when a newer version is out: download the new zip from the
 [latest release](../../releases/latest) yourself. Open it and enter your name;
-**Pages** on its start screen opens your workspace in your browser. For
+**Pages** on its start screen opens your workspace in your browser, and
+**Open as an app** in a window of its own. For
 others to use it all the time, run it on a computer that is always on and
 connect through its built-in Tailscale address (a company: its own domain or
 a paid Tailscale plan, [Outside address](docs/guide/outside-address.md)).
