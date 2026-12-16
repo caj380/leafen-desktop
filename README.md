@@ -18,15 +18,17 @@ My company has run its daily work on Leafen for several months.
 
 ## Get started
 
-- **Windows:** from the Microsoft Store.
+This fork's desktop app keeps the 0.8.2 layout — your pages in the app's own
+windows, with tabs — on top of everything newer. Its builds are in this
+repository's [releases](../../releases); the Microsoft Store has upstream's
+app instead.
 
-  <a href="https://apps.microsoft.com/detail/9PB2PG2WL265"><img src="assets/readme/microsoft-store-dark.svg" alt="Download from the Microsoft Store" height="40"></a><br>
-  <sub>A PC without the Store? Download the zip: [x64](../../releases/latest/download/leafen-desktop-windows-amd64.zip) · [Arm](../../releases/latest/download/leafen-desktop-windows-arm64.zip).</sub>
+- **Windows:** download the zip, open it and run `leafen-desktop.exe`: [x64](../../releases/latest/download/leafen-desktop-windows-amd64.zip) · [Arm](../../releases/latest/download/leafen-desktop-windows-arm64.zip).
 
 - **macOS:** download the app and move it to Applications.
 
   <a href="../../releases/latest/download/leafen-desktop-darwin-arm64.dmg"><img src="assets/readme/download-macos-dark.svg" alt="Download for macOS" height="40"></a><br>
-  <sub>For Apple silicon. On an Intel Mac, download the [Intel build](../../releases/latest/download/leafen-desktop-darwin-amd64.dmg).</sub>
+  <sub>For Apple silicon. On an Intel Mac, download the [Intel build](../../releases/latest/download/leafen-desktop-darwin-amd64.dmg). The app isn't notarized: the first time, right-click it and choose **Open**.</sub>
 
 - **Docker:** `docker compose up -d` with the repository's [compose.yaml](compose.yaml).
 - **Railway:** one click, with a volume for your data. Railway puts the
@@ -218,9 +220,7 @@ in the ZIP.
 <summary>Why does Windows warn me when I open it?</summary>
 
 The Windows zip in the releases isn't signed, so Windows warns the first time
-you open it: click **More info**, then **Run anyway**. Leafen from the
-[Microsoft Store](https://apps.microsoft.com/detail/9PB2PG2WL265) opens
-without a warning, and the store keeps it up to date.
+you open it: click **More info**, then **Run anyway**.
 
 </details>
 
@@ -255,13 +255,12 @@ tells you what to click.
 
 ### Desktop app
 
-Install it with the Windows or macOS button in [Get started](#get-started):
-on Windows from the Microsoft Store, or the zip below it on a PC without the
-Store; on macOS from the latest release. A Windows zip of 0.7.2 or earlier
-doesn't say when a newer version is out: download the new zip from the
+Install it with the Windows or macOS links in [Get started](#get-started),
+from this repository's latest release. These builds don't update themselves
+(so they never switch to upstream's layout): download a newer one from the
 [latest release](../../releases/latest) yourself. Open it and enter your name;
-**Pages** on its start screen opens your workspace in your browser, and
-**Open as an app** in a window of its own. For
+your workspace opens in the app's window, each page in a tab, ⌘T (Ctrl+T on
+Windows) searching for a page to open in a new one. For
 others to use it all the time, run it on a computer that is always on and
 connect through its built-in Tailscale address (a company: its own domain or
 a paid Tailscale plan, [Outside address](docs/guide/outside-address.md)).
