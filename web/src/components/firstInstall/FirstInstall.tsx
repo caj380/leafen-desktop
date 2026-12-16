@@ -19,6 +19,7 @@ import { firstRunLanguage, keepFirstRunLanguage } from "@/lib/firstRunLanguage";
 import { FirstRunLanguageStep } from "@/components/auth/LanguageStep";
 import { pageMarkSource } from "@/lib/pageMark";
 import { coverDocumentChrome } from "@/lib/documentChrome";
+import { wakeTabsBehind } from "@/lib/desktopTabs";
 
 // How often the first screen looks for what an agent chose from the terminal.
 const AGENT_REQUEST_EVERY = 1500;
@@ -102,6 +103,8 @@ export function FirstInstall({ onStartHere }: { onStartHere: () => void }) {
     }
     const { origin } = found;
     const profile = addServerProfile(origin);
+    // The app's other tabs follow the choice awake (wakeTabsBehind).
+    wakeTabsBehind();
     await desktopFirstRun.connectedToServer().catch(() => undefined);
     openProfile(profile?.id ?? origin, "", path);
   }
@@ -160,6 +163,8 @@ export function FirstInstall({ onStartHere }: { onStartHere: () => void }) {
     setError("");
     // An agent's start past the language step takes the one picked in it, as its sign-in does.
     if (!firstRunLanguage() && picked.current) keepFirstRunLanguage(picked.current);
+    // The app's other tabs follow the start awake, till the server answers (main.tsx).
+    wakeTabsBehind();
     try {
       await desktopFirstRun.startHere();
       onStartHere();

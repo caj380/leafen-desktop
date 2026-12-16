@@ -91,6 +91,7 @@
   },
   "footer": {
     "openInNewTab": "פתיחה בכרטיסייה חדשה",
+    "copyLink": "העתקת הקישור",
     "commandSearch": "חיפוש פקודה",
     "commandSearchEdit": "לחצו כדי לערוך את קיצור הדרך",
     "commandSearchTipHeader": "חיפוש בכל מקום",
@@ -124,6 +125,17 @@
     "table": "טבלה",
     "database": "מאגר ידע",
     "databasePage": "מאגר ידע"
+  },
+  "copiedResultLink": "הקישור לתוצאות הועתק ללוח",
+  "newTab": {
+    "placeholder": "פתיחה בכרטיסייה חדשה...",
+    "newPage": "דף חדש",
+    "card": {
+      "badge": "הגדרות",
+      "breadcrumb": "Leafen / יצירת דף חדש",
+      "title": "יצירת דף חדש",
+      "description": "יצירת דף Leafen חדש"
+    }
   },
   "moreFiles_one": "ועוד {{count}}",
   "moreFiles_two": "ועוד {{count}}",

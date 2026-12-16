@@ -91,6 +91,7 @@
   },
   "footer": {
     "openInNewTab": "Buka di tab baru",
+    "copyLink": "Salin tautan",
     "commandSearch": "Pencarian Perintah",
     "commandSearchEdit": "Klik untuk mengedit pintasan",
     "commandSearchTipHeader": "Gunakan pencarian di mana saja",
@@ -124,6 +125,17 @@
     "table": "Tabel",
     "database": "Database",
     "databasePage": "Database"
+  },
+  "copiedResultLink": "Selesai menyalin tautan hasil ke clipboard",
+  "newTab": {
+    "placeholder": "Buka di tab baru...",
+    "newPage": "Halaman baru",
+    "card": {
+      "badge": "Pengaturan",
+      "breadcrumb": "Leafen / Buat halaman baru",
+      "title": "Buat halaman baru",
+      "description": "Buat halaman Leafen baru"
+    }
   },
   "moreFiles_other": "dan {{count}} lainnya"
 }

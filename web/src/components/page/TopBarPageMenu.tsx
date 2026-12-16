@@ -1,4 +1,5 @@
-import { Activity, memo, useEffect, useState, type ComponentProps } from "react";
+import { Activity, memo, useEffect, useRef, useState, type ComponentProps } from "react";
+import { onDesktopMenuCommand } from "@/lib/desktopMenuCommands";
 import { useAheadMenuKey } from "@/lib/aheadMenuKey";
 import { RowMenu } from "@/components/RowMenu";
 import { afterStart } from "@/lib/startSettled";
@@ -41,6 +42,16 @@ export function TopBarPageMenu({ open, warm, ...props }: Omit<RowMenuProps, "ini
         initialPanel={panel} {...props} />
     </Activity>
   );
+}
+
+/**
+ * The computer app's 파일 › 인쇄 opens the shown page's export window: the
+ * page's own bar answers while `answers`.
+ */
+export function usePrintOpensExport(answers: boolean, open: () => void): void {
+  const latest = useRef(open);
+  latest.current = open;
+  useEffect(() => (answers ? onDesktopMenuCommand("exportPage", () => latest.current()) : undefined), [answers]);
 }
 
 // The menus of a page's "…" not drawn ahead yet, by page: its button, drawn

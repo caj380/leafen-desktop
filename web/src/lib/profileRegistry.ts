@@ -10,6 +10,7 @@
 // person on that server (lib/landingWorkspace.ts).
 
 import { serverProfileId } from "./serverProfileId";
+import { keepTabSignIn, tabSignIn } from "./tabSignIn";
 
 export { serverProfileId };
 
@@ -434,16 +435,20 @@ function storeActiveProfileId(id: string, store: ProfileStorage | null): void {
 }
 
 /**
- * A packaged client's active profile: the one opened last — its own server
- * unless another was chosen.
+ * A packaged client's active profile: the one its tab of the app shows,
+ * while the client still knows it (tabSignIn.ts), else the one opened last —
+ * its own server unless another was chosen.
  */
 export function activeProfileId(store = pageStorage()): string {
+  const own = store === pageStorage() ? tabSignIn()?.profile : undefined;
+  if (own && (own === LOCAL_PROFILE_ID || listProfiles(store).some((profile) => profile.id === own))) return own;
   return lastActiveProfileId(store);
 }
 
-/** Opens a profile from now on: the one opened last. */
+/** Opens a profile from now on: the one opened last, and the one this tab of the app shows. */
 export function setActiveProfileId(id: string, store = pageStorage()): void {
   storeActiveProfileId(id, store);
+  if (store === pageStorage()) keepTabSignIn(id === LOCAL_PROFILE_ID ? id : serverProfileId(id) || LOCAL_PROFILE_ID, "");
 }
 
 /** The workspace a switch asked to open, once: the next start takes it. */

@@ -1,8 +1,12 @@
-import { useRef, useState, type ReactNode, type RefObject } from "react";
+import { useEffect, useRef, useState, type ReactNode, type RefObject } from "react";
+import { setInteractionModality } from "react-aria";
 import { createPortal } from "react-dom";
 import { useTranslation } from "react-i18next";
 import { ComposeIcon, FileBlank, Home, MailIcon, MenuIcon, TableIcon } from "@/icons/leafen";
 import { shortcutCompactLabel } from "@/lib/keyboardShortcuts";
+import { onDesktopWindowEvent } from "@/lib/desktopMenuCommands";
+import { inDesktopTab, retellDesktopSidebar } from "@/lib/desktopTabs";
+import { pressOutsidePage } from "@/lib/overlayLayer";
 import { SidebarActionMenu, type SidebarMenuRow } from "./SidebarActionMenu";
 import { styles } from "./sidebarStyles";
 import badge from "../CountBadge.module.css";
@@ -105,9 +109,36 @@ export function SidebarTopActions({
   const newButton = useRef<HTMLButtonElement>(null);
   const newMenu = useSidebarNewMenu(newButton, newChoices, { width: 180, shift: 6, highlightFirst: true });
   const inboxLabel = inboxUnread > 0 ? t("inboxUnreadCount", { count: inboxUnread }) : t("inbox");
+  const inStrip = !phone && inDesktopTab();
+  // The strip shows the row's buttons as they are, and its presses do theirs.
+  useEffect(() => {
+    if (inStrip) retellDesktopSidebar();
+  }, [inStrip, inboxActive, inboxDisabled, newMenu.open, newMenu.shown, newMenu.asks, newChoices?.creating]);
+  const latest = useRef({ onOpenInbox, toggleNew: newMenu.toggle, newOpen: newMenu.open });
+  latest.current = { onOpenInbox, toggleNew: newMenu.toggle, newOpen: newMenu.open };
+  useEffect(() => {
+    if (!inStrip) return undefined;
+    return onDesktopWindowEvent("leafen:sidebar-head", (data) => {
+      const asked = data as { action?: string; x?: number; y?: number } | null;
+      // A press on the strip is a pointer's, as when its own button is pressed, and one outside the page: its other
+      // menus close as what it opens opens, "신규" closing its own (desktop/tab_strip_press.js).
+      setInteractionModality("pointer");
+      if (asked?.action !== "new" || !latest.current.newOpen) pressOutsidePage();
+      if (asked?.action === "inbox") latest.current.onOpenInbox();
+      if (asked?.action !== "new") return;
+      const button = newButton.current;
+      if (button && typeof asked.x === "number" && typeof asked.y === "number") {
+        button.style.translate = "";
+        const at = button.getBoundingClientRect();
+        button.style.translate = `${Math.round(asked.x - at.left)}px ${Math.round(asked.y - at.top)}px`;
+      }
+      latest.current.toggleNew();
+    });
+  }, [inStrip]);
   return (
-    <div className={styles.topArea} data-sidebar-top data-top-rows={phone || onOpenHome ? undefined : "none"}>
-      <nav className={styles.headerRow} aria-label={t("workspaceActions")} data-sidebar-top-actions>
+    <div className={styles.topArea} data-sidebar-top data-top-rows={phone || onOpenHome ? undefined : "none"}
+      data-in-strip={inStrip ? "true" : undefined}>
+      <nav className={styles.headerRow} aria-label={t("workspaceActions")} data-sidebar-top-actions data-in-strip={inStrip ? "true" : undefined}>
         {phone ? switcher : <button
           type="button"
           className={styles.headerIcon}

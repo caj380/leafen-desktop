@@ -91,6 +91,7 @@
   },
   "footer": {
     "openInNewTab": "Open in nuwe oortjie",
+    "copyLink": "Kopieer skakel",
     "commandSearch": "Opdragsoektog",
     "commandSearchEdit": "Klik om kortpad te wysig",
     "commandSearchTipHeader": "Soek oral",
@@ -124,6 +125,17 @@
     "table": "Tabel",
     "database": "Databasis",
     "databasePage": "Databasis"
+  },
+  "copiedResultLink": "Resultaatskakel na knipbord gekopieer",
+  "newTab": {
+    "placeholder": "Open in nuwe oortjie…",
+    "newPage": "Nuwe bladsy",
+    "card": {
+      "badge": "Instellings",
+      "breadcrumb": "Leafen / Skep nuwe bladsy",
+      "title": "Skep 'n nuwe bladsy",
+      "description": "Skep 'n nuwe Leafen-bladsy"
+    }
   },
   "moreFiles_one": "en nog {{count}} meer",
   "moreFiles_other": "en nog {{count}} meer"

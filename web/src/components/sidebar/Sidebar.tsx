@@ -77,7 +77,7 @@ export type SidebarProps = {
   minWidth: number;
   maxWidth: number;
   /** Makes a page and opens it, answering it once made. */
-  onCreatePage: (teamspaceId?: string) => Promise<Page | null> | void;
+  onCreatePage: (teamspaceId?: string, options?: { inNewTab?: boolean }) => Promise<Page | null> | void;
   loadDatabaseSources?: DatabaseStarterSourceLoader;
   /** Makes a page at the top of the private pages (or a teamspace's) without opening it, or last as place.atEnd asks; a database starts as one. */
   onCreateRootPage: (database: boolean, place?: AddRootPageDetails) => Promise<Page | null>;
@@ -372,7 +372,7 @@ export function Sidebar({
     onDatabase: thenClose(() => changeWorkspaceCreateOpen(true)),
   } : {
     creating: creatingPage,
-    onPage: thenClose(() => onCreatePage()),
+    onPage: thenClose(() => onCreatePage(undefined, { inNewTab: true })),
     onDatabase: () => openAddPageWindow({ place: { kind: "private" }, mode: "database" }),
   };
   // A phone drawer's "알림과 설정", "멤버" and "휴지통" open over the drawer,

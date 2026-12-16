@@ -190,3 +190,17 @@
     display: none;
   }
 }
+
+/* The gray lines under the "새 페이지" card's words, where a page's would show (SearchNewTab). */
+.highlightSkeleton {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-top: 24px;
+}
+
+.highlightSkeleton > span {
+  height: 8px;
+  border-radius: 4px;
+  background: var(--bg-soft);
+}

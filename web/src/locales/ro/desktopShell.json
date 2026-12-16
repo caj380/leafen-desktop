@@ -11,10 +11,18 @@
       "hide": "Ascunde Leafen",
       "hideOthers": "Ascunde altele",
       "showAll": "Afișează tot",
-      "quit": "Ieși"
+      "quitWithoutSavingTabs": "Ieși fără a salva filele",
+      "quit": "Ieși",
+      "exitWithoutSavingTabs": "Ieși fără a salva filele",
+      "exit": "Ieși"
     },
     "file": {
       "title": "Fișier",
+      "newTab": "Filă nouă",
+      "newWindow": "Fereastră nouă",
+      "reopenClosedTab": "Redeschide ultima filă închisă",
+      "closeTab": "Închide fila",
+      "print": "Imprimă…",
       "closeWindow": "Închide fereastra"
     },
     "edit": {
@@ -23,6 +31,8 @@
       "redo": "Refă",
       "cut": "Decupează",
       "copy": "Copiază",
+      "copyPageLink": "Copiază linkul către pagina curentă",
+      "copyPageName": "Copiază numele paginii curente",
       "paste": "Lipește",
       "pasteAndMatchStyle": "Lipește și potrivește stilul",
       "selectAll": "Selectează tot",
@@ -32,12 +42,27 @@
     },
     "view": {
       "title": "Vizualizare",
-      "developerTools": "Instrumente pentru dezvoltatori"
+      "reload": "Reîncarcă",
+      "forceReload": "Forțează reîncărcarea",
+      "developerTools": "Instrumente pentru dezvoltatori",
+      "sidebar": "Afișează/ascunde bara laterală",
+      "zoomIn": "Mărește",
+      "zoomOut": "Micșorează",
+      "actualSize": "Mărime reală",
+      "fullScreen": "Ecran complet"
+    },
+    "history": {
+      "title": "Istoric",
+      "back": "Înapoi",
+      "forward": "Înainte"
     },
     "window": {
       "title": "Fereastră",
       "minimize": "Minimizează",
       "zoom": "Mărire/micșorare",
+      "maximize": "Maximizează",
+      "previousTab": "Afișează fila anterioară",
+      "nextTab": "Afișează fila următoare",
       "bringAllToFront": "Adu tot în față"
     },
     "help": {
@@ -47,7 +72,8 @@
       "showLogsInExplorer": "Afișează jurnalele în Explorer",
       "openConsole": "Deschide consola",
       "documentation": "Deschide ajutorul și documentația",
-      "whatsNewMac": "Deschide noutățile din Leafen pentru macOS"
+      "whatsNewMac": "Deschide noutățile din Leafen pentru macOS",
+      "whatsNewWindows": "Deschide ce este nou în Leafen pentru Windows"
     }
   },
   "update": {
@@ -62,7 +88,6 @@
   },
   "tray": {
     "serving": "Se servește acest spațiu de lucru",
-    "open": "Deschide Leafen",
     "toggleCommandSearch": "Comută căutarea comenzilor",
     "changeCommandSearchKey": "Modifică comanda rapidă pentru căutarea comenzilor",
     "menuBarIcon": "Afișează Leafen în bara de meniu",
@@ -71,12 +96,41 @@
     "openAtLogin": "Deschide Leafen la autentificare",
     "quickSearch": "Activează căutarea rapidă",
     "keepInBackground": "Păstrează în fundal",
-    "showImmediately": "Afișează imediat"
+    "showImmediately": "Afișează imediat",
+    "open": "Deschide Leafen"
+  },
+  "tabs": {
+    "newTab": "Tab nou",
+    "newTabTip": "Filă nouă",
+    "back": "Înapoi",
+    "forward": "Înainte",
+    "openSidebar": "Deschide bara laterală",
+    "closeSidebar": "Închide bara laterală",
+    "closeTab": "Închide tabul, {{title}}",
+    "untitled": "Tab",
+    "appMenu": "Meniu aplicație",
+    "inbox": "Casetă de intrare",
+    "compose": "Nou",
+    "newPage": "Pagină nouă",
+    "untitledGroup": "Grup fără titlu",
+    "groupHead_one": "{{name}}, {{count}} tab",
+    "groupHead_few": "{{name}}, {{count}} taburi",
+    "groupHead_other": "{{name}}, {{count}} de taburi",
+    "expandGroup": "Extinde {{name}}",
+    "collapseGroup": "Restrânge {{name}}"
+  },
+  "caption": {
+    "minimize": "Minimizare",
+    "maximize": "Maximizare",
+    "restore": "Restabilire",
+    "close": "Închidere"
   },
   "text": {
     "addToDictionary": "Adaugă în dicționar",
     "disableSpellCheck": "Dezactivează verificarea ortografică",
     "enableSpellCheck": "Activează verificarea ortografică",
+    "openLinkInNewTab": "Deschide linkul într-o filă nouă",
+    "openLinkInNewWindow": "Deschide linkul într-o fereastră nouă",
     "openLinkInBrowser": "Deschide linkul în browser",
     "copyEmail": "Copiază adresa de e-mail",
     "copyLink": "Copiază linkul",

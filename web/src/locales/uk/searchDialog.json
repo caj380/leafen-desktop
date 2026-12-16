@@ -91,6 +91,7 @@
   },
   "footer": {
     "openInNewTab": "Відкрити в новій вкладці",
+    "copyLink": "Копіювати посилання",
     "commandSearch": "Пошук команд",
     "commandSearchEdit": "Натисніть, щоб змінити сполучення клавіш",
     "commandSearchTipHeader": "Пошук будь-де",
@@ -124,6 +125,17 @@
     "table": "Таблиця",
     "database": "База даних",
     "databasePage": "База даних"
+  },
+  "copiedResultLink": "Посилання на результат скопійовано в буфер обміну",
+  "newTab": {
+    "placeholder": "Відкрити в новій вкладці…",
+    "newPage": "Нова сторінка",
+    "card": {
+      "badge": "Налаштування",
+      "breadcrumb": "Leafen / Створення нової сторінки",
+      "title": "Створити нову сторінку",
+      "description": "Створити нову сторінку Leafen"
+    }
   },
   "moreFiles_one": "і ще {{count}}",
   "moreFiles_few": "і ще {{count}}",

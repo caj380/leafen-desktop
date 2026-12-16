@@ -91,6 +91,7 @@
   },
   "footer": {
     "openInNewTab": "Жаңа қойындыда ашу",
+    "copyLink": "Сілтемені көшіру",
     "commandSearch": "Пәрмен іздеу",
     "commandSearchEdit": "Пернелер тіркесімін өңдеу үшін басыңыз",
     "commandSearchTipHeader": "Кез келген жерде іздеу",
@@ -124,6 +125,17 @@
     "table": "Кесте",
     "database": "Дерекқор",
     "databasePage": "Дерекқор"
+  },
+  "copiedResultLink": "Нәтиже сілтемесі алмасу буферіне көшірілді",
+  "newTab": {
+    "placeholder": "Жаңа қойындыда ашу…",
+    "newPage": "Жаңа бет",
+    "card": {
+      "badge": "Параметрлер",
+      "breadcrumb": "Leafen / Жаңа бет жасау",
+      "title": "Жаңа бет жасау",
+      "description": "Жаңа Leafen бетін жасау"
+    }
   },
   "moreFiles_one": "және тағы {{count}}",
   "moreFiles_other": "және тағы {{count}}"

@@ -91,6 +91,7 @@
   },
   "footer": {
     "openInNewTab": "Öppna i ny flik",
+    "copyLink": "Kopiera länk",
     "commandSearch": "Kommandosökning",
     "commandSearchEdit": "Klicka för att redigera snabbkommando",
     "commandSearchTipHeader": "Använd sökning var som helst",
@@ -124,6 +125,17 @@
     "table": "Tabell",
     "database": "Databas",
     "databasePage": "Databas"
+  },
+  "copiedResultLink": "Resultatlänk har kopierats till urklipp",
+  "newTab": {
+    "placeholder": "Öppna i en ny flik …",
+    "newPage": "Ny sida",
+    "card": {
+      "badge": "Inställningar",
+      "breadcrumb": "Leafen/Skapa ny sida",
+      "title": "Skapa en ny sida",
+      "description": "Skapa en ny Leafen-sida"
+    }
   },
   "moreFiles_one": "och {{count}} till",
   "moreFiles_other": "och {{count}} till"

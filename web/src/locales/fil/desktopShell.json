@@ -11,10 +11,18 @@
       "hide": "Itago ang Leafen",
       "hideOthers": "Itago ang Iba",
       "showAll": "Ipakita ang Lahat",
-      "quit": "Umalis"
+      "quitWithoutSavingTabs": "Umalis nang hindi sine-save ang mga tab",
+      "quit": "Umalis",
+      "exitWithoutSavingTabs": "Lumabas nang hindi sine-save ang mga tab",
+      "exit": "Lumabas"
     },
     "file": {
       "title": "File",
+      "newTab": "Bagong Tab",
+      "newWindow": "Bagong Window",
+      "reopenClosedTab": "Muling Buksan ang Huling Isinarang Tab",
+      "closeTab": "Isara ang Tab",
+      "print": "I-print…",
       "closeWindow": "Isara ang window"
     },
     "edit": {
@@ -23,6 +31,8 @@
       "redo": "I-redo",
       "cut": "Gupitin",
       "copy": "Kopyahin",
+      "copyPageLink": "Kopyahin ang Link sa Kasalukuyang Pahina",
+      "copyPageName": "Kopyahin ang Pangalan ng Kasalukuyang Pahina",
       "paste": "I-paste",
       "pasteAndMatchStyle": "I-paste at Itugma ang Estilo",
       "selectAll": "Piliin Lahat",
@@ -32,12 +42,27 @@
     },
     "view": {
       "title": "Tanawin",
-      "developerTools": "I-toggle ang Mga Developer Tool"
+      "reload": "I-reload",
+      "forceReload": "Puwersahing I-reload",
+      "developerTools": "I-toggle ang Mga Developer Tool",
+      "sidebar": "Ipakita/Itago ang Sidebar",
+      "zoomIn": "Mag-zoom In",
+      "zoomOut": "Mag-zoom Out",
+      "actualSize": "Aktuwal na Sukat",
+      "fullScreen": "I-toggle ang Buong Screen"
+    },
+    "history": {
+      "title": "Kasaysayan",
+      "back": "Bumalik",
+      "forward": "Sumulong"
     },
     "window": {
       "title": "Window",
       "minimize": "I-minimize",
       "zoom": "I-zoom",
+      "maximize": "I-maximize",
+      "previousTab": "Ipakita ang Nakaraang Tab",
+      "nextTab": "Ipakita ang Susunod na Tab",
       "bringAllToFront": "Ilagay Lahat sa Harap"
     },
     "help": {
@@ -47,7 +72,8 @@
       "showLogsInExplorer": "Ipakita ang Mga Log sa Explorer",
       "openConsole": "Buksan ang Console",
       "documentation": "Buksan ang Tulong at Dokumentasyon",
-      "whatsNewMac": "Buksan ang Ano’ng Bago sa Leafen para sa macOS"
+      "whatsNewMac": "Buksan ang Ano’ng Bago sa Leafen para sa macOS",
+      "whatsNewWindows": "Buksan ang Ano'ng Bago sa Leafen para sa Windows"
     }
   },
   "update": {
@@ -62,7 +88,6 @@
   },
   "tray": {
     "serving": "Nagsisilbi sa workspace na ito",
-    "open": "Buksan ang Leafen",
     "toggleCommandSearch": "I-toggle ang Command Search",
     "changeCommandSearchKey": "Palitan ang Shortcut ng Command Search",
     "menuBarIcon": "Ipakita ang Leafen sa menu bar",
@@ -71,12 +96,40 @@
     "openAtLogin": "Buksan ang Leafen sa pag-login",
     "quickSearch": "Paganahin ang Quick Search",
     "keepInBackground": "Panatilihin sa Background",
-    "showImmediately": "Ipakita Agad"
+    "showImmediately": "Ipakita Agad",
+    "open": "Buksan ang Leafen"
+  },
+  "tabs": {
+    "newTab": "Bagong Tab",
+    "newTabTip": "Bagong tab",
+    "back": "Bumalik",
+    "forward": "Pasulong",
+    "openSidebar": "Buksan ang Sidebar",
+    "closeSidebar": "Isara ang Sidebar",
+    "closeTab": "Isara ang Tab, {{title}}",
+    "untitled": "Tab",
+    "appMenu": "Menu ng App",
+    "inbox": "Inbox",
+    "compose": "Bago",
+    "newPage": "Bagong pahina",
+    "untitledGroup": "Walang pamagat na grupo",
+    "groupHead_one": "{{name}}, {{count}} tab",
+    "groupHead_other": "{{name}}, {{count}} na tab",
+    "expandGroup": "Palawakin ang {{name}}",
+    "collapseGroup": "I-collapse ang {{name}}"
+  },
+  "caption": {
+    "minimize": "I-minimize",
+    "maximize": "I-maximize",
+    "restore": "I-restore",
+    "close": "Isara"
   },
   "text": {
     "addToDictionary": "Idagdag sa diksyunaryo",
     "disableSpellCheck": "I-disable ang spell check",
     "enableSpellCheck": "I-enable ang spell check",
+    "openLinkInNewTab": "Buksan ang link sa bagong tab",
+    "openLinkInNewWindow": "Buksan ang link sa bagong window",
     "openLinkInBrowser": "Buksan ang link sa browser",
     "copyEmail": "Kopyahin ang email address",
     "copyLink": "Kopyahin ang link",

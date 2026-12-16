@@ -10,6 +10,7 @@ import { HoverTip } from "@/components/IconTipButton";
 import type { Session } from "@/types";
 import { AccountAddDevice } from "./AccountAddDevice";
 import { AccountAgentSignInSwitch } from "./AccountAgentSignInSwitch";
+import { AccountOpenInBrowser } from "./AccountOpenInBrowser";
 import { styles } from "./accountSettingsStyles";
 import { EmptyLineReadFailed } from "@/components/settings/SettingsRowNotice";
 import devices from "./AccountDevices.module.css";
@@ -87,6 +88,7 @@ export function AccountDevicesSection({ session, security, notices, onClickCaptu
       {notices}
       {/* A device action's line ("세션을 종료했습니다.") goes once the next one starts (2026-11-07: it stayed beside "새 기기가 로그인했습니다"). */}
       <AccountAddDevice session={session} sessions={security.snapshot ? sessions : null} onToggle={security.dismissNotice} />
+      <AccountOpenInBrowser session={session} />
       <AccountAgentSignInSwitch session={session} />
       <div className={styles.securityRow}>
         <div className={styles.securityInstruction}><strong>{t("signOutAllDevices")}</strong><span>{t("signOutAllDevicesDesc")}</span></div>

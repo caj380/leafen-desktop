@@ -111,6 +111,24 @@ export function pageOpened() {
   delete document.documentElement.dataset.typing;
 }
 
+// What a move of the pointer on the desktop app's strip does once watching (watchTypingFade).
+let stripMoved: ((x: number, y: number) => void) | null = null;
+
+/**
+ * The pointer moved on the desktop app's strip of tabs, on its tabs or
+ * buttons, where the page does not see it (desktop/tab_strip_pointer.js), at
+ * x, y in the page's own places (above its top): the chrome comes back as at
+ * a move over the page, if the pointer is somewhere else than where the page
+ * or the strip saw it last. Coming back from the strip's empty places, which
+ * move the window, to the very place it last moved on brings back only the
+ * strip, the top bar following at the next move. The pointer is on none of
+ * the page's rows then.
+ */
+export function pointerMovedOnStrip(x: number, y: number) {
+  pointedAt = null;
+  stripMoved?.(x, y);
+}
+
 /** Starts putting the page's chrome away while someone writes. */
 export function watchTypingFade() {
   if (watching || typeof window === "undefined") return;
@@ -197,6 +215,14 @@ export function watchTypingFade() {
       modifierLook = null;
     }
     if (root.dataset.typing) delete root.dataset.typing;
+  };
+  // One last place for the page's moves and the strip's: the strip tells its
+  // own in the page's places, a whole pixel each.
+  stripMoved = (x, y) => {
+    const known = Number.isFinite(x) && Number.isFinite(y);
+    const same = known && !!last && Math.round(last.x) === x && Math.round(last.y) === y;
+    last = known ? { x, y } : null;
+    if (!same) bringBack();
   };
   const show = (event: PointerEvent) => {
     if (event.type === "pointerdown") {

@@ -91,6 +91,7 @@
   },
   "footer": {
     "openInNewTab": "新しいタブで開く",
+    "copyLink": "リンクをコピー",
     "commandSearch": "コマンド検索",
     "commandSearchEdit": "クリックしてショートカットを編集",
     "commandSearchTipHeader": "どこでも検索",
@@ -124,6 +125,17 @@
     "table": "テーブル",
     "database": "データベース",
     "databasePage": "データベース"
+  },
+  "copiedResultLink": "結果のリンクがクリップボードにコピーされました",
+  "newTab": {
+    "placeholder": "新しいタブで開く…",
+    "newPage": "新規ページ",
+    "card": {
+      "badge": "設定",
+      "breadcrumb": "Leafen/新規ページを作成",
+      "title": "新規ページを作成",
+      "description": "新しいLeafenページを作成"
+    }
   },
   "moreFiles_other": "他{{count}}件"
 }

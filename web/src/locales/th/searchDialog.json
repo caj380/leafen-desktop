@@ -91,6 +91,7 @@
   },
   "footer": {
     "openInNewTab": "เปิดในแท็บใหม่",
+    "copyLink": "คัดลอกลิงค์",
     "commandSearch": "ค้นหาด้วยคำสั่ง",
     "commandSearchEdit": "คลิกเพื่อแก้ไขทางลัด",
     "commandSearchTipHeader": "ใช้การค้นหาได้ทุกที่",
@@ -124,6 +125,17 @@
     "table": "ตาราง",
     "database": "ฐานข้อมูล",
     "databasePage": "ฐานข้อมูล"
+  },
+  "copiedResultLink": "คัดลอกลิงค์ผลลัพธ์ไปที่คลิปบอร์ดแล้ว",
+  "newTab": {
+    "placeholder": "เปิดในแท็บใหม่...",
+    "newPage": "หน้าใหม่",
+    "card": {
+      "badge": "การตั้งค่า",
+      "breadcrumb": "Leafen/สร้างหน้าใหม่",
+      "title": "สร้างหน้าใหม่",
+      "description": "สร้างหน้า Leafen ใหม่"
+    }
   },
   "moreFiles_other": "และอีก {{count}} รายการ"
 }

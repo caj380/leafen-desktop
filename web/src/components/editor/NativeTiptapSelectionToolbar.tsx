@@ -5,6 +5,7 @@ import { memo, useCallback, useContext, useEffect, useLayoutEffect, useRef, useS
 import { createPortal, flushSync } from "react-dom";
 import type { BlockType } from "@/lib/types";
 import { copyText } from "@/lib/copyText";
+import { desktopTextMenuUp, watchDesktopTextMenu } from "@/lib/desktopTextMenu";
 import { SelectionToolbarView, type SelectionToolbarPage } from "./SelectionToolbarView";
 import { INACTIVE_MARKS, type SelectionToolbarMark } from "./selectionToolbarModel";
 import { storedEditorColor } from "./colorMemory";
@@ -149,6 +150,9 @@ export const NativeTiptapSelectionToolbar = memo(function NativeTiptapSelectionT
       const linkChoice = event?.transaction?.getMeta(LINK_WINDOW_CHOICE);
       if (linkChoice === "quiet" && !shownRef.current) { dismissedSelection.current = selection; return; }
       if (linkChoice === "done") dismissedSelection.current = null;
+      // The words a right press chose in the desktop app draw none while its menu is up, nor after
+      // while they stay chosen (desktopTextMenu.ts).
+      if (desktopTextMenuUp()) { dismissedSelection.current = selection; show(null); return; }
       if (dismissedSelection.current?.eq(selection)) return;
       dismissedSelection.current = null;
       // "페이지 위치:"'s window, which takes the keys, is the toolbar's too, as
@@ -174,7 +178,8 @@ export const NativeTiptapSelectionToolbar = memo(function NativeTiptapSelectionT
     }
     const blur = () => queueMicrotask(() => update());
     editor.on("transaction", update); editor.on("focus", update); editor.on("blur", blur);
-    return () => { editor.off("transaction", update); editor.off("focus", update); editor.off("blur", blur); };
+    const stopMenu = watchDesktopTextMenu(() => update());
+    return () => { editor.off("transaction", update); editor.off("focus", update); editor.off("blur", blur); stopMenu(); };
   }, [editor, show]);
   // Out of sight, still open, while its words are scrolled out of the window (chosenTextAway).
   const [away, setAway] = useState(false);

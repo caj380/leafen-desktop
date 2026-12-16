@@ -27,6 +27,7 @@
     "openIn": "Buɗe a",
     "newTab": "Sabon tab",
     "openInNewTab": "Buɗe a sabon tab",
+    "openInNewWindow": "Buɗe a sabuwar taga",
     "openInSidePeek": "Buɗe a leƙen gefe",
     "copyLink": "Kwafi hanyar haɗi",
     "copyAllLinks": "Kwafi hanyoyin haɗi zuwa duka",
@@ -121,10 +122,6 @@
     "nothingToCopy": "Babu abin da za a kwafa a wannan shafin",
     "alreadyDuplicatingPage": "An riga ana kwafa wannan shafin. Kwafin zai bayyana a gefen allo idan an gama.",
     "couldntConvertToTeamspace": "Ba a iya mai da shafin zuwa sararin ƙungiya ba"
-  },
-  "leaveKeepsFullAccess": {
-    "message": "Ku ne kaɗai ke da cikakken izini a wannan shafin. Kafin ku bar shi, ku ba wani cikakken izini, ko ku matsar da shi zuwa kwandon shara.",
-    "ok": "To"
   },
   "notify": {
     "label": "Sanar da ni",
@@ -232,5 +229,9 @@
     "wiki": "Wiki",
     "question": "A mai da wannan shafin ya zama sararin ƙungiya?",
     "detail": "Za a matsar da shafin, shafukan da ke ƙarƙashinsa, da mambobin da aka raba shi da su zuwa sabon sararin ƙungiya."
+  },
+  "leaveKeepsFullAccess": {
+    "message": "Ku ne kaɗai ke da cikakken izini a wannan shafin. Kafin ku bar shi, ku ba wani cikakken izini, ko ku matsar da shi zuwa kwandon shara.",
+    "ok": "To"
   }
 }

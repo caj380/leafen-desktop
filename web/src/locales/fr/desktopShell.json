@@ -11,10 +11,18 @@
       "hide": "Masquer Leafen",
       "hideOthers": "Masquer les autres",
       "showAll": "Tout afficher",
-      "quit": "Quitter"
+      "quitWithoutSavingTabs": "Quitter sans enregistrer les onglets",
+      "quit": "Quitter",
+      "exitWithoutSavingTabs": "Quitter sans enregistrer les onglets",
+      "exit": "Quitter"
     },
     "file": {
       "title": "Fichier",
+      "newTab": "Nouvel onglet",
+      "newWindow": "Nouvelle fenêtre",
+      "reopenClosedTab": "Rouvrir le dernier onglet fermé",
+      "closeTab": "Fermer l’onglet",
+      "print": "Imprimer…",
       "closeWindow": "Fermer la fenêtre"
     },
     "edit": {
@@ -23,6 +31,8 @@
       "redo": "Rétablir",
       "cut": "Couper",
       "copy": "Copier",
+      "copyPageLink": "Copier le lien vers la page actuelle",
+      "copyPageName": "Copier le nom de la page actuelle",
       "paste": "Coller",
       "pasteAndMatchStyle": "Coller et adapter le style",
       "selectAll": "Tout sélectionner",
@@ -32,12 +42,27 @@
     },
     "view": {
       "title": "Affichage",
-      "developerTools": "Activer/désactiver les outils de développement"
+      "reload": "Rafraîchir",
+      "forceReload": "Forcer le rafraîchissement",
+      "developerTools": "Activer/désactiver les outils de développement",
+      "sidebar": "Afficher/Masquer la barre latérale",
+      "zoomIn": "Zoom avant",
+      "zoomOut": "Zoom arrière",
+      "actualSize": "Taille réelle",
+      "fullScreen": "Activer/désactiver le mode plein écran"
+    },
+    "history": {
+      "title": "Historique",
+      "back": "Précédent",
+      "forward": "Suivant"
     },
     "window": {
       "title": "Fenêtre",
       "minimize": "Réduire",
       "zoom": "Zoom",
+      "maximize": "Agrandir",
+      "previousTab": "Afficher l’onglet précédent",
+      "nextTab": "Afficher l’onglet suivant",
       "bringAllToFront": "Tout ramener au premier plan"
     },
     "help": {
@@ -47,7 +72,8 @@
       "showLogsInExplorer": "Afficher les journaux dans l’Explorateur",
       "openConsole": "Ouvrir la console",
       "documentation": "Ouvrir l’aide et la documentation",
-      "whatsNewMac": "Ouvrir les nouveautés de Leafen pour macOS"
+      "whatsNewMac": "Ouvrir les nouveautés de Leafen pour macOS",
+      "whatsNewWindows": "Ouvrir les nouveautés de Leafen pour Windows"
     }
   },
   "update": {
@@ -62,7 +88,6 @@
   },
   "tray": {
     "serving": "Espace de travail en service",
-    "open": "Ouvrir Leafen",
     "toggleCommandSearch": "Activer la recherche rapide",
     "changeCommandSearchKey": "Modifier le raccourci de la recherche rapide",
     "menuBarIcon": "Afficher Leafen dans la barre de menu",
@@ -71,12 +96,41 @@
     "openAtLogin": "Ouvrir Leafen à l’ouverture de session",
     "quickSearch": "Activer la recherche rapide",
     "keepInBackground": "Rester en arrière-plan",
-    "showImmediately": "Afficher immédiatement"
+    "showImmediately": "Afficher immédiatement",
+    "open": "Ouvrir Leafen"
+  },
+  "tabs": {
+    "newTab": "Nouvel onglet",
+    "newTabTip": "Nouvel onglet",
+    "back": "Retour",
+    "forward": "Avancer",
+    "openSidebar": "Ouvrir la barre latérale",
+    "closeSidebar": "Fermer la barre latérale",
+    "closeTab": "Fermer l’onglet {{title}}",
+    "untitled": "Onglet",
+    "appMenu": "Menu de l’application",
+    "inbox": "Boîte de réception",
+    "compose": "Nouveau",
+    "newPage": "Nouvelle page",
+    "untitledGroup": "Groupe sans titre",
+    "groupHead_one": "{{name}}, {{count}} onglet",
+    "groupHead_many": "{{name}}, {{count}} onglets",
+    "groupHead_other": "{{name}}, {{count}} onglets",
+    "expandGroup": "Agrandir {{name}}",
+    "collapseGroup": "Réduire {{name}}"
+  },
+  "caption": {
+    "minimize": "Réduire",
+    "maximize": "Agrandir",
+    "restore": "Restaurer",
+    "close": "Fermer"
   },
   "text": {
     "addToDictionary": "Ajouter au dictionnaire",
     "disableSpellCheck": "Désactiver la vérification orthographique",
     "enableSpellCheck": "Activer la vérification orthographique",
+    "openLinkInNewTab": "Ouvrir le lien dans un nouvel onglet",
+    "openLinkInNewWindow": "Ouvrir le lien dans une nouvelle fenêtre",
     "openLinkInBrowser": "Ouvrir le lien dans le navigateur",
     "copyEmail": "Copier l’adresse e-mail",
     "copyLink": "Copier le lien",

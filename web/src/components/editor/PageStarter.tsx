@@ -7,6 +7,7 @@ import { DocPlainTextIcon, TableIcon } from "@/icons/leafen";
 import { heldRefusalReason } from "@/lib/productErrorHeldMeaning";
 import { useOptionalProductToast } from "@/lib/productToast";
 import { useProductPages } from "@/components/product/productPagesContext";
+import { inDesktopTab } from "@/lib/desktopTabs";
 import { PageDatabaseStartPicker } from "./PageDatabaseStartPicker";
 import { PageStarterMore, type StarterPill } from "./PageStarterMore";
 import { PhoneStarterStrip } from "./PhoneStarterStrip";
@@ -24,6 +25,11 @@ const STARTER_SETTLES_MS = 400;
  * an empty page reaches under it is the editor's (EditorCanvas). Without a
  * scroller it stays in the flow. */
 const STARTER_FOOT = 254;
+
+/** In the desktop app the window's strip of tabs (40 tall) is a view of its
+ * own over the page's, so the starter keeps its place over the window's foot
+ * by the strip's height. */
+const DESKTOP_TAB_BAR = 40;
 
 /**
  * How far a page discussion under the title pushes the starter down from the
@@ -71,7 +77,7 @@ function usePinnedToScrollerFoot(ref: RefObject<HTMLDivElement | null>, visible:
     const place = () => {
       const top = surface.getBoundingClientRect().top - foot.getBoundingClientRect().top + foot.scrollTop;
       const push = discussionPush(discussion?.getBoundingClientRect().height ?? 0);
-      starter.style.top = `${foot.clientHeight - STARTER_FOOT + push - top}px`;
+      starter.style.top = `${foot.clientHeight - STARTER_FOOT + (inDesktopTab() ? DESKTOP_TAB_BAR : 0) + push - top}px`;
       starter.dataset.pinned = "true";
     };
     place();

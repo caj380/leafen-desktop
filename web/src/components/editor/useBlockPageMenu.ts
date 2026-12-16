@@ -14,6 +14,8 @@ import { openPagePeek } from "@/lib/pagePeek";
 import { lockedForMeHere } from "@/lib/pageUnlockSession";
 import { pushRoute } from "@/lib/router";
 import { SidePeekContext } from "@/components/database/databaseRowOpeners";
+import { hasDesktopTabs } from "@/lib/desktopMenuCommands";
+import { openPageInNewWindow } from "@/lib/newWindowRequests";
 import { blockTurnChoices } from "./blockTurnInto";
 import { syncedBlockMayGoIn } from "./syncedBlockModel";
 import type { NativeEditorGraphAdapter } from "./editorRuntimeTypes";
@@ -126,6 +128,8 @@ export function useBlockPageMenu(adapter: NativeEditorGraphAdapter, block: Graph
       run: () => { onDone(); openImport({ pageId: page.id, title: page.title ?? "", format: "csv", mergeIntoPage: true }); } },
     pointer && { id: "open-tab", label: t("blockHandle:database.openInNewTab"), en: "open in new tab", place: "open", shortcut: "openInNewTab",
       run: () => { onDone(); openPageInNewTab(page, session?.user.id); } },
+    pointer && hasDesktopTabs() && { id: "open-window", label: t("blockHandle:database.openInNewWindow"), en: "open in new window", place: "open",
+      run: () => { onDone(); openPageInNewWindow(databasePageHref(page, session?.user.id)); } },
     pointer && inSidePeek && { id: "open-full", label: t("databaseView:openAsFullPage"), en: "open as full page", place: "open",
       run: () => { onDone(); pushRoute(databasePageHref(page, session?.user.id)); } },
     pointer && { id: "open-side", label: t("blockHandle:database.openInSidePeek"), en: "open in side peek", place: "open",

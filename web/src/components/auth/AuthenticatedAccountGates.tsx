@@ -4,6 +4,7 @@ import { takeFreshAccount } from "@/lib/freshAccount";
 import { firstRunLanguage, forgetFirstRunLanguage, languageChosenAhead } from "@/lib/firstRunLanguage";
 import { firstRunSetupState, hearFirstRun, readFirstRunStepsAhead, type FirstRunState } from "@/lib/firstRunSteps";
 import { followAcrossTabs, hearTabs, tellTabs } from "@/lib/followAcrossTabs";
+import { wakeTabsBehind } from "@/lib/desktopTabs";
 import { useTranslation } from "react-i18next";
 import { api } from "@/api";
 import { authBounds, type AccountLanguagePreference, type AccountLanguageState } from "@/authWire.generated";
@@ -350,6 +351,8 @@ export function AuthenticatedAccountGates({
       await createAccountLanguageService(signedIn).save(selectedLanguage);
       if (generation !== operationGeneration.current) return;
       const settled = { page: initial.page?.id ?? null, restricted: initial.restricted, joinable: initial.joinable };
+      // The tabs behind go where this one went, awake (wakeTabsBehind).
+      wakeTabsBehind();
       tellTabs(languageTopic(session.user.id),
         { languagePreference: selectedLanguage, languageOnboardingCompleted: true, settled } satisfies LanguageWord);
       goOn(selectedLanguage, settled);

@@ -2,6 +2,7 @@ import { cacheLanguagePreference, resolvedLanguageForPreference } from "@/i18n";
 import { loadSessionWithChooser } from "@/components/auth/authenticatedModules";
 import { saveSession } from "@/lib/authSessionStore";
 import { desktopLandingHere } from "@/lib/desktopLanding";
+import { wakeTabsBehind } from "@/lib/desktopTabs";
 import { markFreshAccount } from "@/lib/freshAccount";
 import { languageChosenAhead } from "@/lib/firstRunLanguage";
 import { firstRunStepsLeft } from "@/lib/firstRunSteps";
@@ -80,6 +81,8 @@ async function settleLanguage(session: Session, preference: string, firstPage: s
     loadSessionWithChooser().then((module) => module.preloadAuthenticatedProduct()).catch(() => undefined),
     firstRunStepsLeft(session).catch(() => undefined)]);
     if (!cacheLanguagePreference(session.user.id, preference)) return null;
+    // The app's tabs behind go where this one went, awake.
+    wakeTabsBehind();
     return initial;
   } catch {
     return null;

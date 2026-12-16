@@ -4,6 +4,7 @@ import { createRoot } from "react-dom/client";
 import { announce } from "react-aria/private/live-announcer/LiveAnnouncer";
 import { putPressStyleInAtStart } from "./lib/pressStyleAtStart";
 import { keepDroppedFilesInApp } from "./lib/fileDropGuard";
+import { keepStripTabDragsOffPage } from "./lib/stripTabDragGuard";
 import { composePastedText } from "./lib/composedPastes";
 import { appStylesReady } from "./lib/appStyles";
 import { KeychainPromptNotice } from "@/components/loading/KeychainPromptNotice";
@@ -22,6 +23,7 @@ import { FirstRunPending, LocalServerFailedError, startPackagedClient } from "@/
 import { followAgentSignIns } from "@/lib/agentCodeSignIn";
 import { followKeychainPrompt, keychainPromptShowing } from "@/lib/keychainPrompt";
 import { FirstInstall } from "@/components/firstInstall/FirstInstall";
+import { wakeTabsBehind } from "@/lib/desktopTabs";
 import { ServerKeyChangedError } from "@/lib/serverKeyPin";
 import { registerServiceWorker } from "@/lib/serviceWorker";
 import { reloadAfterStartWithoutServer } from "@/lib/reloadAtRest";
@@ -39,6 +41,7 @@ import { watchFocusThroughWaits } from "@/lib/focusThroughWaits";
 import { watchPressesBehindHeldTyping } from "@/lib/pressBehindHeldTyping";
 import { watchSwitchTurns } from "@/lib/switchTurns";
 import { watchWebKitPressFocus } from "@/lib/webkitPressFocus";
+import { followDesktopMenuKeys } from "@/lib/desktopMenuKeys";
 import { settleViewportKeys } from "@/lib/iosViewport";
 import { watchSoftKeyboard } from "@/lib/softKeyboard";
 import { watchKeyboardDownEndsEditing } from "@/lib/keyboardDownEndsEditing";
@@ -72,6 +75,7 @@ import "./app/iconPalette.css";
 import "./app/optionColors.css";
 import "./app/reds.css";
 import "./app/fieldRefusal.css";
+import "./app/tabGroupColors.css";
 import "./app/pageFind.css";
 import "./app/titleChosen.css";
 import "./app/grounds.css";
@@ -122,6 +126,8 @@ if (!rootElement) {
 }
 
 keepDroppedFilesInApp();
+// A tab dragged from the desktop app's strip is never the page's to take (stripTabDragGuard.ts).
+keepStripTabDragsOffPage();
 // Text pasted in is read composed (composedPastes.ts).
 composePastedText();
 // React Aria's live announcer puts its box at the start of the body the first
@@ -212,12 +218,15 @@ function showSlow() {
   void initI18n(appWindowAccount()).then(render, render);
 }
 
-function startPackaged() {
+function startPackaged(fromFirstScreen = false) {
   // An agent may add another Leafen to the app from its conversation, past
   // the first screen (which takes its own while it shows).
   followAgentSignIns();
   void startPackagedClient(showStarting, showSlow, showUpdating).then(() => {
     started = true;
+    // Started from the first screen, the server answers: the app's other
+    // tabs, which follow the start, go on awake (lib/desktopTabs.ts).
+    if (fromFirstScreen) wakeTabsBehind();
     boot();
   }, (error: unknown) => {
     started = true;
@@ -226,7 +235,7 @@ function startPackaged() {
       // app's own server, and the page then finds it.
       const render = () => root.render(<StrictMode><FirstInstall onStartHere={() => {
         started = false;
-        startPackaged();
+        startPackaged(true);
       }} /></StrictMode>);
       void initI18n(appWindowAccount()).then(render, render);
       return;
@@ -277,6 +286,7 @@ watchTypingFade();
 watchFocusThroughWaits();
 watchSwitchTurns();
 watchWebKitPressFocus();
+followDesktopMenuKeys();
 settleViewportKeys();
 watchSoftKeyboard();
 watchKeyboardDownEndsEditing();

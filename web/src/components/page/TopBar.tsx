@@ -54,7 +54,7 @@ import { shareKeyOverMenu, shareTip, TopBarShareFace } from "./TopBarShareFace";
 import { OPEN_PAGE_SHARE_EVENT, takePendingPageShare, type OpenPageShareDetail } from "./pageShareEvents";
 import { usePageCommentSummary } from "./usePageCommentSummary";
 import { barCommentsLook, barCommentsPress, barDockedPanel, barEditedTimeShown } from "./barCommentsButton";
-import { TopBarPageMenu, usePageMenuWarm } from "./TopBarPageMenu";
+import { TopBarPageMenu, usePageMenuWarm, usePrintOpensExport } from "./TopBarPageMenu";
 import { PageDiscussionsPopover } from "../comments/PageDiscussionsPopover";
 import { usePageDiscussionsAsked } from "../comments/commentPanelEvents";
 import { titleWithClosedMentions } from "@/lib/closedMentions";
@@ -193,6 +193,7 @@ export function TopBar({
   // Another page opens with its bar showing, except one reached by going back or forward (typingFade).
   useEffect(() => { pageOpened(); }, [page?.id]);
   const [shareOpen, setShareOpen] = useState(false);
+  usePrintOpensExport(Boolean(page && session && !standalone), () => { setShareOpen(false); setMenuOpen("export"); });
   // Who else opens the page: its share's face, and its private place.
   const reach = usePageReach(session, page?.id, shareOpen ? 1 : 0);
   const onlyReader = reach === undefined ? undefined : reach === "private";

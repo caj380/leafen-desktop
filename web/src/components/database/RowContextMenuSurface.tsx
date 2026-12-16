@@ -4,6 +4,9 @@ import { Activity, type ComponentProps, memo, type ReactNode, type RefObject, us
 import { useTranslation } from "react-i18next";
 import { popoverRectOf, type PopoverRect } from "@/lib/popoverPlacement";
 import { useProductToast } from "@/lib/productToast";
+import { hasDesktopTabs } from "@/lib/desktopMenuCommands";
+import { openPageInNewWindow } from "@/lib/newWindowRequests";
+import { pageHref } from "@/lib/navigation";
 import type { TextSpan } from "@/lib/types";
 import type { DatabaseRowPageSnapshot } from "@/databaseRowPageWire.generated";
 import { rowMenuDocumentStats } from "@/lib/rowMenuDocumentStats";
@@ -369,6 +372,7 @@ export function RowContextMenuSurface({ store, options, close, onAnalytics, sugg
       moveSubject={rowSnapshot ? databaseRowMoveSubject(rowSnapshot, pressedRow ? pressedRow.title : options.rowTitle)
         : viewRow ? databaseViewRowMoveSubject(viewRow, options.rowPlace?.(viewRow)) : undefined}
       onOpenMode={(mode) => { close(); options.onOpenMode(menu.rowId, mode); }}
+      onOpenWindow={hasDesktopTabs() ? () => { close(); openPageInNewWindow(pageHref(menu.rowId)); } : undefined}
       onTrash={options.onTrash ? async () => { closeTakingRowAway(); await options.onTrash?.(menu.rowId); } : undefined}
       appTargetId={pages ? menu.rowId : undefined}
       lines={rowLines}

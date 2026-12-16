@@ -91,6 +91,7 @@
   },
   "footer": {
     "openInNewTab": "പുതിയ ടാബിൽ തുറക്കുക",
+    "copyLink": "ലിങ്ക് പകർത്തുക",
     "commandSearch": "കമാൻഡ് തിരയൽ",
     "commandSearchEdit": "ഷോർട്ട്കട്ട് എഡിറ്റ് ചെയ്യാൻ ക്ലിക്ക് ചെയ്യുക",
     "commandSearchTipHeader": "എവിടെയും തിരയുക",
@@ -124,6 +125,17 @@
     "table": "പട്ടിക",
     "database": "ഡാറ്റാബേസ്",
     "databasePage": "ഡാറ്റാബേസ്"
+  },
+  "copiedResultLink": "ഫലത്തിന്റെ ലിങ്ക് ക്ലിപ്പ്ബോർഡിലേക്ക് പകർത്തി",
+  "newTab": {
+    "placeholder": "പുതിയ ടാബിൽ തുറക്കുക…",
+    "newPage": "പുതിയ പേജ്",
+    "card": {
+      "badge": "ക്രമീകരണങ്ങൾ",
+      "breadcrumb": "Leafen / പുതിയ പേജ് സൃഷ്ടിക്കുക",
+      "title": "പുതിയ പേജ് സൃഷ്ടിക്കുക",
+      "description": "പുതിയ Leafen പേജ് സൃഷ്ടിക്കുക"
+    }
   },
   "moreFiles_one": "കൂടാതെ {{count}} എണ്ണം കൂടി",
   "moreFiles_other": "കൂടാതെ {{count}} എണ്ണം കൂടി"

@@ -11,10 +11,18 @@
       "hide": "Leafen ਲੁਕਾਓ",
       "hideOthers": "ਹੋਰ ਲੁਕਾਓ",
       "showAll": "ਸਭ ਦਿਖਾਓ",
-      "quit": "ਬੰਦ ਕਰੋ"
+      "quitWithoutSavingTabs": "ਟੈਬਾਂ ਸੰਭਾਲੇ ਬਿਨਾਂ ਬੰਦ ਕਰੋ",
+      "quit": "ਬੰਦ ਕਰੋ",
+      "exitWithoutSavingTabs": "ਟੈਬਾਂ ਸੰਭਾਲੇ ਬਿਨਾਂ ਬਾਹਰ ਨਿਕਲੋ",
+      "exit": "ਬਾਹਰ ਨਿਕਲੋ"
     },
     "file": {
       "title": "ਫਾਈਲ",
+      "newTab": "ਨਵੀਂ ਟੈਬ",
+      "newWindow": "ਨਵੀਂ ਵਿੰਡੋ",
+      "reopenClosedTab": "ਆਖਰੀ ਬੰਦ ਕੀਤੀ ਟੈਬ ਦੁਬਾਰਾ ਖੋਲ੍ਹੋ",
+      "closeTab": "ਟੈਬ ਬੰਦ ਕਰੋ",
+      "print": "ਪ੍ਰਿੰਟ…",
       "closeWindow": "ਵਿੰਡੋ ਬੰਦ ਕਰੋ"
     },
     "edit": {
@@ -23,6 +31,8 @@
       "redo": "ਮੁੜ ਕਰੋ",
       "cut": "ਕੱਟੋ",
       "copy": "ਕਾਪੀ ਕਰੋ",
+      "copyPageLink": "ਮੌਜੂਦਾ ਪੇਜ ਦਾ ਲਿੰਕ ਕਾਪੀ ਕਰੋ",
+      "copyPageName": "ਮੌਜੂਦਾ ਪੇਜ ਦਾ ਨਾਮ ਕਾਪੀ ਕਰੋ",
       "paste": "ਪੇਸਟ ਕਰੋ",
       "pasteAndMatchStyle": "ਪੇਸਟ ਕਰੋ ਅਤੇ ਸ਼ੈਲੀ ਮਿਲਾਓ",
       "selectAll": "ਸਭ ਚੁਣੋ",
@@ -32,12 +42,27 @@
     },
     "view": {
       "title": "ਵੇਖੋ",
-      "developerTools": "ਡਿਵੈਲਪਰ ਟੂਲਜ਼ ਟੌਗਲ ਕਰੋ"
+      "reload": "ਮੁੜ ਲੋਡ ਕਰੋ",
+      "forceReload": "ਜ਼ਬਰਦਸਤੀ ਮੁੜ ਲੋਡ ਕਰੋ",
+      "developerTools": "ਡਿਵੈਲਪਰ ਟੂਲਜ਼ ਟੌਗਲ ਕਰੋ",
+      "sidebar": "ਸਾਈਡਬਾਰ ਦਿਖਾਓ/ਲੁਕਾਓ",
+      "zoomIn": "ਜ਼ੂਮ ਇਨ",
+      "zoomOut": "ਜ਼ੂਮ ਆਉਟ",
+      "actualSize": "ਅਸਲ ਆਕਾਰ",
+      "fullScreen": "ਪੂਰੀ ਸਕ੍ਰੀਨ ਟੌਗਲ ਕਰੋ"
+    },
+    "history": {
+      "title": "ਇਤਿਹਾਸ",
+      "back": "ਪਿੱਛੇ",
+      "forward": "ਅੱਗੇ"
     },
     "window": {
       "title": "ਵਿੰਡੋ",
       "minimize": "ਛੋਟਾ ਕਰੋ",
       "zoom": "ਜ਼ੂਮ",
+      "maximize": "ਵੱਡਾ ਕਰੋ",
+      "previousTab": "ਪਿਛਲੀ ਟੈਬ ਦਿਖਾਓ",
+      "nextTab": "ਅਗਲੀ ਟੈਬ ਦਿਖਾਓ",
       "bringAllToFront": "ਸਾਰੇ ਸਾਹਮਣੇ ਲਿਆਓ"
     },
     "help": {
@@ -47,7 +72,8 @@
       "showLogsInExplorer": "ਐਕਸਪਲੋਰਰ ਵਿੱਚ ਲੌਗ ਦਿਖਾਓ",
       "openConsole": "ਕੰਸੋਲ ਖੋਲ੍ਹੋ",
       "documentation": "ਮਦਦ ਅਤੇ ਦਸਤਾਵੇਜ਼ ਖੋਲ੍ਹੋ",
-      "whatsNewMac": "macOS ਲਈ Leafen ਵਿੱਚ ਨਵਾਂ ਕੀ ਹੈ ਖੋਲ੍ਹੋ"
+      "whatsNewMac": "macOS ਲਈ Leafen ਵਿੱਚ ਨਵਾਂ ਕੀ ਹੈ ਖੋਲ੍ਹੋ",
+      "whatsNewWindows": "Windows ਲਈ Leafen ਵਿੱਚ ਨਵਾਂ ਕੀ ਹੈ ਖੋਲ੍ਹੋ"
     }
   },
   "update": {
@@ -62,7 +88,6 @@
   },
   "tray": {
     "serving": "ਇਹ ਵਰਕਸਪੇਸ ਸਰਵ ਹੋ ਰਿਹਾ ਹੈ",
-    "open": "Leafen ਖੋਲ੍ਹੋ",
     "toggleCommandSearch": "ਕਮਾਂਡ ਖੋਜ ਟੌਗਲ ਕਰੋ",
     "changeCommandSearchKey": "ਕਮਾਂਡ ਖੋਜ ਸ਼ਾਰਟਕੱਟ ਬਦਲੋ",
     "menuBarIcon": "ਮੀਨੂ ਬਾਰ ਵਿੱਚ Leafen ਦਿਖਾਓ",
@@ -71,12 +96,40 @@
     "openAtLogin": "ਲੌਗਇਨ 'ਤੇ Leafen ਖੋਲ੍ਹੋ",
     "quickSearch": "ਤੇਜ਼ ਖੋਜ ਚਾਲੂ ਕਰੋ",
     "keepInBackground": "ਬੈਕਗਰਾਊਂਡ ਵਿੱਚ ਰੱਖੋ",
-    "showImmediately": "ਤੁਰੰਤ ਦਿਖਾਓ"
+    "showImmediately": "ਤੁਰੰਤ ਦਿਖਾਓ",
+    "open": "Leafen ਖੋਲ੍ਹੋ"
+  },
+  "tabs": {
+    "newTab": "ਨਵੀਂ ਟੈਬ",
+    "newTabTip": "ਨਵੀਂ ਟੈਬ",
+    "back": "ਪਿੱਛੇ",
+    "forward": "ਅੱਗੇ",
+    "openSidebar": "ਸਾਈਡਬਾਰ ਖੋਲ੍ਹੋ",
+    "closeSidebar": "ਸਾਈਡਬਾਰ ਬੰਦ ਕਰੋ",
+    "closeTab": "{{title}} ਟੈਬ ਬੰਦ ਕਰੋ",
+    "untitled": "ਟੈਬ",
+    "appMenu": "ਐਪ ਮੀਨੂ",
+    "inbox": "ਇਨਬਾਕਸ",
+    "compose": "ਨਵਾਂ",
+    "newPage": "ਨਵਾਂ ਪੰਨਾ",
+    "untitledGroup": "ਬੇਨਾਮ ਗਰੁੱਪ",
+    "groupHead_one": "{{name}}, {{count}} ਟੈਬ",
+    "groupHead_other": "{{name}}, {{count}} ਟੈਬਾਂ",
+    "expandGroup": "{{name}} ਫੈਲਾਓ",
+    "collapseGroup": "{{name}} ਸਮੇਟੋ"
+  },
+  "caption": {
+    "minimize": "ਛੋਟਾ ਕਰੋ",
+    "maximize": "ਵੱਡਾ ਕਰੋ",
+    "restore": "ਰੀਸਟੋਰ ਕਰੋ",
+    "close": "ਬੰਦ ਕਰੋ"
   },
   "text": {
     "addToDictionary": "ਸ਼ਬਦਕੋਸ਼ ਵਿੱਚ ਸ਼ਾਮਲ ਕਰੋ",
     "disableSpellCheck": "ਸਪੈਲ ਚੈੱਕ ਬੰਦ ਕਰੋ",
     "enableSpellCheck": "ਸਪੈਲ ਚੈੱਕ ਚਾਲੂ ਕਰੋ",
+    "openLinkInNewTab": "ਲਿੰਕ ਨੂੰ ਨਵੀਂ ਟੈਬ ਵਿੱਚ ਖੋਲ੍ਹੋ",
+    "openLinkInNewWindow": "ਲਿੰਕ ਨੂੰ ਨਵੀਂ ਵਿੰਡੋ ਵਿੱਚ ਖੋਲ੍ਹੋ",
     "openLinkInBrowser": "ਲਿੰਕ ਨੂੰ ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ਖੋਲ੍ਹੋ",
     "copyEmail": "ਈਮੇਲ ਪਤਾ ਕਾਪੀ ਕਰੋ",
     "copyLink": "ਲਿੰਕ ਕਾਪੀ ਕਰੋ",

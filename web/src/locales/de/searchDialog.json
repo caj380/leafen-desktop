@@ -91,6 +91,7 @@
   },
   "footer": {
     "openInNewTab": "In neuem Tab öffnen",
+    "copyLink": "Link kopieren",
     "commandSearch": "Direktsuche",
     "commandSearchEdit": "Hier klicken, um Tastaturkürzel zu bearbeiten",
     "commandSearchTipHeader": "Suche überall verwenden",
@@ -124,6 +125,17 @@
     "table": "Tabelle",
     "database": "Datenbank",
     "databasePage": "Datenbank"
+  },
+  "copiedResultLink": "Link zum Ergebnis wurde in die Zwischenablage kopiert",
+  "newTab": {
+    "placeholder": "In neuem Tab öffnen ...",
+    "newPage": "Neue Seite",
+    "card": {
+      "badge": "Einstellungen",
+      "breadcrumb": "Leafen / Neue Seite erstellen",
+      "title": "Neue Seite erstellen",
+      "description": "Eine neue Leafen-Seite erstellen"
+    }
   },
   "moreFiles_one": "und {{count}} weitere",
   "moreFiles_other": "und {{count}} weitere"

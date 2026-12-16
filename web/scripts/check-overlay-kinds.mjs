@@ -94,6 +94,7 @@ const ALLOWED = [
   ['components/settings/WorkspaceConnectionsSection.tsx', 'restoreFocus', "gives none back: a menu in the settings window, kept as before the kinds"],
   ['components/settings/WorkspaceLandingPage.tsx', 'restoreFocus', "gives it back itself to its button as Escape closes it"],
   ['components/shortcuts/ShortcutsTabRow.tsx', 'restoreFocus', "gives none back, kept as before the kinds"],
+  ['components/desktop/DesktopTextMenu.tsx', 'restoreFocus', "gives it back itself: Escape puts back the text chosen at the press"],
   ['components/sidebar/SidebarActionMenu.tsx', 'restoreFocus', "gives it back itself: to its button in a window, on the page as its caller's close says"],
   ['components/updates/InboxRowCard.tsx', 'restoreFocus', "gives none back, kept as before the kinds"],
   // followsText: false — the selection toolbar's color and turn-into menus, opened from its buttons.

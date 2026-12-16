@@ -11,10 +11,18 @@
       "hide": "Ocultar Leafen",
       "hideOthers": "Ocultar otros",
       "showAll": "Mostrar todo",
-      "quit": "Salir"
+      "quitWithoutSavingTabs": "Salir sin guardar las pestañas",
+      "quit": "Salir",
+      "exitWithoutSavingTabs": "Salir sin guardar las pestañas",
+      "exit": "Salir"
     },
     "file": {
       "title": "Archivo",
+      "newTab": "Nueva pestaña",
+      "newWindow": "Nueva ventana",
+      "reopenClosedTab": "Reabrir la última pestaña cerrada",
+      "closeTab": "Cerrar pestaña",
+      "print": "Imprimir…",
       "closeWindow": "Cerrar ventana"
     },
     "edit": {
@@ -23,6 +31,8 @@
       "redo": "Rehacer",
       "cut": "Cortar",
       "copy": "Copiar",
+      "copyPageLink": "Copiar enlace a la página actual",
+      "copyPageName": "Copiar nombre de la página actual",
       "paste": "Pegar",
       "pasteAndMatchStyle": "Pegar y ajustar el estilo",
       "selectAll": "Seleccionar todo",
@@ -32,12 +42,27 @@
     },
     "view": {
       "title": "Ver",
-      "developerTools": "Alternar herramientas para desarrolladores"
+      "reload": "Recargar",
+      "forceReload": "Forzar recarga",
+      "developerTools": "Alternar herramientas para desarrolladores",
+      "sidebar": "Mostrar/ocultar barra lateral",
+      "zoomIn": "Acercar",
+      "zoomOut": "Alejar",
+      "actualSize": "Tamaño real",
+      "fullScreen": "Alternar pantalla completa"
+    },
+    "history": {
+      "title": "Historial",
+      "back": "Atrás",
+      "forward": "Siguiente"
     },
     "window": {
       "title": "Ventana",
       "minimize": "Minimizar",
       "zoom": "Zoom",
+      "maximize": "Maximizar",
+      "previousTab": "Mostrar pestaña anterior",
+      "nextTab": "Mostrar pestaña siguiente",
       "bringAllToFront": "Traer todo al frente"
     },
     "help": {
@@ -47,7 +72,8 @@
       "showLogsInExplorer": "Mostrar registros en el Explorador",
       "openConsole": "Abrir consola",
       "documentation": "Abrir ayuda y documentación",
-      "whatsNewMac": "Abrir las novedades de Leafen para macOS"
+      "whatsNewMac": "Abrir las novedades de Leafen para macOS",
+      "whatsNewWindows": "Abrir las novedades de Leafen para Windows"
     }
   },
   "update": {
@@ -62,7 +88,6 @@
   },
   "tray": {
     "serving": "Sirviendo este espacio de trabajo",
-    "open": "Abrir Leafen",
     "toggleCommandSearch": "Activar/desactivar Atajo de búsqueda",
     "changeCommandSearchKey": "Cambiar el atajo de búsqueda",
     "menuBarIcon": "Mostrar Leafen en la barra de menú",
@@ -71,12 +96,41 @@
     "openAtLogin": "Abrir Leafen al iniciar sesión",
     "quickSearch": "Activar Búsqueda rápida",
     "keepInBackground": "Mantener en segundo plano",
-    "showImmediately": "Mostrar de inmediato"
+    "showImmediately": "Mostrar de inmediato",
+    "open": "Abrir Leafen"
+  },
+  "tabs": {
+    "newTab": "Nueva pestaña",
+    "newTabTip": "Nueva pestaña",
+    "back": "Atrás",
+    "forward": "Adelante",
+    "openSidebar": "Abrir barra lateral",
+    "closeSidebar": "Cerrar barra lateral",
+    "closeTab": "Cerrar pestaña, {{title}}",
+    "untitled": "Pestaña",
+    "appMenu": "Menú de la app",
+    "inbox": "Bandeja de entrada",
+    "compose": "Nuevo",
+    "newPage": "Nueva página",
+    "untitledGroup": "Grupo sin título",
+    "groupHead_one": "{{name}}, {{count}} pestaña",
+    "groupHead_many": "{{name}}, {{count}} pestañas",
+    "groupHead_other": "{{name}}, {{count}} pestañas",
+    "expandGroup": "Expandir {{name}}",
+    "collapseGroup": "Contraer {{name}}"
+  },
+  "caption": {
+    "minimize": "Minimizar",
+    "maximize": "Maximizar",
+    "restore": "Restaurar",
+    "close": "Cerrar"
   },
   "text": {
     "addToDictionary": "Agregar al diccionario",
     "disableSpellCheck": "Desactivar el corrector ortográfico",
     "enableSpellCheck": "Activar el corrector ortográfico",
+    "openLinkInNewTab": "Abrir enlace en una nueva pestaña",
+    "openLinkInNewWindow": "Abrir enlace en una nueva ventana",
     "openLinkInBrowser": "Abrir enlace en el navegador",
     "copyEmail": "Copiar dirección de correo electrónico",
     "copyLink": "Copiar enlace",

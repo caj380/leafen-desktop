@@ -5,6 +5,7 @@ import { nativeWorkspaceFileIdFromLocator } from "./workspaceFileTransport";
 import { namesReadNow, titleWithClosedMentions } from "./closedMentions";
 import { subscribePeopleDirectory } from "./peopleDirectory";
 import type { TextSpan } from "./types";
+import { reportDesktopTabChrome, reportDesktopTabUnread } from "./desktopTabs";
 
 const FAVICON_MARKER = "leafen-dynamic-favicon";
 
@@ -87,8 +88,37 @@ function windowTitle() {
   return viewName ? `${count}${name} | ${viewName} | Leafen` : `${count}${name} | Leafen`;
 }
 
-// The icon the window shows now, kept through a reload of the address.
+// The screen's name on its tab in the desktop app's strip (desktopTabs.ts):
+// the tab names the page alone, without the count or " | Leafen". A screen
+// still opening names none: its tab keeps the name it has, an empty skeleton
+// on a new tab (2026-11-13: it read "Leafen" for the 0.3–3 seconds a page
+// loaded).
+function tabName() {
+  if (cover) return namedFor(cover.name);
+  if (shown.opening) return "";
+  if (shown.plain) return namedFor(titleWithClosedMentions(shown.title, shown.titleSpans));
+  return namedFor(titleWithClosedMentions(shown.title, shown.titleSpans)) || "Leafen";
+}
+
+// The icon the window shows now, kept through a reload of the address. On
+// its tab only its own shows: a page or database with no icon and a screen
+// showing the app's mark draw none there — the tab shows the name only, its
+// first letters when narrow.
 let shownIcon = "";
+
+function ownIcon(href: string) {
+  if (!href || href === APP_FAVICON_HREF) return "";
+  try {
+    return new URL(href, window.location.href).pathname === "/favicon.ico" ? "" : href;
+  } catch {
+    return href;
+  }
+}
+
+function tellTab() {
+  if (typeof document === "undefined") return;
+  reportDesktopTabChrome(tabName(), cover ? "" : ownIcon(shownIcon), cover ? "" : shown.pageId ?? "");
+}
 
 /**
  * Names the window and its tab after a first run's step covering the app
@@ -100,10 +130,12 @@ export function coverDocumentChrome(name: string): () => void {
   cover = mine;
   keptThroughReload = false;
   if (typeof document !== "undefined") document.title = windowTitle();
+  tellTab();
   return () => {
     if (cover !== mine) return;
     cover = null;
     if (typeof document !== "undefined") document.title = windowTitle();
+    tellTab();
   };
 }
 
@@ -111,6 +143,7 @@ export function coverDocumentChrome(name: string): () => void {
 export function setDocumentViewName(name: string | null) {
   viewName = name?.trim() || null;
   if (typeof document !== "undefined" && !keptThroughReload) document.title = windowTitle();
+  tellTab();
 }
 
 const unreadListeners = new Set<() => void>();
@@ -121,6 +154,7 @@ export function setDocumentUnread(count: number) {
   const changed = next !== unreadCount;
   unreadCount = next;
   if (typeof document !== "undefined" && !keptThroughReload) document.title = windowTitle();
+  reportDesktopTabUnread(next);
   if (changed) unreadListeners.forEach((listener) => listener());
 }
 
@@ -143,6 +177,7 @@ if (typeof document !== "undefined") {
     const title = windowTitle();
     if (document.title === title) return;
     document.title = title;
+    tellTab();
   });
 }
 
@@ -152,7 +187,8 @@ export function setDocumentChrome({ title, titleSpans, iconHref, plain = false, 
   titleSpans?: readonly TextSpan[];
   iconHref?: string;
   plain?: boolean;
-  /** The page whose own name and icon these are. */
+  /** The page whose own name and icon these are: in the Mac and Windows
+   *  apps its other tabs take them too (desktop/window_tabs_names.go). */
   pageId?: string;
   /** The screen that comes has yet to name itself (resetDocumentChrome). */
   opening?: boolean;
@@ -163,6 +199,7 @@ export function setDocumentChrome({ title, titleSpans, iconHref, plain = false, 
   keptThroughReload = false;
   document.title = windowTitle();
   showIcon(iconHref || APP_FAVICON_HREF);
+  tellTab();
 }
 
 // The window's icon is the page head's own icon link, its address changed.
@@ -234,7 +271,8 @@ export function holdDocumentChrome(next: { title: string; titleSpans?: readonly 
 
 /**
  * The window named "Leafen", as a screen with no name of its own; `opening`
- * while the screen that comes has yet to name itself.
+ * while the screen that comes has yet to name itself, its tab in the Mac and
+ * Windows apps meanwhile keeping the name it has (tabName).
  */
 export function resetDocumentChrome(opening = false) {
   setDocumentChrome({ title: "Leafen", iconHref: APP_FAVICON_HREF, opening });

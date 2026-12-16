@@ -8,6 +8,8 @@
   gap: 8px;
   padding: 8px 12px;
 }
+/* In the Mac and Windows apps the search is 6px under the strip of tabs. */
+.topArea[data-in-strip="true"] { padding-top: 6px; }
 /* With no home row (a guest's), the list starts 6px under the search. */
 .topArea[data-top-rows="none"] {
   padding-bottom: 6px;
@@ -21,6 +23,17 @@
 }
 
 .headerSpacer { flex: 1 1 auto; }
+
+/* In the Mac and Windows apps the strip draws this row (SidebarTopActions):
+   it takes no room and is not seen, and "새로" is moved where the strip's is. */
+.headerRow[data-in-strip="true"] {
+  position: absolute;
+  top: 0;
+  inset-inline-start: 0;
+  height: 0;
+  overflow: visible;
+  visibility: hidden;
+}
 
 /* At the top the switcher takes the row's room and its menu opens down. */
 .headerRow .workspaceSwitcher {

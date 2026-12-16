@@ -5,12 +5,13 @@ import styles from "./SearchRowEnter.module.css";
  * The Enter sign "↵" at a search row's end. Search keeps its room on
  * every row and never shows it on a found or visited page — not on the chosen
  * row, under the pointer or after the arrows: the room only ends the title and its place 50px
- * before the row's end. It points back as the screen reads (styles.css,
+ * before the row's end. The "새 페이지" row of a search for a new tab shows it
+ * while chosen (SearchNewTab). It points back as the screen reads (styles.css,
  * `arrow-elbow-down-left`).
  */
-export function SearchRowEnter() {
+export function SearchRowEnter({ shown = false }: { shown?: boolean }) {
   return (
-    <span className={styles.enter} data-search-row-enter="" aria-hidden="true">
+    <span className={styles.enter} data-search-row-enter={shown ? "shown" : ""} aria-hidden="true">
       <ReturnKeyIcon size="tiny" />
     </span>
   );

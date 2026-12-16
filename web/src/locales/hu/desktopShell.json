@@ -11,10 +11,18 @@
       "hide": "Leafen elrejtése",
       "hideOthers": "Többiek elrejtése",
       "showAll": "Összes megjelenítése",
-      "quit": "Kilépés"
+      "quitWithoutSavingTabs": "Kilépés a lapok mentése nélkül",
+      "quit": "Kilépés",
+      "exitWithoutSavingTabs": "Kilépés a lapok mentése nélkül",
+      "exit": "Kilépés"
     },
     "file": {
       "title": "Fájl",
+      "newTab": "Új lap",
+      "newWindow": "Új ablak",
+      "reopenClosedTab": "Utoljára bezárt lap újranyitása",
+      "closeTab": "Lap bezárása",
+      "print": "Nyomtatás…",
       "closeWindow": "Ablak bezárása"
     },
     "edit": {
@@ -23,6 +31,8 @@
       "redo": "Újra",
       "cut": "Kivágás",
       "copy": "Másolás",
+      "copyPageLink": "Hivatkozás másolása az aktuális oldalra",
+      "copyPageName": "Az aktuális oldal nevének másolása",
       "paste": "Beillesztés",
       "pasteAndMatchStyle": "Beillesztés és stílus egyeztetése",
       "selectAll": "Összes kijelölése",
@@ -32,12 +42,27 @@
     },
     "view": {
       "title": "Nézet",
-      "developerTools": "Fejlesztői eszközök"
+      "reload": "Újratöltés",
+      "forceReload": "Kényszerített újratöltés",
+      "developerTools": "Fejlesztői eszközök",
+      "sidebar": "Oldalsáv megjelenítése/elrejtése",
+      "zoomIn": "Nagyítás",
+      "zoomOut": "Kicsinyítés",
+      "actualSize": "Tényleges méret",
+      "fullScreen": "Teljes képernyő be/ki"
+    },
+    "history": {
+      "title": "Előzmények",
+      "back": "Vissza",
+      "forward": "Előre"
     },
     "window": {
       "title": "Ablak",
       "minimize": "Kis méret",
       "zoom": "Nagyítás",
+      "maximize": "Nagy méret",
+      "previousTab": "Előző lap megjelenítése",
+      "nextTab": "Következő lap megjelenítése",
       "bringAllToFront": "Összes előrehozása"
     },
     "help": {
@@ -47,7 +72,8 @@
       "showLogsInExplorer": "Naplók megjelenítése az Intézőben",
       "openConsole": "Konzol megnyitása",
       "documentation": "Súgó és dokumentáció megnyitása",
-      "whatsNewMac": "A Leafen újdonságainak megnyitása macOS-en"
+      "whatsNewMac": "A Leafen újdonságainak megnyitása macOS-en",
+      "whatsNewWindows": "A Leafen újdonságainak megnyitása Windows rendszeren"
     }
   },
   "update": {
@@ -62,7 +88,6 @@
   },
   "tray": {
     "serving": "A munkaterület kiszolgálása",
-    "open": "Leafen megnyitása",
     "toggleCommandSearch": "Parancskeresés be- és kikapcsolása",
     "changeCommandSearchKey": "Parancskeresés gyorsbillentyűjének módosítása",
     "menuBarIcon": "Leafen megjelenítése a menüsorban",
@@ -71,12 +96,40 @@
     "openAtLogin": "Leafen megnyitása bejelentkezéskor",
     "quickSearch": "Gyorskeresés engedélyezése",
     "keepInBackground": "Futás a háttérben",
-    "showImmediately": "Azonnali megjelenítés"
+    "showImmediately": "Azonnali megjelenítés",
+    "open": "Leafen megnyitása"
+  },
+  "tabs": {
+    "newTab": "Új lap",
+    "newTabTip": "Új lap",
+    "back": "Vissza",
+    "forward": "Előre",
+    "openSidebar": "Oldalsáv megnyitása",
+    "closeSidebar": "Oldalsáv bezárása",
+    "closeTab": "{{title}} lap bezárása",
+    "untitled": "Lap",
+    "appMenu": "Alkalmazásmenü",
+    "inbox": "Beérkezett",
+    "compose": "Új",
+    "newPage": "Új oldal",
+    "untitledGroup": "Névtelen csoport",
+    "groupHead_one": "{{name}}, {{count}} lap",
+    "groupHead_other": "{{name}}, {{count}} lap",
+    "expandGroup": "{{name}} kibontása",
+    "collapseGroup": "{{name}} összecsukása"
+  },
+  "caption": {
+    "minimize": "Minimalizálás",
+    "maximize": "Maximalizálás",
+    "restore": "Visszaállítás",
+    "close": "Bezárás"
   },
   "text": {
     "addToDictionary": "Hozzáadás a szótárhoz",
     "disableSpellCheck": "Helyesírás-ellenőrzés kikapcsolása",
     "enableSpellCheck": "Helyesírás-ellenőrzés bekapcsolása",
+    "openLinkInNewTab": "Hivatkozás megnyitása új lapon",
+    "openLinkInNewWindow": "Hivatkozás megnyitása új ablakban",
     "openLinkInBrowser": "Hivatkozás megnyitása böngészőben",
     "copyEmail": "E-mail-cím másolása",
     "copyLink": "Hivatkozás másolása",

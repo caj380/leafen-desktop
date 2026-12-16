@@ -11,10 +11,18 @@
       "hide": "Скриване на Leafen",
       "hideOthers": "Скриване на другите",
       "showAll": "Показване на всички",
-      "quit": "Изход"
+      "quitWithoutSavingTabs": "Изход без запазване на разделите",
+      "quit": "Изход",
+      "exitWithoutSavingTabs": "Изход без запазване на разделите",
+      "exit": "Изход"
     },
     "file": {
       "title": "Файл",
+      "newTab": "Нов раздел",
+      "newWindow": "Нов прозорец",
+      "reopenClosedTab": "Повторно отваряне на последния затворен раздел",
+      "closeTab": "Затваряне на раздела",
+      "print": "Печат…",
       "closeWindow": "Затворете прозореца"
     },
     "edit": {
@@ -23,6 +31,8 @@
       "redo": "Повтаряне",
       "cut": "Изрязване",
       "copy": "Копиране",
+      "copyPageLink": "Копиране на връзката към текущата страница",
+      "copyPageName": "Копиране на името на текущата страница",
       "paste": "Поставяне",
       "pasteAndMatchStyle": "Поставяне със съответстващ стил",
       "selectAll": "Избиране на всичко",
@@ -32,12 +42,27 @@
     },
     "view": {
       "title": "Изглед",
-      "developerTools": "Превключване на инструменти за разработчици"
+      "reload": "Презареждане",
+      "forceReload": "Принудително презареждане",
+      "developerTools": "Превключване на инструменти за разработчици",
+      "sidebar": "Показване/скриване на страничната лента",
+      "zoomIn": "Увеличаване",
+      "zoomOut": "Намаляване",
+      "actualSize": "Действителен размер",
+      "fullScreen": "Превключване на цял екран"
+    },
+    "history": {
+      "title": "История",
+      "back": "Назад",
+      "forward": "Напред"
     },
     "window": {
       "title": "Прозорец",
       "minimize": "Минимизиране",
       "zoom": "Мащабиране",
+      "maximize": "Максимизиране",
+      "previousTab": "Показване на предишния раздел",
+      "nextTab": "Показване на следващия раздел",
       "bringAllToFront": "Извеждане на всички отпред"
     },
     "help": {
@@ -47,7 +72,8 @@
       "showLogsInExplorer": "Показване на дневниците в Проводник",
       "openConsole": "Отваряне на конзолата",
       "documentation": "Отваряне на помощ и документация",
-      "whatsNewMac": "Отваряне на „Какво е ново в Leafen“ за macOS"
+      "whatsNewMac": "Отваряне на „Какво е ново в Leafen“ за macOS",
+      "whatsNewWindows": "Отваряне на „Какво ново“ в Leafen за Windows"
     }
   },
   "update": {
@@ -62,7 +88,6 @@
   },
   "tray": {
     "serving": "Обслужване на това работно пространство",
-    "open": "Отворете Leafen",
     "toggleCommandSearch": "Превключване на търсенето на команди",
     "changeCommandSearchKey": "Промяна на клавишната комбинация за търсене на команди",
     "menuBarIcon": "Показване на Leafen в лентата с менюта",
@@ -71,12 +96,40 @@
     "openAtLogin": "Отваряне на Leafen при влизане",
     "quickSearch": "Включване на бързо търсене",
     "keepInBackground": "Оставане във фонов режим",
-    "showImmediately": "Показване веднага"
+    "showImmediately": "Показване веднага",
+    "open": "Отворете Leafen"
+  },
+  "tabs": {
+    "newTab": "Нов раздел",
+    "newTabTip": "Нов раздел",
+    "back": "Назад",
+    "forward": "Напред",
+    "openSidebar": "Отваряне на страничната лента",
+    "closeSidebar": "Затваряне на страничната лента",
+    "closeTab": "Затвори раздел, {{title}}",
+    "untitled": "Раздел",
+    "appMenu": "Меню на приложението",
+    "inbox": "Входящи",
+    "compose": "Ново",
+    "newPage": "Нова страница",
+    "untitledGroup": "Група без заглавие",
+    "groupHead_one": "{{name}}, {{count}} раздел",
+    "groupHead_other": "{{name}}, {{count}} раздела",
+    "expandGroup": "Разгъване на {{name}}",
+    "collapseGroup": "Свиване на {{name}}"
+  },
+  "caption": {
+    "minimize": "Минимизиране",
+    "maximize": "Увеличаване",
+    "restore": "Възстановяване",
+    "close": "Затваряне"
   },
   "text": {
     "addToDictionary": "Добавяне в речника",
     "disableSpellCheck": "Изключване на проверката на правописа",
     "enableSpellCheck": "Включване на проверката на правописа",
+    "openLinkInNewTab": "Отваряне на връзката в нов раздел",
+    "openLinkInNewWindow": "Отваряне на връзката в нов прозорец",
     "openLinkInBrowser": "Отваряне на връзката в браузъра",
     "copyEmail": "Копиране на имейл адреса",
     "copyLink": "Копиране на връзката",

@@ -11,10 +11,18 @@
       "hide": "Skjul Leafen",
       "hideOthers": "Skjul andre",
       "showAll": "Vis alle",
-      "quit": "Afslut"
+      "quitWithoutSavingTabs": "Afslut uden at gemme faner",
+      "quit": "Afslut",
+      "exitWithoutSavingTabs": "Afslut uden at gemme faner",
+      "exit": "Afslut"
     },
     "file": {
       "title": "Fil",
+      "newTab": "Ny fane",
+      "newWindow": "Nyt vindue",
+      "reopenClosedTab": "Genåbn senest lukkede fane",
+      "closeTab": "Luk fane",
+      "print": "Udskriv…",
       "closeWindow": "Luk vindue"
     },
     "edit": {
@@ -23,6 +31,8 @@
       "redo": "Annullér fortryd",
       "cut": "Klip",
       "copy": "Kopiér",
+      "copyPageLink": "Kopiér link til nuværende side",
+      "copyPageName": "Kopiér navnet på nuværende side",
       "paste": "Indsæt",
       "pasteAndMatchStyle": "Indsæt og tilpas typografi",
       "selectAll": "Vælg alle",
@@ -32,12 +42,27 @@
     },
     "view": {
       "title": "Vis",
-      "developerTools": "Slå udviklerværktøjer til/fra"
+      "reload": "Genindlæs",
+      "forceReload": "Gennemtving genindlæsning",
+      "developerTools": "Slå udviklerværktøjer til/fra",
+      "sidebar": "Vis/skjul sidemenu",
+      "zoomIn": "Zoom ind",
+      "zoomOut": "Zoom ud",
+      "actualSize": "Faktisk størrelse",
+      "fullScreen": "Slå fuld skærm til/fra"
+    },
+    "history": {
+      "title": "Historik",
+      "back": "Tilbage",
+      "forward": "Fremad"
     },
     "window": {
       "title": "Vindue",
       "minimize": "Minimer",
       "zoom": "Zoom",
+      "maximize": "Maksimer",
+      "previousTab": "Vis forrige fane",
+      "nextTab": "Vis næste fane",
       "bringAllToFront": "Bring alle til forsiden"
     },
     "help": {
@@ -47,7 +72,8 @@
       "showLogsInExplorer": "Vis logfiler i Stifinder",
       "openConsole": "Åbn Konsol",
       "documentation": "Åbn hjælp og dokumentation",
-      "whatsNewMac": "Åbn Hvad er nyt i Leafen til macOS"
+      "whatsNewMac": "Åbn Hvad er nyt i Leafen til macOS",
+      "whatsNewWindows": "Åbn Hvad er nyt i Leafen til Windows"
     }
   },
   "update": {
@@ -62,7 +88,6 @@
   },
   "tray": {
     "serving": "Serverer arbejdsområdet",
-    "open": "Åbn Leafen",
     "toggleCommandSearch": "Slå kommandosøgning til/fra",
     "changeCommandSearchKey": "Skift genvej til Kommandosøgning",
     "menuBarIcon": "Vis Leafen i menulinjen",
@@ -71,12 +96,40 @@
     "openAtLogin": "Åbn Leafen ved login",
     "quickSearch": "Aktivér hurtig søgning",
     "keepInBackground": "Kør i baggrunden",
-    "showImmediately": "Vis øjeblikkeligt"
+    "showImmediately": "Vis øjeblikkeligt",
+    "open": "Åbn Leafen"
+  },
+  "tabs": {
+    "newTab": "Ny fane",
+    "newTabTip": "Ny fane",
+    "back": "Tilbage",
+    "forward": "Fremad",
+    "openSidebar": "Åbn sidemenu",
+    "closeSidebar": "Luk sidemenu",
+    "closeTab": "Luk fanen, {{title}}",
+    "untitled": "Fane",
+    "appMenu": "Appmenu",
+    "inbox": "Indbakke",
+    "compose": "Ny",
+    "newPage": "Ny side",
+    "untitledGroup": "Gruppe uden titel",
+    "groupHead_one": "{{name}}, {{count}} fane",
+    "groupHead_other": "{{name}}, {{count}} faner",
+    "expandGroup": "Udvid {{name}}",
+    "collapseGroup": "Skjul {{name}}"
+  },
+  "caption": {
+    "minimize": "Minimer",
+    "maximize": "Maksimer",
+    "restore": "Gendan",
+    "close": "Luk"
   },
   "text": {
     "addToDictionary": "Tilføj til ordbog",
     "disableSpellCheck": "Deaktiver stavekontrol",
     "enableSpellCheck": "Aktivér stavekontrol",
+    "openLinkInNewTab": "Åbn link i ny fane",
+    "openLinkInNewWindow": "Åbn link i nyt vindue",
     "openLinkInBrowser": "Åbn linket i browseren",
     "copyEmail": "Kopiér e-mailadresse",
     "copyLink": "Kopiér link",

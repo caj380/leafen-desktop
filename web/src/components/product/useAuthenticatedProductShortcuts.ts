@@ -1,9 +1,10 @@
 import type { ProductStatusSink } from "@/lib/productStatus";
 import { i18next } from "@/i18n";
 import { useEffect, useRef } from "react";
-import { copyPageLink } from "@/components/editor/pageLinkClipboard";
+import { copyPageLink, copyPageName } from "@/components/editor/pageLinkClipboard";
 import { aloneDatabaseLinkTarget } from "@/components/page/aloneDatabaseFavorite";
 import { onDesktopMenuCommand } from "@/lib/desktopMenuCommands";
+import { awaitDesktopTabName, listenForNewTabSearch, onCopyTabLink } from "@/lib/desktopTabs";
 import { matchesKeyboardShortcut } from "@/lib/keyboardShortcuts";
 import { pageLinkToCopy } from "@/lib/databasePageLink";
 import { pushRoute } from "@/lib/router";
@@ -70,13 +71,19 @@ export function useAuthenticatedProductShortcuts({
     // Search asked for elsewhere, as a wiki's "검색" (searchRequest.ts).
     const onRequest = () => handlers.current.onOpenSearch();
     window.addEventListener(SEARCH_REQUEST, onRequest);
+    // The desktop app's ⌘T and its strip's "+": a search whose page opens in a
+    // new tab (desktopTabs.ts).
+    const stopNewTab = listenForNewTabSearch(() => handlers.current.onOpenSearch());
     // The desktop app's command search, ⇧⌘K from anywhere (desktopMenuCommands.ts);
     // its own window opens its search as it starts (quickSearchWindow.ts).
     const stopCommandSearch = onDesktopMenuCommand("openSearch", () => handlers.current.onOpenSearch());
     if (isQuickSearchWindow()) handlers.current.onOpenSearch();
+    // The signed-in app names its tab from its screens (documentChrome.ts).
+    awaitDesktopTabName();
     return () => {
       window.removeEventListener("keydown", onQuickFind);
       window.removeEventListener(SEARCH_REQUEST, onRequest);
+      stopNewTab();
       stopCommandSearch();
     };
   }, [quickFindEnabled]);
@@ -89,17 +96,19 @@ export function useAuthenticatedProductShortcuts({
   const reader = useRef(userId);
   reader.current = userId;
   useEffect(() => {
-    // The page's link — ⌘L. A database opened alone gives its own
-    // (aloneDatabaseFavorite.ts); the link is the one the page's bar copies
-    // (pageLinkToCopy).
+    // The page's link, or its name as a link — Edit › 현재 페이지 링크 복사
+    // (⌘L) and 현재 페이지의 이름 복사 (⌥⌘L), which the Mac app's menu bar
+    // asks for (desktopMenuCommands.ts); its ⌥⌘L is the menu's.
+    // A database opened alone gives its own (aloneDatabaseFavorite.ts); the
+    // link is the one the page's bar copies (pageLinkToCopy).
     const target = () => aloneDatabaseLinkTarget()
       ?? (drawn.current && !drawn.current.inTrash ? drawn.current : null);
-    const copy = () => {
+    const copy = (named: boolean) => {
       const shown = target();
       if (!shown) return;
       const block = shown.id !== drawn.current?.id;
       const url = pageLinkToCopy(listed.current.find((page) => page.id === shown.id) ?? { id: shown.id, kind: block ? "database" : undefined }, undefined);
-      void copyPageLink(url, shown.id, shown.title).then((ok) => {
+      void (named ? copyPageName : copyPageLink)(url, shown.id, shown.title).then((ok) => {
         const copied = block ? "blockHandle:database.copiedLink" : "topBar:copiedPageLink";
         handlers.current.onStatus(ok ? i18next.t(copied) : i18next.t("appShell:couldntCopyLink"), ok ? "default" : "error");
       });
@@ -107,11 +116,23 @@ export function useAuthenticatedProductShortcuts({
     const onCopyPageLink = (event: KeyboardEvent) => {
       if (!target() || !matchesKeyboardShortcut("copyPageLink", event)) return;
       event.preventDefault();
-      copy();
+      copy(false);
     };
     window.addEventListener("keydown", onCopyPageLink);
+    const stopLink = onDesktopMenuCommand("copyPageLink", () => copy(false));
+    const stopName = onDesktopMenuCommand("copyPageName", () => copy(true));
+    // The desktop app's tab menu "링크 복사" for a tab whose page hasn't opened
+    // since the app started: this page copies that one's link.
+    const stopTab = onCopyTabLink((url, pageId, title) => {
+      void copyPageLink(url, pageId, title).then((ok) => {
+        handlers.current.onStatus(ok ? i18next.t("topBar:copiedPageLink") : i18next.t("appShell:couldntCopyLink"), ok ? "default" : "error");
+      });
+    });
     return () => {
       window.removeEventListener("keydown", onCopyPageLink);
+      stopLink();
+      stopName();
+      stopTab();
     };
   }, []);
 

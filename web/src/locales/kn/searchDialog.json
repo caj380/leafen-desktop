@@ -91,6 +91,7 @@
   },
   "footer": {
     "openInNewTab": "ಹೊಸ ಟ್ಯಾಬ್ನಲ್ಲಿ ತೆರೆಯಿರಿ",
+    "copyLink": "ಲಿಂಕ್ ನಕಲಿಸಿ",
     "commandSearch": "ಕಮಾಂಡ್ ಹುಡುಕಾಟ",
     "commandSearchEdit": "ಶಾರ್ಟ್ಕಟ್ ಸಂಪಾದಿಸಲು ಕ್ಲಿಕ್ ಮಾಡಿ",
     "commandSearchTipHeader": "ಎಲ್ಲೆಡೆ ಹುಡುಕಾಟ ಬಳಸಿ",
@@ -124,6 +125,17 @@
     "table": "ಕೋಷ್ಟಕ",
     "database": "ಡೇಟಾಬೇಸ್",
     "databasePage": "ಡೇಟಾಬೇಸ್"
+  },
+  "copiedResultLink": "ಫಲಿತಾಂಶದ ಲಿಂಕ್ ಅನ್ನು ಕ್ಲಿಪ್ಬೋರ್ಡ್ಗೆ ನಕಲಿಸಲಾಗಿದೆ",
+  "newTab": {
+    "placeholder": "ಹೊಸ ಟ್ಯಾಬ್ನಲ್ಲಿ ತೆರೆಯಿರಿ…",
+    "newPage": "ಹೊಸ ಪುಟ",
+    "card": {
+      "badge": "ಸೆಟ್ಟಿಂಗ್ಗಳು",
+      "breadcrumb": "Leafen / ಹೊಸ ಪುಟ ರಚಿಸಿ",
+      "title": "ಹೊಸ ಪುಟ ರಚಿಸಿ",
+      "description": "ಹೊಸ Leafen ಪುಟವನ್ನು ರಚಿಸಿ"
+    }
   },
   "moreFiles_one": "ಮತ್ತು ಇನ್ನೂ {{count}}",
   "moreFiles_other": "ಮತ್ತು ಇನ್ನೂ {{count}}"

@@ -11,10 +11,18 @@
       "hide": "Leafen ஐ மறை",
       "hideOthers": "மற்றவற்றை மறை",
       "showAll": "அனைத்தையும் காட்டு",
-      "quit": "வெளியேறு"
+      "quitWithoutSavingTabs": "தாவல்களைச் சேமிக்காமல் வெளியேறு",
+      "quit": "வெளியேறு",
+      "exitWithoutSavingTabs": "தாவல்களைச் சேமிக்காமல் வெளியேறு",
+      "exit": "வெளியேறு"
     },
     "file": {
       "title": "கோப்பு",
+      "newTab": "புதிய தாவல்",
+      "newWindow": "புதிய சாளரம்",
+      "reopenClosedTab": "கடைசியாக மூடிய தாவலை மீண்டும் திற",
+      "closeTab": "தாவலை மூடு",
+      "print": "அச்சிடு…",
       "closeWindow": "சாளரத்தை மூடு"
     },
     "edit": {
@@ -23,6 +31,8 @@
       "redo": "மீண்டும் செய்",
       "cut": "வெட்டு",
       "copy": "நகலெடு",
+      "copyPageLink": "தற்போதைய பக்கத்திற்கான இணைப்பை நகலெடு",
+      "copyPageName": "தற்போதைய பக்கத்தின் பெயரை நகலெடு",
       "paste": "ஒட்டு",
       "pasteAndMatchStyle": "ஒட்டி பாணியைப் பொருத்து",
       "selectAll": "அனைத்தையும் தேர்ந்தெடு",
@@ -32,12 +42,27 @@
     },
     "view": {
       "title": "காட்சி",
-      "developerTools": "உருவாக்குநர் கருவிகளை மாற்று"
+      "reload": "மீளேற்று",
+      "forceReload": "கட்டாய மீளேற்று",
+      "developerTools": "உருவாக்குநர் கருவிகளை மாற்று",
+      "sidebar": "பக்கப்பட்டியைக் காட்டு/மறை",
+      "zoomIn": "பெரிதாக்கு",
+      "zoomOut": "சிறிதாக்கு",
+      "actualSize": "உண்மையான அளவு",
+      "fullScreen": "முழுத்திரையை மாற்று"
+    },
+    "history": {
+      "title": "வரலாறு",
+      "back": "பின்செல்",
+      "forward": "முன்செல்"
     },
     "window": {
       "title": "சாளரம்",
       "minimize": "சிறிதாக்கு",
       "zoom": "பெரிதாக்கு",
+      "maximize": "பெரிதாக்கு",
+      "previousTab": "முந்தைய தாவலைக் காட்டு",
+      "nextTab": "அடுத்த தாவலைக் காட்டு",
       "bringAllToFront": "அனைத்தையும் முன்னுக்குக் கொணர்"
     },
     "help": {
@@ -47,7 +72,8 @@
       "showLogsInExplorer": "எக்ஸ்ப்ளோரரில் பதிவுகளைக் காட்டு",
       "openConsole": "கன்சோலைத் திற",
       "documentation": "உதவி & ஆவணங்களைத் திற",
-      "whatsNewMac": "macOSக்கான Leafen இல் புதியவற்றைத் திற"
+      "whatsNewMac": "macOSக்கான Leafen இல் புதியவற்றைத் திற",
+      "whatsNewWindows": "Windows-க்கான Leafen-இல் புதியவற்றைத் திற"
     }
   },
   "update": {
@@ -62,7 +88,6 @@
   },
   "tray": {
     "serving": "இந்தப் பணியிடத்தை வழங்குகிறது",
-    "open": "Leafen-ஐத் திற",
     "toggleCommandSearch": "கட்டளைத் தேடலை மாற்று",
     "changeCommandSearchKey": "கட்டளைத் தேடல் குறுக்குவழியை மாற்று",
     "menuBarIcon": "மெனுப் பட்டியில் Leafen-ஐக் காட்டு",
@@ -71,12 +96,40 @@
     "openAtLogin": "உள்நுழைவின் போது Leafen-ஐத் திற",
     "quickSearch": "விரைவுத் தேடலை இயக்கு",
     "keepInBackground": "பின்னணியில் வைத்திரு",
-    "showImmediately": "உடனே காட்டு"
+    "showImmediately": "உடனே காட்டு",
+    "open": "Leafen-ஐத் திற"
+  },
+  "tabs": {
+    "newTab": "புதிய தாவல்",
+    "newTabTip": "புதிய தாவல்",
+    "back": "பின்செல்",
+    "forward": "முன்செல்",
+    "openSidebar": "பக்கப்பட்டியைத் திற",
+    "closeSidebar": "பக்கப்பட்டியை மூடு",
+    "closeTab": "{{title}} தாவலை மூடு",
+    "untitled": "தாவல்",
+    "appMenu": "ஆப் மெனு",
+    "inbox": "உள்வரவு",
+    "compose": "புதியது",
+    "newPage": "புதிய பக்கம்",
+    "untitledGroup": "தலைப்பில்லாத குழு",
+    "groupHead_one": "{{name}}, {{count}} தாவல்",
+    "groupHead_other": "{{name}}, {{count}} தாவல்கள்",
+    "expandGroup": "{{name}}-ஐ விரிவாக்கு",
+    "collapseGroup": "{{name}}ஐச் சுருக்கு"
+  },
+  "caption": {
+    "minimize": "சிறிதாக்கு",
+    "maximize": "பெரிதாக்கு",
+    "restore": "மீட்டமை",
+    "close": "மூடு"
   },
   "text": {
     "addToDictionary": "அகராதியில் சேர்",
     "disableSpellCheck": "எழுத்துப்பிழைச் சரிபார்ப்பை முடக்கு",
     "enableSpellCheck": "எழுத்துப்பிழைச் சரிபார்ப்பை இயக்கு",
+    "openLinkInNewTab": "இணைப்பைப் புதிய தாவலில் திற",
+    "openLinkInNewWindow": "இணைப்பைப் புதிய சாளரத்தில் திற",
     "openLinkInBrowser": "இணைப்பை உலாவியில் திற",
     "copyEmail": "மின்னஞ்சல் முகவரியை நகலெடு",
     "copyLink": "இணைப்பை நகலெடு",

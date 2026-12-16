@@ -57,6 +57,7 @@ const ALLOWED = [
   ['components/database/rowPageTitleCaret.ts', 'peekFieldFocused(panel.current)) panel.current?.focus()', 'the peek\'s panel, when no caret is asked'],
   ['components/database/tableCellKeys.ts', 'In a table its cell is chosen again', 'a table cell, not its words'],
   ['components/database/useCellChosenAfterPressAway.ts', 'nowhere(document.activeElement)) cell.focus', 'a table cell, not its words'],
+  ['components/desktop/DesktopStripMenus.tsx', 'filter.focus({ preventScroll: true })', 'the keys come from the strip as the app gives them to the page: nothing is typed in the page before'],
   ['components/editor/useBlockMenuCaretReturn.ts', 'editor.view.focus();', 'the caret back in the editor as the block menu closes'],
   ['components/forms/FormPeek.tsx', 'if (!panelRef.current?.contains(document.activeElement)) panelRef.current?.focus();', 'a window'],
   ['components/page/PagePeek.tsx', 'if (holdingTyping() || peekFieldFocused(panelRef.current)) return;', 'the peek\'s panel, the title\'s caret given by caretAtPeekTitle'],

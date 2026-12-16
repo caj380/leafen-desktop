@@ -91,6 +91,7 @@
   },
   "footer": {
     "openInNewTab": "باز کردن در تب جدید",
+    "copyLink": "کپی پیوند",
     "commandSearch": "جستجوی دستور",
     "commandSearchEdit": "برای ویرایش میانبر کلیک کنید",
     "commandSearchTipHeader": "جستجو در همه‌جا",
@@ -124,6 +125,17 @@
     "table": "جدول",
     "database": "پایگاه داده",
     "databasePage": "پایگاه داده"
+  },
+  "copiedResultLink": "پیوند نتیجه در کلیپ‌بورد کپی شد",
+  "newTab": {
+    "placeholder": "باز کردن در زبانه جدید…",
+    "newPage": "صفحه جدید",
+    "card": {
+      "badge": "تنظیمات",
+      "breadcrumb": "Leafen / ایجاد صفحه جدید",
+      "title": "ایجاد صفحه جدید",
+      "description": "ایجاد صفحه جدید Leafen"
+    }
   },
   "moreFiles_one": "و {{count}} مورد دیگر",
   "moreFiles_other": "و {{count}} مورد دیگر"

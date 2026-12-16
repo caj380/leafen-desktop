@@ -91,6 +91,7 @@
   },
   "footer": {
     "openInNewTab": "Deschide într-o filă nouă",
+    "copyLink": "Copiază linkul",
     "commandSearch": "Căutare comenzi",
     "commandSearchEdit": "Clic pentru a edita scurtătura",
     "commandSearchTipHeader": "Caută oriunde",
@@ -124,6 +125,17 @@
     "table": "Tabel",
     "database": "Bază de date",
     "databasePage": "Bază de date"
+  },
+  "copiedResultLink": "Linkul rezultatului a fost copiat în clipboard",
+  "newTab": {
+    "placeholder": "Deschide într-o filă nouă…",
+    "newPage": "Pagină nouă",
+    "card": {
+      "badge": "Setări",
+      "breadcrumb": "Leafen / Creează o pagină nouă",
+      "title": "Creează o pagină nouă",
+      "description": "Creează o pagină Leafen nouă"
+    }
   },
   "moreFiles_one": "și încă {{count}}",
   "moreFiles_few": "și încă {{count}}",

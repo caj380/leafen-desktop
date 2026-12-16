@@ -73,11 +73,12 @@ export function useSearchKeptFilters(open: boolean, forget: (start: KeptSearchFi
     if (!next) store(FILTERS_KEY, null);
   }, []);
   const closedAt = useRef<number | null>(null);
-  /** The filters the next search starts with, once this one closes: these. */
-  const onClose = useCallback((current: KeptSearchFilters): KeptSearchFilters => {
+  /** The filters the next search starts with, once this one closes: these, unless `startOver` (a search for a new tab, which
+   * starts as a new tab's does) and the switch is off. */
+  const onClose = useCallback((current: KeptSearchFilters, startOver = false): KeptSearchFilters => {
     closedAt.current = Date.now();
     if (keep) store(FILTERS_KEY, current);
-    return current;
+    return keep || !startOver ? current : NONE;
   }, [keep]);
   // Read as it opens, before its first frame is painted, so the old words never show.
   const forgetting = useRef({ forget, keep }); forgetting.current = { forget, keep };

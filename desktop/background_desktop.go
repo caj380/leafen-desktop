@@ -17,8 +17,8 @@ import (
 	"leafen.org/leafen/internal/app"
 )
 
-// Background keeps the app running when its last window closes
-// ("백그라운드에서 계속 실행", on
+// Background keeps the app running when its last window closes, as Notion's
+// app does (isHideLastWindowOnCloseEnabled, "백그라운드에서 계속 실행", on
 // until turned off): the window hides, the command search's key and icon
 // stay, and the app serves its workspace to other devices on; the Dock
 // (macOS), the menu bar icon or the tray (Windows) brings it back, and its
@@ -67,9 +67,10 @@ type Background struct {
 // The menu bar's and tray's icon (2026-10-27: the mark's picture on a white
 // square stood out among the others): the leaf of the mascot's leaf pin, its
 // centre vein cut out — on macOS a template the menu bar colors (32 pixels
-// for 16 points), as every small one-color mark of the app is the leaf and
-// only the app's own icon the girl; on Windows dark on a light taskbar and
-// light on a dark one.
+// for Notion's 16 points), also the Windows strip's app menu mark
+// (window_tabs_strip.go), as every small one-color mark of the app is the
+// leaf and only the app's own icon the girl; on Windows dark on a light
+// taskbar and light on a dark one.
 var (
 	//go:embed build/tray/menu-bar.png
 	trayMenuBar []byte
@@ -90,13 +91,13 @@ type backgroundSettings struct {
 	KeepAwake      bool `json:"keepAwake"`
 	AwakeOnBattery bool `json:"awakeOnBattery"`
 	// ⇧⌘K (Ctrl+Shift+K) opens the app's search from anywhere
-	// (command_search_desktop.go), on until turned off;
-	// the key chosen instead, written as
-	// "shift+command+k", none for the default.
+	// (command_search_desktop.go), on until turned off, as Notion's app's
+	// command search; the key chosen instead, as Notion writes it
+	// ("shift+command+k"), none for the default.
 	CommandSearch         bool   `json:"commandSearch"`
 	CommandSearchShortcut string `json:"commandSearchShortcut"`
 	// The Mac's menu bar icon while command search is on, on until turned
-	// off.
+	// off, as Notion's "메뉴 모음에 Notion 표시".
 	MenuBarIcon bool `json:"menuBarIcon"`
 }
 
@@ -164,10 +165,11 @@ func (background *Background) start(desktop *application.App, window *applicatio
 	background.mu.Unlock()
 	// Closing the window while the app keeps running in the background, or
 	// while a page opened in another window is still open (new_window.go),
-	// leaves the app running, the window hidden until it is opened again.
-	// The app ending closes it.
+	// leaves the app running, the window hidden until it is opened again. A
+	// window holding tabs (Mac, Windows) decides so itself, as any of its
+	// windows closes (window_tabs_frames.go).
 	window.RegisterHook(events.Common.WindowClosing, func(event *application.WindowEvent) {
-		if appEnding() {
+		if tabsInWindows {
 			return
 		}
 		if background.keepsRunning() || anotherWindowOpen(window) {
@@ -181,11 +183,11 @@ func (background *Background) start(desktop *application.App, window *applicatio
 		go desktop.Quit()
 	})
 	// The Dock icon pressed with no window of the app's on screen brings its
-	// window back; Wails' own answer showed every hidden window, the command
-	// search's too.
+	// windows back (window_tabs_commands.go); Wails' own answer showed every
+	// hidden window, the command search's and the tabs' pages too.
 	desktop.Event.RegisterApplicationEventHook(events.Mac.ApplicationShouldHandleReopen, func(event *application.ApplicationEvent) {
 		event.Cancel()
-		background.Open()
+		reopenWindows()
 	})
 	// The tray and the window are the main thread's, which runs once the app
 	// has started.
@@ -231,8 +233,8 @@ func (background *Background) servesNow() bool {
 // watch follows whether the computer serves, about every twenty seconds and
 // whenever something changes, and keeps the tray, the login item and the
 // computer's sleep in step. Its first step is at once, a start behind its
-// windows too: the menu bar's or tray's icon is there from the start (made
-// as the app is ready, at login too), reading as
+// windows too: the menu bar's or tray's icon is there from the start, as
+// Notion's (its tray made as the app is ready, at login too), reading as
 // serving nothing until the server answers; its Open shows the window,
 // which waits for the server on the app's own page as a start in front does,
 // rather than leaving the person with neither an icon nor a window until the
@@ -256,9 +258,11 @@ func (background *Background) watch(hidden bool) {
 		serving := background.serving
 		background.mu.Unlock()
 		if !serving {
-			if !appWindowAsked.Load() {
-				background.Open()
-			}
+			application.InvokeSync(func() {
+				if !desktopTabs.asked {
+					background.Open()
+				}
+			})
 		}
 	}
 	for {
@@ -367,17 +371,14 @@ func (background *Background) statusLabel() string {
 	return wordsFor(background.language).say("tray.serving")
 }
 
-// Open brings the window back; asked as the app ends, the app once it has
-// started again.
+// Open brings the window back: on a Mac the one last in front, with its
+// tabs; asked as the app ends, the app once it has started again.
 func (background *Background) Open() {
-	if startAgainOnceEnded(nil) || background.window == nil {
+	if startAgainOnceEnded(nil) || showFront() || background.window == nil {
 		return
 	}
-	window := background.window
-	onMain(func() {
-		showAppWindow(window)
-		bringAppForward()
-	})
+	background.window.Show()
+	background.window.Focus()
 }
 
 // SetLanguage takes the window's language, for the tray's words.

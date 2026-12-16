@@ -178,7 +178,7 @@ function keepPaste(event: ClipboardEvent) {
 
 function keepHeldKey(event: KeyboardEvent) {
   const last = heldPastes.at(-1), keyLast = last && !(last.data instanceof DataTransfer) && last.at >= (held?.value.length ?? 0);
-  const key = held ? heldKey(event, keyLast ? "key" : held.value || heldPastes.length ? "typed" : "none") : null;
+  const key = held ? heldKey(event, keyLast ? "key" : held.value || heldPastes.length || held.hasAttribute("data-for-new-tab") ? "typed" : "none") : null;
   if (!key || !held) return;
   event.preventDefault(); event.stopImmediatePropagation();
   heldPastes.push({ at: held.selectionStart, data: key });
@@ -187,9 +187,10 @@ function keepHeldKey(event: KeyboardEvent) {
 /**
  * Starts holding what is typed until the new page's title takes it; `focus`
  * false holds it without taking the focus, so a touch screen's keyboard
- * stays down (holdTypingWhileRowOpens).
+ * stays down (holdTypingWhileRowOpens); `forNewTab` holds the app's shortcut
+ * pressed first too, for a page opening in a new tab (newTabTyping.ts).
  */
-export function holdTypingForNewPage(focus = true) {
+export function holdTypingForNewPage(focus = true, forNewTab = false) {
   if (typeof document === "undefined") return;
   stopWaitingForFocus?.();
   stopWaitingToHold();
@@ -207,6 +208,7 @@ export function holdTypingForNewPage(focus = true) {
     document.body.append(held);
   }
   held.value = "";
+  held.toggleAttribute("data-for-new-tab", forNewTab);
   heldPastes = []; heldLeft = false; heldForPlace = false; untaken = null;
   document.addEventListener("pointerdown", noteLeftHeld, true);
   if (focus) held.focus({ preventScroll: true });

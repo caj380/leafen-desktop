@@ -91,6 +91,7 @@
   },
   "footer": {
     "openInNewTab": "在新分頁中打開",
+    "copyLink": "複製連結",
     "commandSearch": "搜尋命令",
     "commandSearchEdit": "點擊來編輯快速鍵",
     "commandSearchTipHeader": "隨時隨地使用搜尋",
@@ -124,6 +125,17 @@
     "table": "表格",
     "database": "資料庫",
     "databasePage": "資料庫"
+  },
+  "copiedResultLink": "結果連結已複製到剪貼簿",
+  "newTab": {
+    "placeholder": "在新分頁中打開…",
+    "newPage": "新頁面",
+    "card": {
+      "badge": "設定",
+      "breadcrumb": "Leafen/建立新頁面",
+      "title": "建立新頁面",
+      "description": "建立新的 Leafen 頁面"
+    }
   },
   "moreFiles_other": "還有 {{count}} 個"
 }

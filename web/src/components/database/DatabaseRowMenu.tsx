@@ -138,6 +138,8 @@ type DatabaseRowMenuProps = {
   /** Told as that move takes the row out of its view, at the press, ahead of the closing. */
   onMoveLeaves?: () => void;
   onOpenMode?: (mode: DatabaseRowMenuOpenMode) => void;
+  /** A computer's app's "새 창에서 열기": the row's page in a new window of its own. */
+  onOpenWindow?: () => void;
   onTrash?: () => Promise<void>;
   /** What the row's menu in its view adds by the row: its icon, its values, the view's settings, a comment. */
   lines?: DatabaseRowMenuLines;
@@ -279,6 +281,7 @@ function RowOrPageMenu({
   moveSubject,
   onMoveLeaves,
   onOpenMode,
+  onOpenWindow,
   onTrash,
   lines,
   foot,
@@ -359,7 +362,7 @@ function RowOrPageMenu({
 
   const rowMenu = useDatabaseRowViewMenu({
     query: actionQuery, busy, readOnly, archived, favorite, lines: page ? undefined : lines, lock, suggesting,
-    moveTargets, searchMoveTargets, onFavorite, onOpenMode, onCopyLink, copyLinkLabel, onDuplicate, onMove, onPreviewMove,
+    moveTargets, searchMoveTargets, onFavorite, onOpenMode, onOpenWindow, onCopyLink, copyLinkLabel, onDuplicate, onMove, onPreviewMove,
     onOpenMove, onImport, onExport, onHistory, onArchive, onTrash, onClose, moveTip,
   });
   const pageMenu = useDatabaseRowPageMenu({

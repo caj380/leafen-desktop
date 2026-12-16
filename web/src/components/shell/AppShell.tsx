@@ -37,6 +37,7 @@ import { giveFocusBack } from "@/lib/focusGiveBack";
 import { usePeekRoom } from "./usePeekRoom";
 import { useSidePeekFoldsSidebar } from "./sidePeekSidebarFold";
 import { RouteLabel } from "./RouteLabel";
+import { onDesktopMenuCommand } from "@/lib/desktopMenuCommands";
 
 const SIDEBAR_WIDTH_KEY = "leafen:sidebar-width";
 const SIDEBAR_COLLAPSED_KEY = "leafen:sidebar-collapsed";
@@ -297,8 +298,11 @@ export function AppShell({
       toggle();
     }
     window.addEventListener("keydown", onKeyDown);
+    // The desktop app's View › 사이드바 표시/숨기기, the key the page leaves to it under a window.
+    const stopMenu = onDesktopMenuCommand("toggleSidebar", toggle);
     return () => {
       window.removeEventListener("keydown", onKeyDown);
+      stopMenu();
     };
   }, [isMobile, toggleCollapsed]);
 

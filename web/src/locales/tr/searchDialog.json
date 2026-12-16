@@ -91,6 +91,7 @@
   },
   "footer": {
     "openInNewTab": "Yeni sekmede aç",
+    "copyLink": "Bağlantıyı kopyala",
     "commandSearch": "Komut Araması",
     "commandSearchEdit": "Kısayolu düzenlemek için tıklayın",
     "commandSearchTipHeader": "Her yerde arama yapın",
@@ -124,6 +125,17 @@
     "table": "Tablo",
     "database": "Veritabanı",
     "databasePage": "Veritabanı"
+  },
+  "copiedResultLink": "Sonuç bağlantısı panoya kopyalandı",
+  "newTab": {
+    "placeholder": "Yeni sekmede aç…",
+    "newPage": "Yeni sayfa",
+    "card": {
+      "badge": "Ayarlar",
+      "breadcrumb": "Leafen / Yeni sayfa oluştur",
+      "title": "Yeni sayfa oluştur",
+      "description": "Yeni bir Leafen sayfası oluştur"
+    }
   },
   "moreFiles_one": "ve {{count}} tane daha",
   "moreFiles_other": "ve {{count}} tane daha"

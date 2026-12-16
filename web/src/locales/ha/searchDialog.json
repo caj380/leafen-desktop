@@ -91,6 +91,7 @@
   },
   "footer": {
     "openInNewTab": "Buɗe a sabon tab",
+    "copyLink": "Kwafi hanyar haɗi",
     "commandSearch": "Binciken umarni",
     "commandSearchEdit": "Danna don gyara gajeriyar hanya",
     "commandSearchTipHeader": "Bincika a ko'ina",
@@ -124,6 +125,17 @@
     "table": "Tebur",
     "database": "Rumbun bayanai",
     "databasePage": "Rumbun bayanai"
+  },
+  "copiedResultLink": "An kwafa hanyar haɗin sakamako zuwa allon kwafi",
+  "newTab": {
+    "placeholder": "Buɗe a sabon shafi…",
+    "newPage": "Sabon shafi",
+    "card": {
+      "badge": "Saituna",
+      "breadcrumb": "Leafen / Ƙirƙiri sabon shafi",
+      "title": "Ƙirƙiri sabon shafi",
+      "description": "Ƙirƙira sabon shafin Leafen"
+    }
   },
   "moreFiles_one": "da ƙari {{count}}",
   "moreFiles_other": "da ƙari {{count}}"

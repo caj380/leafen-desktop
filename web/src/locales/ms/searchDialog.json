@@ -91,6 +91,7 @@
   },
   "footer": {
     "openInNewTab": "Buka dalam tab baharu",
+    "copyLink": "Salin pautan",
     "commandSearch": "Carian Perintah",
     "commandSearchEdit": "Klik untuk edit pintasan",
     "commandSearchTipHeader": "Guna carian di mana-mana",
@@ -124,6 +125,17 @@
     "table": "Jadual",
     "database": "Pangkalan data",
     "databasePage": "Pangkalan data"
+  },
+  "copiedResultLink": "Pautan hasil disalin ke papan keratan",
+  "newTab": {
+    "placeholder": "Buka dalam tab baharu…",
+    "newPage": "Halaman baharu",
+    "card": {
+      "badge": "Tetapan",
+      "breadcrumb": "Leafen / Cipta halaman baharu",
+      "title": "Cipta halaman baharu",
+      "description": "Buat halaman Leafen baharu"
+    }
   },
   "moreFiles_other": "dan {{count}} lagi"
 }

@@ -5,6 +5,7 @@
 // (rowMenuChoosesRow), and whether a long press opens it at all
 // (longPressKeptForWords).
 import type { MouseEvent } from "react";
+import { keepRightPress } from "@/lib/desktopTextMenu";
 import { phoneScreen } from "@/lib/screenKind";
 
 let openingByKey = false;
@@ -62,6 +63,6 @@ export function longPressKeptForWords(event: MouseEvent<HTMLElement>) {
   if (!field?.isConnected || !(target instanceof Node)) return false;
   const box = (target instanceof Element ? target : target.parentElement)?.closest("[data-cell-editor]");
   if (!field.contains(target) && !box?.contains(field)) return false;
-  event.stopPropagation();
+  keepRightPress(event);
   return true;
 }

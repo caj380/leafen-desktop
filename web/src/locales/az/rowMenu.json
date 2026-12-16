@@ -27,6 +27,7 @@
     "openIn": "Aç",
     "newTab": "Yeni tab",
     "openInNewTab": "Yeni tabda aç",
+    "openInNewWindow": "Yeni pəncərədə aç",
     "openInSidePeek": "Yan baxışda aç",
     "copyLink": "Linki kopyala",
     "copyAllLinks": "Hamısının linklərini kopyala",
@@ -121,10 +122,6 @@
     "nothingToCopy": "Bu səhifədə kopyalamaq üçün heç nə yoxdur",
     "alreadyDuplicatingPage": "Bu səhifənin dublikatı artıq yaradılır. Kopya hazır olduqda yan paneldə görünəcək.",
     "couldntConvertToTeamspace": "Səhifəni komanda sahəsinə çevirmək alınmadı"
-  },
-  "leaveKeepsFullAccess": {
-    "message": "Bu səhifəyə tam giriş yalnız sizdədir. Səhifədən çıxmazdan əvvəl başqasına tam giriş verin və ya səhifəni zibil qutusuna köçürün.",
-    "ok": "OK"
   },
   "notify": {
     "label": "Mənə bildir",
@@ -232,5 +229,9 @@
     "wiki": "Viki",
     "question": "Bu səhifəni komanda sahəsinə çevirək?",
     "detail": "Səhifə, onun alt səhifələri və onunla paylaşılan üzvlər yeni komanda sahəsinə köçürülür."
+  },
+  "leaveKeepsFullAccess": {
+    "message": "Bu səhifəyə tam giriş yalnız sizdədir. Səhifədən çıxmazdan əvvəl başqasına tam giriş verin və ya səhifəni zibil qutusuna köçürün.",
+    "ok": "OK"
   }
 }

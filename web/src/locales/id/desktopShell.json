@@ -11,10 +11,18 @@
       "hide": "Sembunyikan Leafen",
       "hideOthers": "Sembunyikan yang lain",
       "showAll": "Tampilkan semua",
-      "quit": "Keluar"
+      "quitWithoutSavingTabs": "Keluar tanpa menyimpan tab",
+      "quit": "Keluar",
+      "exitWithoutSavingTabs": "Keluar tanpa menyimpan tab",
+      "exit": "Keluar"
     },
     "file": {
       "title": "File",
+      "newTab": "Tab baru",
+      "newWindow": "Jendela baru",
+      "reopenClosedTab": "Buka kembali tab terakhir yang ditutup",
+      "closeTab": "Tutup tab",
+      "print": "Cetak…",
       "closeWindow": "Tutup Jendela"
     },
     "edit": {
@@ -23,6 +31,8 @@
       "redo": "Ulangi",
       "cut": "Potong",
       "copy": "Salin",
+      "copyPageLink": "Salin tautan ke halaman saat ini",
+      "copyPageName": "Salin nama halaman saat ini",
       "paste": "Tempel",
       "pasteAndMatchStyle": "Tempel dan cocokkan gaya",
       "selectAll": "Pilih semua",
@@ -32,12 +42,27 @@
     },
     "view": {
       "title": "Tampilan",
-      "developerTools": "Alihkan Alat Developer"
+      "reload": "Muat ulang",
+      "forceReload": "Paksa Muat Ulang",
+      "developerTools": "Alihkan Alat Developer",
+      "sidebar": "Tampilkan/Sembunyikan Bilah Sisi",
+      "zoomIn": "Perbesar",
+      "zoomOut": "Perkecil",
+      "actualSize": "Ukuran Aktual",
+      "fullScreen": "Alihkan Layar Penuh"
+    },
+    "history": {
+      "title": "Riwayat",
+      "back": "Kembali",
+      "forward": "Teruskan"
     },
     "window": {
       "title": "Jendela",
       "minimize": "Perkecil",
       "zoom": "Zoom",
+      "maximize": "Maksimalkan",
+      "previousTab": "Tampilkan Tab Sebelumnya",
+      "nextTab": "Tampilkan Tab Berikutnya",
       "bringAllToFront": "Bawa Semua ke Depan"
     },
     "help": {
@@ -47,7 +72,8 @@
       "showLogsInExplorer": "Tampilkan Log di Explorer",
       "openConsole": "Buka Konsol",
       "documentation": "Buka Bantuan & Dokumentasi",
-      "whatsNewMac": "Buka Apa yang Baru di Leafen untuk macOS"
+      "whatsNewMac": "Buka Apa yang Baru di Leafen untuk macOS",
+      "whatsNewWindows": "Buka Apa yang Baru di Leafen untuk Windows"
     }
   },
   "update": {
@@ -62,7 +88,6 @@
   },
   "tray": {
     "serving": "Melayani ruang kerja ini",
-    "open": "Buka Leafen",
     "toggleCommandSearch": "Alihkan Pencarian Perintah",
     "changeCommandSearchKey": "Ubah Pintasan Pencarian Perintah",
     "menuBarIcon": "Tampilkan Leafen di bilah menu",
@@ -71,12 +96,39 @@
     "openAtLogin": "Buka Leafen saat Login",
     "quickSearch": "Aktifkan Pencarian Cepat",
     "keepInBackground": "Tetap di Latar Belakang",
-    "showImmediately": "Tampilkan Segera"
+    "showImmediately": "Tampilkan Segera",
+    "open": "Buka Leafen"
+  },
+  "tabs": {
+    "newTab": "Tab Baru",
+    "newTabTip": "Tab Baru",
+    "back": "Kembali",
+    "forward": "Maju",
+    "openSidebar": "Buka Bilah Sisi",
+    "closeSidebar": "Tutup Bilah Sisi",
+    "closeTab": "Tutup tab, {{title}}",
+    "untitled": "Tab",
+    "appMenu": "Menu Aplikasi",
+    "inbox": "Kotak masuk",
+    "compose": "Baru",
+    "newPage": "Halaman baru",
+    "untitledGroup": "Grup tanpa judul",
+    "groupHead_other": "{{name}}, {{count}} tab",
+    "expandGroup": "Perluas {{name}}",
+    "collapseGroup": "Ciutkan {{name}}"
+  },
+  "caption": {
+    "minimize": "Perkecil",
+    "maximize": "Perbesar",
+    "restore": "Pulihkan",
+    "close": "Tutup"
   },
   "text": {
     "addToDictionary": "Tambahkan ke kamus",
     "disableSpellCheck": "Nonaktifkan pemeriksaan ejaan",
     "enableSpellCheck": "Aktifkan pemeriksaan ejaan",
+    "openLinkInNewTab": "Buka tautan di tab baru",
+    "openLinkInNewWindow": "Buka tautan di jendela baru",
     "openLinkInBrowser": "Buka tautan di browser",
     "copyEmail": "Salin alamat email",
     "copyLink": "Salin tautan",

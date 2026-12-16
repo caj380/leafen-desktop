@@ -27,6 +27,7 @@
     "openIn": "Şurada aç",
     "newTab": "Yeni sekme",
     "openInNewTab": "Yeni sekmede aç",
+    "openInNewWindow": "Yeni pencerede aç",
     "openInSidePeek": "Yan önizlemede aç",
     "copyLink": "Bağlantıyı kopyala",
     "copyAllLinks": "Tümünün bağlantılarını kopyala",
@@ -121,10 +122,6 @@
     "nothingToCopy": "Bu sayfada kopyalanacak bir şey yok",
     "alreadyDuplicatingPage": "Bu sayfa zaten çoğaltılıyor. İşlem bittiğinde kopya kenar çubuğunda görünür.",
     "couldntConvertToTeamspace": "Sayfa ekip alanına dönüştürülemedi"
-  },
-  "leaveKeepsFullAccess": {
-    "message": "Bu sayfaya tam erişimi olan tek kişi sizsiniz. Ayrılmadan önce başka birine tam erişim verin veya sayfayı çöp kutusuna taşıyın.",
-    "ok": "Tamam"
   },
   "notify": {
     "label": "Beni bilgilendir",
@@ -232,5 +229,9 @@
     "wiki": "Wiki",
     "question": "Bu sayfa ekip alanına dönüştürülsün mü?",
     "detail": "Sayfa, alt sayfaları ve paylaşıldığı üyeler yeni bir ekip alanına taşınır."
+  },
+  "leaveKeepsFullAccess": {
+    "message": "Bu sayfaya tam erişimi olan tek kişi sizsiniz. Ayrılmadan önce başka birine tam erişim verin veya sayfayı çöp kutusuna taşıyın.",
+    "ok": "Tamam"
   }
 }

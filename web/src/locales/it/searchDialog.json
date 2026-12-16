@@ -91,6 +91,7 @@
   },
   "footer": {
     "openInNewTab": "Apri in una nuova scheda",
+    "copyLink": "Copia link",
     "commandSearch": "Ricerca rapida",
     "commandSearchEdit": "Clicca per modificare la scorciatoia",
     "commandSearchTipHeader": "Usa la ricerca ovunque",
@@ -124,6 +125,17 @@
     "table": "Tabella",
     "database": "Database",
     "databasePage": "Database"
+  },
+  "copiedResultLink": "Link al risultato copiato negli appunti",
+  "newTab": {
+    "placeholder": "Apri in un'altra scheda...",
+    "newPage": "Nuova pagina",
+    "card": {
+      "badge": "Impostazioni",
+      "breadcrumb": "Leafen / Crea una nuova pagina",
+      "title": "Crea una nuova pagina",
+      "description": "Crea una nuova pagina in Leafen"
+    }
   },
   "moreFiles_one": "e {{count}} altro",
   "moreFiles_many": "e {{count}} altri",

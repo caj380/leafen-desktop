@@ -91,6 +91,7 @@
   },
   "footer": {
     "openInNewTab": "Mở trong tab mới",
+    "copyLink": "Sao chép liên kết",
     "commandSearch": "Tìm kiếm lệnh",
     "commandSearchEdit": "Nhấp để chỉnh sửa lối tắt",
     "commandSearchTipHeader": "Dùng tìm kiếm ở bất cứ đâu",
@@ -124,6 +125,17 @@
     "table": "Bảng biểu",
     "database": "Cơ sở dữ liệu",
     "databasePage": "Cơ sở dữ liệu"
+  },
+  "copiedResultLink": "Đã sao chép liên kết kết quả vào khay nhớ tạm",
+  "newTab": {
+    "placeholder": "Mở trong tab mới…",
+    "newPage": "Trang mới",
+    "card": {
+      "badge": "Cài đặt",
+      "breadcrumb": "Leafen / Tạo trang mới",
+      "title": "Tạo trang mới",
+      "description": "Tạo trang Leafen mới"
+    }
   },
   "moreFiles_other": "và {{count}} nữa"
 }

@@ -11,10 +11,18 @@
       "hide": "Verberg Leafen",
       "hideOthers": "Verberg andere",
       "showAll": "Toon alles",
-      "quit": "Stop"
+      "quitWithoutSavingTabs": "Stop zonder tabbladen op te slaan",
+      "quit": "Stop",
+      "exitWithoutSavingTabs": "Afsluiten zonder tabbladen op te slaan",
+      "exit": "Afsluiten"
     },
     "file": {
       "title": "Bestand",
+      "newTab": "Nieuw tabblad",
+      "newWindow": "Nieuw venster",
+      "reopenClosedTab": "Laatst gesloten tabblad opnieuw openen",
+      "closeTab": "Tabblad sluiten",
+      "print": "Afdrukken…",
       "closeWindow": "Venster sluiten"
     },
     "edit": {
@@ -23,6 +31,8 @@
       "redo": "Opnieuw",
       "cut": "Knippen",
       "copy": "Kopiëren",
+      "copyPageLink": "Link naar huidige pagina kopiëren",
+      "copyPageName": "Naam van huidige pagina kopiëren",
       "paste": "Plakken",
       "pasteAndMatchStyle": "Plak en pas stijl aan",
       "selectAll": "Alles selecteren",
@@ -32,12 +42,27 @@
     },
     "view": {
       "title": "Weergave",
-      "developerTools": "Ontwikkelaarstools in-/uitschakelen"
+      "reload": "Opnieuw laden",
+      "forceReload": "Geforceerd opnieuw laden",
+      "developerTools": "Ontwikkelaarstools in-/uitschakelen",
+      "sidebar": "Zijbalk weergeven/verbergen",
+      "zoomIn": "Inzoomen",
+      "zoomOut": "Uitzoomen",
+      "actualSize": "Ware grootte",
+      "fullScreen": "Volledig scherm in-/uitschakelen"
+    },
+    "history": {
+      "title": "Geschiedenis",
+      "back": "Terug",
+      "forward": "Volgende"
     },
     "window": {
       "title": "Venster",
       "minimize": "Minimaliseren",
       "zoom": "Zoom",
+      "maximize": "Maximaliseren",
+      "previousTab": "Vorig tabblad weergeven",
+      "nextTab": "Volgend tabblad weergeven",
       "bringAllToFront": "Alles naar voorgrond"
     },
     "help": {
@@ -47,7 +72,8 @@
       "showLogsInExplorer": "Logboeken weergeven in Verkenner",
       "openConsole": "Console openen",
       "documentation": "Help en documentatie openen",
-      "whatsNewMac": "Wat is er nieuw in Leafen voor macOS openen"
+      "whatsNewMac": "Wat is er nieuw in Leafen voor macOS openen",
+      "whatsNewWindows": "Wat is er nieuw in Leafen voor Windows openen"
     }
   },
   "update": {
@@ -62,7 +88,6 @@
   },
   "tray": {
     "serving": "Deze workspace actief",
-    "open": "Leafen openen",
     "toggleCommandSearch": "Zoekopdrachten aan/uit",
     "changeCommandSearchKey": "Snelkoppeling Zoekopdrachten wijzigen",
     "menuBarIcon": "Toon Leafen in de menubalk",
@@ -71,12 +96,40 @@
     "openAtLogin": "Leafen openen bij inloggen",
     "quickSearch": "Snel zoeken inschakelen",
     "keepInBackground": "Op de achtergrond blijven",
-    "showImmediately": "Meteen tonen"
+    "showImmediately": "Meteen tonen",
+    "open": "Leafen openen"
+  },
+  "tabs": {
+    "newTab": "Nieuw tabblad",
+    "newTabTip": "Nieuw tabblad",
+    "back": "Terug",
+    "forward": "Vooruit",
+    "openSidebar": "Zijbalk openen",
+    "closeSidebar": "Zijbalk sluiten",
+    "closeTab": "Tabblad sluiten, {{title}}",
+    "untitled": "Tabblad",
+    "appMenu": "App-menu",
+    "inbox": "Inbox",
+    "compose": "Nieuw",
+    "newPage": "Nieuwe pagina",
+    "untitledGroup": "Naamloze groep",
+    "groupHead_one": "{{name}}, {{count}} tabblad",
+    "groupHead_other": "{{name}}, {{count}} tabbladen",
+    "expandGroup": "{{name}} uitvouwen",
+    "collapseGroup": "{{name}} samenvouwen"
+  },
+  "caption": {
+    "minimize": "Minimaliseren",
+    "maximize": "Maximaliseren",
+    "restore": "Herstellen",
+    "close": "Sluiten"
   },
   "text": {
     "addToDictionary": "Toevoegen aan woordenboek",
     "disableSpellCheck": "Spellingscontrole uitschakelen",
     "enableSpellCheck": "Spellingscontrole inschakelen",
+    "openLinkInNewTab": "Link openen in nieuw tabblad",
+    "openLinkInNewWindow": "Link openen in nieuw venster",
     "openLinkInBrowser": "Link in browser openen",
     "copyEmail": "Kopieer e-mailadres",
     "copyLink": "Link kopiëren",

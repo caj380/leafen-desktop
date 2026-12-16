@@ -1,6 +1,7 @@
 import { libraryOpeningView } from "@/components/library/libraryViewOrder";
 import { canManageNativeWorkspace } from "@/lib/nativeWorkspaceRolePolicy";
 import { beginAddingAccount } from "@/lib/serverAccounts";
+import { authenticatedProductErrorMessage } from "@/lib/authenticatedProductErrors";
 import { pageBecameRow, useOpenPageThroughMove } from "@/lib/pageBecomingRow";
 import { pageBodyOfPageView } from "@/lib/pageDrawnAsRow";
 import { useOpenPageBody } from "@/lib/openPageBody";
@@ -416,12 +417,12 @@ export default function AuthenticatedProduct({
     session, selectedWorkspace, setCreatingPage, setData, refreshPages, announce, openPage, pageMutationOutbox, pages: data.pages,
   });
 
-  // ⌘N's menu: a new page or a database, as "새로" offers them; with no
-  // workspace yet it asks for one.
+  // ⌘N's menu: a new page (in a new tab in the Mac and Windows apps) or a
+  // database, as "새로" offers them; with no workspace yet it asks for one.
   const newShortcutMenu = useNewShortcutMenu({
     blocked: creatingPage || Boolean(consent),
     canChoose: Boolean(selectedWorkspace && !selectedWorkspace.guest), unable: () => void createRootPage(),
-    onPage: () => void createRootPage(),
+    onPage: () => void createRootPage(undefined, { inNewTab: true }),
     onDatabase: () => openAddPageWindow({ place: { kind: "private" }, mode: "database" }),
   });
 
@@ -491,6 +492,10 @@ export default function AuthenticatedProduct({
               localBodyResults={(query) => localBodySearch(selectedPage, openBody.read().graph, openBody.read().document, query)}
               onOpenPage={openPage}
               onSearchTrash={(query) => trashPanelStore.set({ query })}
+              onCreatePage={selectedWorkspace.guest ? undefined : () => createRootPage(undefined, { open: false }).catch((error: unknown) => {
+                announce(authenticatedProductErrorMessage(error, "pageCreate"), "error");
+                return null;
+              })}
             />}
           <WithProductWindow store={trashPanelStore}>{(trashPanel) => (trashPanel || trashAddressed) && selectedWorkspace && !selectedWorkspace.guest ? <Suspense fallback={null}>
             <AuthenticatedTrashView
@@ -582,7 +587,7 @@ export default function AuthenticatedProduct({
           selectedPageId={sidebarOpenRowId(visitedPage)}
           trashActive={trashAddressed}
           creatingPage={creatingPage}
-          onCreatePage={(teamspaceId) => createRootPage(teamspaceId)}
+          onCreatePage={(teamspaceId, options) => createRootPage(teamspaceId, options)}
           loadDatabaseSources={loadAddDatabaseSources}
           onCreateRootPage={(database, place) => createRootPage(place?.teamspaceId, { open: "asker", database, title: place?.title, databaseChoice: place?.databaseChoice, atEnd: place?.atEnd })}
           onCreateSubpage={sidebarPageTree.createSubpage}

@@ -27,6 +27,7 @@
     "openIn": "Mở trong",
     "newTab": "Tab mới",
     "openInNewTab": "Mở trong tab mới",
+    "openInNewWindow": "Mở trong cửa sổ mới",
     "openInSidePeek": "Mở ở chế độ xem nhanh bên",
     "copyLink": "Sao chép liên kết",
     "copyAllLinks": "Sao chép liên kết đến tất cả",
@@ -120,10 +121,6 @@
     "nothingToCopy": "Không có gì trên trang này để sao chép",
     "alreadyDuplicatingPage": "Trang này đang được nhân bản. Bản sao sẽ xuất hiện trong thanh bên khi hoàn tất.",
     "couldntConvertToTeamspace": "Không thể đặt trang làm không gian nhóm"
-  },
-  "leaveKeepsFullAccess": {
-    "message": "Bạn là người duy nhất có quyền truy cập đầy đủ vào trang này. Hãy cấp quyền truy cập đầy đủ cho người khác trước khi rời trang này, hoặc chuyển trang vào Thùng rác.",
-    "ok": "OK"
   },
   "notify": {
     "label": "Thông báo cho tôi",
@@ -230,5 +227,9 @@
     "wiki": "Wiki",
     "question": "Đặt trang này làm không gian nhóm?",
     "detail": "Trang này, các trang phụ và những thành viên được chia sẻ trang sẽ được chuyển vào một không gian nhóm mới."
+  },
+  "leaveKeepsFullAccess": {
+    "message": "Bạn là người duy nhất có quyền truy cập đầy đủ vào trang này. Hãy cấp quyền truy cập đầy đủ cho người khác trước khi rời trang này, hoặc chuyển trang vào Thùng rác.",
+    "ok": "OK"
   }
 }

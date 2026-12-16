@@ -91,6 +91,7 @@
   },
   "footer": {
     "openInNewTab": "Otvori u novoj kartici",
+    "copyLink": "Kopiraj poveznicu",
     "commandSearch": "Brzo pretraživanje",
     "commandSearchEdit": "Kliknite za uređivanje prečaca",
     "commandSearchTipHeader": "Pretražujte bilo gdje",
@@ -124,6 +125,17 @@
     "table": "Tablica",
     "database": "Baza podataka",
     "databasePage": "Baza podataka"
+  },
+  "copiedResultLink": "Poveznica rezultata kopirana je u međuspremnik",
+  "newTab": {
+    "placeholder": "Otvori u novoj kartici…",
+    "newPage": "Nova stranica",
+    "card": {
+      "badge": "Postavke",
+      "breadcrumb": "Leafen / Stvori novu stranicu",
+      "title": "Stvori novu stranicu",
+      "description": "Stvori novu Leafen stranicu"
+    }
   },
   "moreFiles_one": "i još {{count}}",
   "moreFiles_few": "i još {{count}}",

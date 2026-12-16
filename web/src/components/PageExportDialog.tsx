@@ -24,6 +24,7 @@ import styles from "./PageExportDialog.module.css";
 import { AppSelect } from "@/components/AppSelect";
 import { PageExportPhone } from "./PageExportPhone";
 import { errorField } from "@/lib/errorField";
+import { savesPdfFile } from "@/lib/desktopMenuCommands";
 import { pageExportFailureWords } from "./pageExportFailure";
 
 export type PageExportFormat = "pdf" | "html" | "markdown_csv" | "leafen_archive";
@@ -144,7 +145,8 @@ export function ExportChoiceRows({ choice, update, formats, archiveNote, everyPa
       {everyPage && readable ? toggle("includePrivatePages", t("includePrivatePages")) : null}
       {readable ? toggle("createFolders", t("createFolders"), !everyPage && !choice.includeSubpages) : null}
       {choice.format === "html" ? toggle("includeComments", t("includeComments")) : null}
-      {choice.format === "pdf" ? <p className={styles.note}>{t("pdfNote")}</p> : null}
+      {/* The Mac and Windows apps save the PDF straight to a file, with no print window to explain. */}
+      {choice.format === "pdf" && !savesPdfFile() ? <p className={styles.note}>{t("pdfNote")}</p> : null}
     </>}
   </>;
 }

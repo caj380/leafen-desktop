@@ -27,6 +27,7 @@
     "openIn": "Fungua kwenye",
     "newTab": "Kichupo kipya",
     "openInNewTab": "Fungua kwenye kichupo kipya",
+    "openInNewWindow": "Fungua kwenye dirisha jipya",
     "openInSidePeek": "Fungua kwenye mwonekano wa kando",
     "copyLink": "Nakili kiungo",
     "copyAllLinks": "Nakili viungo vya zote",
@@ -121,10 +122,6 @@
     "nothingToCopy": "Hakuna cha kunakili kwenye ukurasa huu",
     "alreadyDuplicatingPage": "Ukurasa huu tayari unanakiliwa. Nakala itaonekana kwenye upau wa kando ikikamilika.",
     "couldntConvertToTeamspace": "Imeshindikana kuufanya ukurasa kuwa nafasi ya timu"
-  },
-  "leaveKeepsFullAccess": {
-    "message": "Wewe ndiye pekee mwenye ufikiaji kamili wa ukurasa huu. Kabla ya kuuondoka, mpe mtu mwingine ufikiaji kamili au uhamishe kwenye tupio.",
-    "ok": "Sawa"
   },
   "notify": {
     "label": "Nijulishe",
@@ -232,5 +229,9 @@
     "wiki": "Wiki",
     "question": "Uufanye ukurasa huu kuwa nafasi ya timu?",
     "detail": "Ukurasa, kurasa zake ndogo na wanachama wanaoshirikiwa nao huhamia kwenye nafasi mpya ya timu."
+  },
+  "leaveKeepsFullAccess": {
+    "message": "Wewe ndiye pekee mwenye ufikiaji kamili wa ukurasa huu. Kabla ya kuuondoka, mpe mtu mwingine ufikiaji kamili au uhamishe kwenye tupio.",
+    "ok": "Sawa"
   }
 }

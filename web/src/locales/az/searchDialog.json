@@ -91,6 +91,7 @@
   },
   "footer": {
     "openInNewTab": "Yeni tabda aç",
+    "copyLink": "Linki kopyala",
     "commandSearch": "Komanda axtarışı",
     "commandSearchEdit": "Qısayolu redaktə etmək üçün klikləyin",
     "commandSearchTipHeader": "Hər yerdə axtarış",
@@ -124,6 +125,17 @@
     "table": "Cədvəl",
     "database": "Verilənlər bazası",
     "databasePage": "Verilənlər bazası"
+  },
+  "copiedResultLink": "Nəticənin linki mübadilə buferinə kopyalandı",
+  "newTab": {
+    "placeholder": "Yeni tabda aç…",
+    "newPage": "Yeni səhifə",
+    "card": {
+      "badge": "Parametrlər",
+      "breadcrumb": "Leafen / Yeni səhifə yarat",
+      "title": "Yeni səhifə yarat",
+      "description": "Yeni Leafen səhifəsi yarat"
+    }
   },
   "moreFiles_one": "və daha {{count}}",
   "moreFiles_other": "və daha {{count}}"

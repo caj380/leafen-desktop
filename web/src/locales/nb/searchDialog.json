@@ -91,6 +91,7 @@
   },
   "footer": {
     "openInNewTab": "Åpne i en ny fane",
+    "copyLink": "Kopier lenke",
     "commandSearch": "Kommandosøk",
     "commandSearchEdit": "Klikk for å redigere hurtigtasten",
     "commandSearchTipHeader": "Bruk søk hvor som helst",
@@ -124,6 +125,17 @@
     "table": "Tabell",
     "database": "Database",
     "databasePage": "Database"
+  },
+  "copiedResultLink": "Kopierte resultatlenken til utklippstavlen",
+  "newTab": {
+    "placeholder": "Åpne i en ny fane …",
+    "newPage": "Ny side",
+    "card": {
+      "badge": "Innstillinger",
+      "breadcrumb": "Leafen / Opprett ny side",
+      "title": "Opprett en ny side",
+      "description": "Opprett en ny Leafen-side"
+    }
   },
   "moreFiles_one": "og {{count}} til",
   "moreFiles_other": "og {{count}} til"

@@ -2,6 +2,7 @@ import { useTranslation } from "react-i18next";
 import { useSidebarLayout } from "@/components/shell/AppShell";
 import { HamburgerIcon as List, MenuIcon as SidebarPanel } from "@/icons/leafen";
 import { useDocumentUnread } from "@/lib/documentChrome";
+import { inDesktopTab } from "@/lib/desktopTabs";
 import { styles } from "./topBarStyles";
 import { TopBarHistoryArrows } from "./TopBarHistoryArrows";
 import badge from "../CountBadge.module.css";
@@ -17,7 +18,8 @@ import { phoneBarTopRef } from "./TopBarPhoneTitle";
  * draws it in the same place — a page's, a database row opened as its own
  * page, an app's — and it shows while the sidebar is
  * folded or on a phone. A screen outside the frame (a published page, a
- * share or view link) has no sidebar to open. A touch screen wider than a phone's draws the
+ * share or view link) has no sidebar to open. In the desktop app the window's
+ * strip of tabs has it instead (desktop/tab_strip.js). A touch screen wider than a phone's draws the
  * sidebar's own panel mark there with no count, and after it the ← and → of the
  * tab's way back and forward (TopBarHistoryArrows). A page's bar on a phone
  * (`phoneBack`), a database row's page opened as its own page too, has its ‹
@@ -29,7 +31,8 @@ export function TopBarSidebarToggle({ phoneBack = false }: { phoneBack?: boolean
   const { t } = useTranslation("topBar");
   const unread = useDocumentUnread();
   const { frame, phone, touch, sidebarCollapsed, sidebarOpen, toggleSidebarChrome } = useSidebarLayout(true);
-  if (!frame) return null;
+  // In the desktop app the window's strip of tabs has it instead (desktop/tab_strip.js).
+  if (!frame || (inDesktopTab() && !phone)) return null;
   if (phone && phoneBack) return <TopBarPhoneBack />;
   const panel = touch && !phone;
   const label = t(sidebarCollapsed || !sidebarOpen ? "openSidebar" : "closeSidebar");

@@ -11,10 +11,18 @@
       "hide": "Skrýt Leafen",
       "hideOthers": "Skrýt ostatní",
       "showAll": "Zobrazit vše",
-      "quit": "Ukončit"
+      "quitWithoutSavingTabs": "Ukončit bez uložení karet",
+      "quit": "Ukončit",
+      "exitWithoutSavingTabs": "Ukončit bez uložení karet",
+      "exit": "Ukončit"
     },
     "file": {
       "title": "Soubor",
+      "newTab": "Nová karta",
+      "newWindow": "Nové okno",
+      "reopenClosedTab": "Znovu otevřít poslední zavřenou kartu",
+      "closeTab": "Zavřít kartu",
+      "print": "Tisk…",
       "closeWindow": "Zavřít okno"
     },
     "edit": {
@@ -23,6 +31,8 @@
       "redo": "Znovu",
       "cut": "Vyjmout",
       "copy": "Kopírovat",
+      "copyPageLink": "Kopírovat odkaz na aktuální stránku",
+      "copyPageName": "Kopírovat název aktuální stránky",
       "paste": "Vložit",
       "pasteAndMatchStyle": "Vložit a přizpůsobit styl",
       "selectAll": "Vybrat vše",
@@ -32,12 +42,27 @@
     },
     "view": {
       "title": "Zobrazení",
-      "developerTools": "Přepnout nástroje pro vývojáře"
+      "reload": "Znovu načíst",
+      "forceReload": "Vynutit obnovení",
+      "developerTools": "Přepnout nástroje pro vývojáře",
+      "sidebar": "Zobrazit/skrýt postranní panel",
+      "zoomIn": "Přiblížit",
+      "zoomOut": "Oddálit",
+      "actualSize": "Skutečná velikost",
+      "fullScreen": "Přepnout na celou obrazovku"
+    },
+    "history": {
+      "title": "Historie",
+      "back": "Zpět",
+      "forward": "Vpřed"
     },
     "window": {
       "title": "Okno",
       "minimize": "Minimalizovat",
       "zoom": "Přiblížit",
+      "maximize": "Maximalizovat",
+      "previousTab": "Zobrazit předchozí kartu",
+      "nextTab": "Zobrazit další kartu",
       "bringAllToFront": "Přesunout vše do popředí"
     },
     "help": {
@@ -47,7 +72,8 @@
       "showLogsInExplorer": "Zobrazit protokoly v Průzkumníku",
       "openConsole": "Otevřít konzolu",
       "documentation": "Otevřít nápovědu a dokumentaci",
-      "whatsNewMac": "Otevřít novinky v aplikaci Leafen pro macOS"
+      "whatsNewMac": "Otevřít novinky v aplikaci Leafen pro macOS",
+      "whatsNewWindows": "Otevřít Co je nového v aplikaci Leafen pro Windows"
     }
   },
   "update": {
@@ -62,7 +88,6 @@
   },
   "tray": {
     "serving": "Hostovat pracovní prostor",
-    "open": "Otevřít Leafen",
     "toggleCommandSearch": "Přepnout vyhledávání příkazů",
     "changeCommandSearchKey": "Změnit zkratku vyhledávání příkazů",
     "menuBarIcon": "Zobrazit Leafen v řádku nabídek",
@@ -71,12 +96,42 @@
     "openAtLogin": "Otevřít Leafen při přihlášení",
     "quickSearch": "Povolit rychlé vyhledávání",
     "keepInBackground": "Ponechat na pozadí",
-    "showImmediately": "Zobrazit okamžitě"
+    "showImmediately": "Zobrazit okamžitě",
+    "open": "Otevřít Leafen"
+  },
+  "tabs": {
+    "newTab": "Nová karta",
+    "newTabTip": "Nový panel",
+    "back": "Zpět",
+    "forward": "Vpřed",
+    "openSidebar": "Otevřít postranní panel",
+    "closeSidebar": "Zavřít postranní panel",
+    "closeTab": "Zavřít kartu, {{title}}",
+    "untitled": "Karta",
+    "appMenu": "Nabídka aplikace",
+    "inbox": "Doručená pošta",
+    "compose": "Nový",
+    "newPage": "Nová stránka",
+    "untitledGroup": "Skupina bez názvu",
+    "groupHead_one": "{{name}}, {{count}} karta",
+    "groupHead_few": "{{name}}, {{count}} karty",
+    "groupHead_many": "{{name}}, {{count}} karty",
+    "groupHead_other": "{{name}}, {{count}} karet",
+    "expandGroup": "Rozbalit {{name}}",
+    "collapseGroup": "Sbalit {{name}}"
+  },
+  "caption": {
+    "minimize": "Minimalizovat",
+    "maximize": "Maximalizovat",
+    "restore": "Obnovit",
+    "close": "Zavřít"
   },
   "text": {
     "addToDictionary": "Přidat do slovníku",
     "disableSpellCheck": "Vypnout kontrolu pravopisu",
     "enableSpellCheck": "Zapnout kontrolu pravopisu",
+    "openLinkInNewTab": "Otevřít odkaz na nové kartě",
+    "openLinkInNewWindow": "Otevřít odkaz v novém okně",
     "openLinkInBrowser": "Otevřít odkaz v prohlížeči",
     "copyEmail": "Kopírovat e-mailovou adresu",
     "copyLink": "Kopírovat odkaz",

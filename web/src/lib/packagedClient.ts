@@ -13,8 +13,11 @@ import { activeProfileId, LOCAL_PROFILE_ID, profileAddress } from "./profileRegi
 import { followAddressChange } from "./addressChangeFollow";
 import { sendNewWindowsToApp } from "./newWindowRequests";
 import { installDesktopClipboard } from "./desktopClipboard";
+import { installDesktopTextMenu } from "./desktopTextMenu";
+import { startDesktopTabReports } from "./desktopTabs";
 import { checkServerKey } from "./serverKeyPin";
 import { setServerOrigin } from "./serverOrigin";
+import { takeKeptTabSignIn } from "./tabSignIn";
 
 
 const PROFILE_PATH = "/leafen-local/profile";
@@ -172,10 +175,13 @@ export async function startPackagedClient(starting?: () => void, slow?: () => vo
   closeEditsWhenSuspended();
   followThemeOnDevice();
   followLanguageOnDevice();
-  // A computer's app opens the page's new windows and tabs in the browser,
-  // and a Mac page keeps the HTML it copies.
+  // A computer's app opens the page's new windows and tabs by its own rule,
+  // and a window's strip shows this tab as the page tells it; a Mac page
+  // draws its own right-press menu and keeps the HTML it copies.
   if (desktopBackgroundAvailable()) sendNewWindowsToApp();
+  installDesktopTextMenu();
   installDesktopClipboard();
+  startDesktopTabReports();
   // The window can't download; the app saves files onto the device.
   saveDownloadsOnDevice({
     saveFile: (file, name) => saveFileToDevice(file, name),
@@ -185,6 +191,8 @@ export async function startPackagedClient(starting?: () => void, slow?: () => vo
   void packagedCredentials();
   // A computer's app reads WebKit's key for the page's stored keys first.
   if (desktopBackgroundAvailable()) gateWebKitKeySteps();
+  // A tab of the app starts in the sign-in it showed (tabSignIn.ts).
+  await takeKeptTabSignIn();
   const active = activeProfileId();
   if (active !== LOCAL_PROFILE_ID) {
     // What the window kept for its own server is for that server only.

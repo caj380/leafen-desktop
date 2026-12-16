@@ -91,6 +91,7 @@
   },
   "footer": {
     "openInNewTab": "Yangi varaqda ochish",
+    "copyLink": "Havolani nusxalash",
     "commandSearch": "Buyruq qidiruvi",
     "commandSearchEdit": "Tezkor tugmani tahrirlash uchun bosing",
     "commandSearchTipHeader": "Istalgan joyda qidiruv",
@@ -124,6 +125,17 @@
     "table": "Jadval",
     "database": "Ma’lumotlar bazasi",
     "databasePage": "Ma’lumotlar bazasi"
+  },
+  "copiedResultLink": "Natija havolasi buferga nusxalandi",
+  "newTab": {
+    "placeholder": "Yangi varaqda ochish…",
+    "newPage": "Yangi sahifa",
+    "card": {
+      "badge": "Sozlamalar",
+      "breadcrumb": "Leafen / Yangi sahifa yaratish",
+      "title": "Yangi sahifa yaratish",
+      "description": "Yangi Leafen sahifasini yaratish"
+    }
   },
   "moreFiles_one": "yana {{count}} ta",
   "moreFiles_other": "yana {{count}} ta"

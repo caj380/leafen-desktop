@@ -8,6 +8,7 @@ import { ArchivedRowMark } from "./DatabaseArchivedRowsMode";
 import styles from "./CardRowTitle.module.css";
 import { useRowDisplayTitle } from "./untitledRowName";
 import { useCardTitleFit } from "./cardTitleFit";
+import { keepRightPress } from "@/lib/desktopTextMenu";
 import { fieldEnter, imeComposing } from "@/lib/fieldKeyBoundary";
 import { keysLedFocus } from "@/lib/lastPress";
 
@@ -115,7 +116,7 @@ export function CardRowTitle({ row, icon, editingIcon, className, readOnly, inli
   const above = inline ? undefined : "top";
   const tools = writable || onMenu ? <span className={inline ? styles.inlineTools : styles.cardTools}
     data-row-card-tools onClick={event => event.stopPropagation()} onKeyDown={event => { if (!pageChord(event)) event.stopPropagation(); }}
-    onPointerDown={event => event.stopPropagation()} onContextMenu={event => event.stopPropagation()}>
+    onPointerDown={event => event.stopPropagation()} onContextMenu={keepRightPress}>
     {writable && (draft !== null || opensBeside) && onOpenSide ? <button type="button" aria-label={t("openInSidePeek")} title={t("openInSidePeek")} data-row-title-open-side
       onMouseDown={event => event.preventDefault()} onClick={() => { if (draft === null) onOpenSide(); else void finish(draft).finally(onOpenSide); }}>
       <SidePeekIcon size="small" aria-hidden="true" /></button>
@@ -153,7 +154,7 @@ export function CardRowTitle({ row, icon, editingIcon, className, readOnly, inli
           field.setSelectionRange(at, at);
         }} onChange={event => setDraft(event.currentTarget.value)}
         onClick={event => event.stopPropagation()} onPointerDown={event => event.stopPropagation()}
-        onContextMenu={event => event.stopPropagation()} onBlur={event => { if (!holdRef?.current) void finish(event.currentTarget.value); }}
+        onContextMenu={keepRightPress} onBlur={event => { if (!holdRef?.current) void finish(event.currentTarget.value); }}
         onKeyDown={event => {
           event.stopPropagation();
           if (!imeComposing(event) && (fieldEnter(event) || event.key === "Escape")) {

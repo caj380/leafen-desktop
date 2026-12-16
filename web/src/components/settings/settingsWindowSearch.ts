@@ -2,6 +2,7 @@ import { desktopBackgroundAvailable } from "@/lib/desktopBackground";
 import { hasDesktopMenuBar, packagedWindows } from "@/lib/desktopMenuCommands";
 import { pushSettingKeys } from "@/lib/desktopPush";
 import { organizationModule } from "@/lib/organizationModule";
+import { desktopOwnServer } from "@/components/account/AccountOpenInBrowser";
 import { desktopUpdateSwitchShown } from "@/lib/desktopUpdater";
 import { BACKUP_PLACE_FIELDS, BACKUP_PLACE_PATH_STYLE } from "@/lib/backupPlaceFields";
 import { firstRunStepsSkippedNow } from "@/lib/firstRunSteps";
@@ -83,6 +84,7 @@ const SETTINGS_SEARCH_ROWS: Record<SettingsSection, readonly SearchRow[]> = {
     ["recoveryCodesTitle", "recoveryCodesDesc", undefined, ["mfaTitle"]], ["localLockTitle"],
     ["supportSection"], ["accountDeletionTitle", "accountDeletionDesc"], ["devicesSection"], ["addDevice", "addDeviceDesc"], ["agentSignInSetting", "agentSignInSettingDesc"], ["signOutAllDevices", "signOutAllDevicesDesc"], ["accountId"],
     ["preferredName"], ["backupSignInTitle", "backupSignInDesc"], ["passkeysTitle", "passkeysDescription"], ["accountEmail"],
+    ["openInBrowser", "openInBrowserDesc", desktopOwnServer],
   ],
   preferences: [
     ["themeField", "themeDescription"], ["contrastField", "contrastDescription"],

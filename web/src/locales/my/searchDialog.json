@@ -91,6 +91,7 @@
   },
   "footer": {
     "openInNewTab": "တဘ်အသစ်တွင် ဖွင့်ရန်",
+    "copyLink": "လင့်ခ် ကူးယူရန်",
     "commandSearch": "ကွန်မန့်ရှာဖွေမှု",
     "commandSearchEdit": "ဖြတ်လမ်းကို တည်းဖြတ်ရန် နှိပ်ပါ",
     "commandSearchTipHeader": "နေရာတိုင်းတွင် ရှာဖွေပါ",
@@ -124,6 +125,17 @@
     "table": "ဇယား",
     "database": "ဒေတာဘေ့စ်",
     "databasePage": "ဒေတာဘေ့စ်"
+  },
+  "copiedResultLink": "ရလဒ်လင့်ခ်ကို ကလစ်ဘုတ်သို့ ကူးယူပြီးပါပြီ",
+  "newTab": {
+    "placeholder": "တဘ်အသစ်တွင် ဖွင့်ရန်…",
+    "newPage": "စာမျက်နှာအသစ်",
+    "card": {
+      "badge": "ဆက်တင်များ",
+      "breadcrumb": "Leafen / စာမျက်နှာအသစ် ဖန်တီးရန်",
+      "title": "စာမျက်နှာအသစ် ဖန်တီးရန်",
+      "description": "Leafen စာမျက်နှာအသစ် ဖန်တီးရန်"
+    }
   },
   "moreFiles_other": "နောက်ထပ် {{count}} ဖိုင်"
 }

@@ -123,6 +123,9 @@ func registerPendingRestore(pb *pocketbase.PocketBase) {
 				if _, err := renewDataEpoch(event.App, now, dataEpochCauseOf(event.App.DataDir(), applied, waiting)); err != nil {
 					return fmt.Errorf("marking the restored data's new history: %w", err)
 				}
+				// The desktop app's tabs kept on a page the restore took
+				// away open home (pages_gone.go, desktop/window_tabs_restored.go).
+				event.App.Store().Set(dataRestoredAtStartStoreKey, true)
 			}
 			return nil
 		},

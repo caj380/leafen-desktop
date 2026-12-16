@@ -3,6 +3,7 @@ import { useEffect, useMemo, useSyncExternalStore } from "react";
 import { isActiveServerOrigin } from "./serverOrigin";
 import { openPastPaint, openPressedPastPaint } from "./openPastPaint";
 import { forwardFromQuickSearch } from "./quickSearchWindow";
+import { desktopTabPinned, openInNewDesktopTab } from "./desktopTabPage";
 import { holdLeavingPage } from "./pageLeftAfterPaint";
 import { closeWindowsForLink, opensSettingsOver } from "./productWindows";
 import { historyMoveHeld, moveWaitsFor } from "./screenLeaveAsks";
@@ -371,6 +372,13 @@ function navigate(href: string, replace = false, inPress = false) {
   // the app's window in front (quickSearchWindow.ts).
   if (forwardFromQuickSearch(nextPath, routeInfoFromPath(nextUrl.pathname).kind)) return;
 
+  // A pinned tab of the desktop app keeps its page: another one it would go to opens in a new
+  // tab after it, shown; a settings address opens over its page.
+  if (!replace && desktopTabPinned() && leavesPinnedPage(new URL(currentUrl), nextUrl) && !opensSettingsOver(nextPath)) {
+    openInNewDesktopTab(nextPath, true);
+    return;
+  }
+
   // A move to another of the server's screens waits while what it would take down asks first (lib/screenLeaveAsks.ts).
   const waits = !replace && opensSettingsOver(nextPath) ? null : moveWaitsFor(currentPath, nextPath);
   if (waits) {
@@ -410,6 +418,18 @@ function navigate(href: string, replace = false, inPress = false) {
 export function pushRouteClosingWindow(href: string) {
   if (href === "#") return;
   navigate(href, false, true);
+}
+
+/**
+ * Whether going there leaves a pinned tab's page: another kind of screen, or
+ * another page — but not opening a peek, nor its own page again.
+ */
+function leavesPinnedPage(current: URL, next: URL): boolean {
+  const from = routeInfoFromPath(current.pathname), to = routeInfoFromPath(next.pathname);
+  if (from.kind !== to.kind) return true;
+  const id = (route: RouteInfo) => route.kind === "page" ? route.pageId : route.kind === "database" ? route.databaseId : null;
+  if (id(from) === null) return false;
+  return id(from) !== id(to) && !next.searchParams.has("p");
 }
 
 export function pushRoute(href: string) {

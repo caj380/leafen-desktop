@@ -91,6 +91,7 @@
   },
   "footer": {
     "openInNewTab": "በአዲስ ትር ክፈት",
+    "copyLink": "አገናኝ ቅዳ",
     "commandSearch": "የትዕዛዝ ፍለጋ",
     "commandSearchEdit": "አቋራጭን ለማርትዕ ጠቅ ያድርጉ",
     "commandSearchTipHeader": "ፍለጋን በማንኛውም ቦታ ይጠቀሙ",
@@ -124,6 +125,17 @@
     "table": "ሰንጠረዥ",
     "database": "ዳታቤዝ",
     "databasePage": "ዳታቤዝ"
+  },
+  "copiedResultLink": "የውጤት አገናኝ ወደ ቅንጥብ ሰሌዳ ተቀድቷል",
+  "newTab": {
+    "placeholder": "በአዲስ ትር ይክፈቱ…",
+    "newPage": "አዲስ ገጽ",
+    "card": {
+      "badge": "ቅንብሮች",
+      "breadcrumb": "Leafen / አዲስ ገጽ ይፍጠሩ",
+      "title": "አዲስ ገጽ ይፍጠሩ",
+      "description": "አዲስ የLeafen ገጽ ይፍጠሩ"
+    }
   },
   "moreFiles_one": "እና {{count}} ተጨማሪ",
   "moreFiles_other": "እና {{count}} ተጨማሪ"

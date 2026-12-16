@@ -11,10 +11,18 @@
       "hide": "Hide Leafen",
       "hideOthers": "Hide Others",
       "showAll": "Show All",
-      "quit": "Quit"
+      "quitWithoutSavingTabs": "Quit Without Saving Tabs",
+      "quit": "Quit",
+      "exitWithoutSavingTabs": "Exit Without Saving Tabs",
+      "exit": "Exit"
     },
     "file": {
       "title": "File",
+      "newTab": "New Tab",
+      "newWindow": "New Window",
+      "reopenClosedTab": "Reopen Last Closed Tab",
+      "closeTab": "Close Tab",
+      "print": "Print…",
       "closeWindow": "Close Window"
     },
     "edit": {
@@ -23,6 +31,8 @@
       "redo": "Redo",
       "cut": "Cut",
       "copy": "Copy",
+      "copyPageLink": "Copy Link to Current Page",
+      "copyPageName": "Copy Name of Current Page",
       "paste": "Paste",
       "pasteAndMatchStyle": "Paste and Match Style",
       "selectAll": "Select All",
@@ -32,12 +42,27 @@
     },
     "view": {
       "title": "View",
-      "developerTools": "Toggle Developer Tools"
+      "reload": "Reload",
+      "forceReload": "Force Reload",
+      "developerTools": "Toggle Developer Tools",
+      "sidebar": "Show/Hide Sidebar",
+      "zoomIn": "Zoom In",
+      "zoomOut": "Zoom Out",
+      "actualSize": "Actual Size",
+      "fullScreen": "Toggle Full Screen"
+    },
+    "history": {
+      "title": "History",
+      "back": "Back",
+      "forward": "Forward"
     },
     "window": {
       "title": "Window",
       "minimize": "Minimize",
       "zoom": "Zoom",
+      "maximize": "Maximize",
+      "previousTab": "Show Previous Tab",
+      "nextTab": "Show Next Tab",
       "bringAllToFront": "Bring All to Front"
     },
     "help": {
@@ -47,7 +72,8 @@
       "showLogsInExplorer": "Show Logs in Explorer",
       "openConsole": "Open Console",
       "documentation": "Open Help & Documentation",
-      "whatsNewMac": "Open What’s New in Leafen for macOS"
+      "whatsNewMac": "Open What’s New in Leafen for macOS",
+      "whatsNewWindows": "Open What’s New in Leafen for Windows"
     }
   },
   "update": {
@@ -62,7 +88,6 @@
   },
   "tray": {
     "serving": "Serving this workspace",
-    "open": "Open Leafen",
     "toggleCommandSearch": "Toggle Command Search",
     "changeCommandSearchKey": "Change Command Search Shortcut",
     "menuBarIcon": "Show Leafen in menu bar",
@@ -71,12 +96,40 @@
     "openAtLogin": "Open Leafen at Login",
     "quickSearch": "Enable Quick Search",
     "keepInBackground": "Keep in Background",
-    "showImmediately": "Show Immediately"
+    "showImmediately": "Show Immediately",
+    "open": "Open Leafen"
+  },
+  "tabs": {
+    "newTab": "New Tab",
+    "newTabTip": "New tab",
+    "back": "Back",
+    "forward": "Forward",
+    "openSidebar": "Open Sidebar",
+    "closeSidebar": "Close Sidebar",
+    "closeTab": "Close Tab, {{title}}",
+    "untitled": "Tab",
+    "appMenu": "App Menu",
+    "inbox": "Inbox",
+    "compose": "New",
+    "newPage": "New page",
+    "untitledGroup": "Untitled group",
+    "groupHead_one": "{{name}}, {{count}} tab",
+    "groupHead_other": "{{name}}, {{count}} tabs",
+    "expandGroup": "Expand {{name}}",
+    "collapseGroup": "Collapse {{name}}"
+  },
+  "caption": {
+    "minimize": "Minimize",
+    "maximize": "Maximize",
+    "restore": "Restore",
+    "close": "Close"
   },
   "text": {
     "addToDictionary": "Add to dictionary",
     "disableSpellCheck": "Disable spell check",
     "enableSpellCheck": "Enable spell check",
+    "openLinkInNewTab": "Open link in new tab",
+    "openLinkInNewWindow": "Open link in new window",
     "openLinkInBrowser": "Open link in browser",
     "copyEmail": "Copy email address",
     "copyLink": "Copy link",

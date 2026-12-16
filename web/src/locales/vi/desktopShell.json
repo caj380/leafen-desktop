@@ -11,10 +11,18 @@
       "hide": "Ẩn Leafen",
       "hideOthers": "Ẩn các ứng dụng khác",
       "showAll": "Hiển thị tất cả",
-      "quit": "Thoát"
+      "quitWithoutSavingTabs": "Thoát mà không lưu tab",
+      "quit": "Thoát",
+      "exitWithoutSavingTabs": "Thoát mà không lưu tab",
+      "exit": "Thoát"
     },
     "file": {
       "title": "Tệp",
+      "newTab": "Tab mới",
+      "newWindow": "Cửa sổ mới",
+      "reopenClosedTab": "Mở lại tab đã đóng gần nhất",
+      "closeTab": "Đóng tab",
+      "print": "In…",
       "closeWindow": "Đóng cửa sổ"
     },
     "edit": {
@@ -23,6 +31,8 @@
       "redo": "Làm lại",
       "cut": "Cắt",
       "copy": "Sao chép",
+      "copyPageLink": "Sao chép liên kết đến trang hiện tại",
+      "copyPageName": "Sao chép tên của trang hiện tại",
       "paste": "Dán",
       "pasteAndMatchStyle": "Dán và khớp kiểu",
       "selectAll": "Chọn tất cả",
@@ -32,12 +42,27 @@
     },
     "view": {
       "title": "Hiển thị",
-      "developerTools": "Bật/tắt công cụ dành cho nhà phát triển"
+      "reload": "Tải lại",
+      "forceReload": "Buộc tải lại",
+      "developerTools": "Bật/tắt công cụ dành cho nhà phát triển",
+      "sidebar": "Hiện/Ẩn thanh bên",
+      "zoomIn": "Phóng to",
+      "zoomOut": "Thu nhỏ",
+      "actualSize": "Kích thước thực tế",
+      "fullScreen": "Bật/tắt toàn màn hình"
+    },
+    "history": {
+      "title": "Lịch sử",
+      "back": "Quay lại",
+      "forward": "Chuyển tiếp"
     },
     "window": {
       "title": "Cửa sổ",
       "minimize": "Thu nhỏ",
       "zoom": "Thu phóng",
+      "maximize": "Phóng to",
+      "previousTab": "Hiện tab trước",
+      "nextTab": "Hiện tab tiếp theo",
       "bringAllToFront": "Đưa tất cả lên trước"
     },
     "help": {
@@ -47,7 +72,8 @@
       "showLogsInExplorer": "Hiện nhật ký trong Explorer",
       "openConsole": "Mở bảng điều khiển",
       "documentation": "Mở trợ giúp & tài liệu",
-      "whatsNewMac": "Mở Có gì mới trong Leafen cho macOS"
+      "whatsNewMac": "Mở Có gì mới trong Leafen cho macOS",
+      "whatsNewWindows": "Mở Có gì mới trong Leafen cho Windows"
     }
   },
   "update": {
@@ -62,7 +88,6 @@
   },
   "tray": {
     "serving": "Đang phục vụ không gian làm việc này",
-    "open": "Mở Leafen",
     "toggleCommandSearch": "Ẩn/hiện Tìm kiếm lệnh",
     "changeCommandSearchKey": "Thay đổi phím tắt Tìm kiếm lệnh",
     "menuBarIcon": "Hiển thị Leafen trên thanh menu",
@@ -71,12 +96,39 @@
     "openAtLogin": "Mở Leafen khi đăng nhập",
     "quickSearch": "Bật Tìm nhanh",
     "keepInBackground": "Giữ chạy nền",
-    "showImmediately": "Hiển thị ngay"
+    "showImmediately": "Hiển thị ngay",
+    "open": "Mở Leafen"
+  },
+  "tabs": {
+    "newTab": "Tab mới",
+    "newTabTip": "Tab mới",
+    "back": "Quay lại",
+    "forward": "Tiến",
+    "openSidebar": "Mở thanh bên",
+    "closeSidebar": "Đóng thanh bên",
+    "closeTab": "Đóng tab {{title}}",
+    "untitled": "Tab",
+    "appMenu": "Menu ứng dụng",
+    "inbox": "Hộp thư đến",
+    "compose": "Mới",
+    "newPage": "Trang mới",
+    "untitledGroup": "Nhóm chưa có tiêu đề",
+    "groupHead_other": "{{name}}, {{count}} tab",
+    "expandGroup": "Mở rộng {{name}}",
+    "collapseGroup": "Thu gọn {{name}}"
+  },
+  "caption": {
+    "minimize": "Thu nhỏ",
+    "maximize": "Phóng to",
+    "restore": "Khôi phục",
+    "close": "Đóng"
   },
   "text": {
     "addToDictionary": "Thêm vào từ điển",
     "disableSpellCheck": "Tắt kiểm tra chính tả",
     "enableSpellCheck": "Bật kiểm tra chính tả",
+    "openLinkInNewTab": "Mở liên kết trong tab mới",
+    "openLinkInNewWindow": "Mở liên kết trong cửa sổ mới",
     "openLinkInBrowser": "Mở liên kết trong trình duyệt",
     "copyEmail": "Sao chép địa chỉ email",
     "copyLink": "Sao chép liên kết",

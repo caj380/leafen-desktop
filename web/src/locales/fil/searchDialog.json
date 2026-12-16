@@ -91,6 +91,7 @@
   },
   "footer": {
     "openInNewTab": "Buksan sa bagong tab",
+    "copyLink": "Kopyahin ang link",
     "commandSearch": "Paghahanap ng command",
     "commandSearchEdit": "I-click para i-edit ang shortcut",
     "commandSearchTipHeader": "Maghanap kahit saan",
@@ -124,6 +125,17 @@
     "table": "Table",
     "database": "Database",
     "databasePage": "Database"
+  },
+  "copiedResultLink": "Nakopya sa clipboard ang link ng resulta",
+  "newTab": {
+    "placeholder": "Buksan sa bagong tab…",
+    "newPage": "Bagong page",
+    "card": {
+      "badge": "Mga setting",
+      "breadcrumb": "Leafen / Gumawa ng bagong page",
+      "title": "Gumawa ng bagong page",
+      "description": "Gumawa ng bagong page sa Leafen"
+    }
   },
   "moreFiles_one": "at {{count}} pa",
   "moreFiles_other": "at {{count}} pa"

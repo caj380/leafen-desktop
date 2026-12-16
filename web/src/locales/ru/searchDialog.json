@@ -91,6 +91,7 @@
   },
   "footer": {
     "openInNewTab": "Открыть в новой вкладке",
+    "copyLink": "Копировать ссылку",
     "commandSearch": "Быстрый поиск",
     "commandSearchEdit": "Нажмите, чтобы изменить сочетание клавиш",
     "commandSearchTipHeader": "Поиск где угодно",
@@ -124,6 +125,17 @@
     "table": "Таблица",
     "database": "База данных",
     "databasePage": "База данных"
+  },
+  "copiedResultLink": "Ссылка на результат скопирована в буфер обмена",
+  "newTab": {
+    "placeholder": "Открыть в новой вкладке…",
+    "newPage": "Новая страница",
+    "card": {
+      "badge": "Настройки",
+      "breadcrumb": "Leafen / Создать новую страницу",
+      "title": "Создать новую страницу",
+      "description": "Создать новую страницу Leafen"
+    }
   },
   "moreFiles_one": "и ещё {{count}} файл",
   "moreFiles_few": "и ещё {{count}} файла",

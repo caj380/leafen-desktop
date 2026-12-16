@@ -11,10 +11,18 @@
       "hide": "Leafen लपवा",
       "hideOthers": "इतर लपवा",
       "showAll": "सर्व दाखवा",
-      "quit": "बंद करा"
+      "quitWithoutSavingTabs": "टॅब न साठवता बंद करा",
+      "quit": "बंद करा",
+      "exitWithoutSavingTabs": "टॅब न साठवता बाहेर पडा",
+      "exit": "बाहेर पडा"
     },
     "file": {
       "title": "फाइल",
+      "newTab": "नवीन टॅब",
+      "newWindow": "नवीन विंडो",
+      "reopenClosedTab": "शेवटचा बंद केलेला टॅब पुन्हा उघडा",
+      "closeTab": "टॅब बंद करा",
+      "print": "प्रिंट करा…",
       "closeWindow": "विंडो बंद करा"
     },
     "edit": {
@@ -23,6 +31,8 @@
       "redo": "पुन्हा करा",
       "cut": "कट करा",
       "copy": "कॉपी करा",
+      "copyPageLink": "सध्याच्या पृष्ठाची लिंक कॉपी करा",
+      "copyPageName": "सध्याच्या पृष्ठाचे नाव कॉपी करा",
       "paste": "पेस्ट करा",
       "pasteAndMatchStyle": "पेस्ट करा आणि शैली जुळवा",
       "selectAll": "सर्व निवडा",
@@ -32,12 +42,27 @@
     },
     "view": {
       "title": "दृश्य",
-      "developerTools": "विकसक साधने टॉगल करा"
+      "reload": "रीलोड करा",
+      "forceReload": "सक्तीने रीलोड करा",
+      "developerTools": "विकसक साधने टॉगल करा",
+      "sidebar": "साइडबार दाखवा/लपवा",
+      "zoomIn": "झूम इन करा",
+      "zoomOut": "झूम आउट करा",
+      "actualSize": "वास्तविक आकार",
+      "fullScreen": "पूर्ण स्क्रीन टॉगल करा"
+    },
+    "history": {
+      "title": "इतिहास",
+      "back": "मागे",
+      "forward": "पुढे"
     },
     "window": {
       "title": "विंडो",
       "minimize": "मिनिमाइझ करा",
       "zoom": "झूम",
+      "maximize": "मॅक्सिमाइझ करा",
+      "previousTab": "मागील टॅब दाखवा",
+      "nextTab": "पुढील टॅब दाखवा",
       "bringAllToFront": "सर्व समोर आणा"
     },
     "help": {
@@ -47,7 +72,8 @@
       "showLogsInExplorer": "एक्सप्लोररमध्ये लॉग दाखवा",
       "openConsole": "कन्सोल उघडा",
       "documentation": "मदत आणि दस्तऐवजीकरण उघडा",
-      "whatsNewMac": "macOS साठी Leafen मधील नवीन वैशिष्ट्ये उघडा"
+      "whatsNewMac": "macOS साठी Leafen मधील नवीन वैशिष्ट्ये उघडा",
+      "whatsNewWindows": "Windows साठी Leafen मधील नवीन काय आहे ते उघडा"
     }
   },
   "update": {
@@ -62,7 +88,6 @@
   },
   "tray": {
     "serving": "हे वर्कस्पेस सर्व्ह करत आहे",
-    "open": "Leafen उघडा",
     "toggleCommandSearch": "कमांड शोध टॉगल करा",
     "changeCommandSearchKey": "कमांड शोध शॉर्टकट बदला",
     "menuBarIcon": "मेनू बारमध्ये Leafen दाखवा",
@@ -71,12 +96,40 @@
     "openAtLogin": "लॉगिन करताना Leafen उघडा",
     "quickSearch": "जलद शोध सक्षम करा",
     "keepInBackground": "पार्श्वभूमीत ठेवा",
-    "showImmediately": "तत्काळ दाखवा"
+    "showImmediately": "तत्काळ दाखवा",
+    "open": "Leafen उघडा"
+  },
+  "tabs": {
+    "newTab": "नवीन टॅब",
+    "newTabTip": "नवीन टॅब",
+    "back": "मागे",
+    "forward": "पुढे",
+    "openSidebar": "साइडबार उघडा",
+    "closeSidebar": "साइडबार बंद करा",
+    "closeTab": "{{title}} टॅब बंद करा",
+    "untitled": "टॅब",
+    "appMenu": "अॅप मेनू",
+    "inbox": "इनबॉक्स",
+    "compose": "नवीन",
+    "newPage": "नवीन पृष्ठ",
+    "untitledGroup": "शीर्षकहीन गट",
+    "groupHead_one": "{{name}}, {{count}} टॅब",
+    "groupHead_other": "{{name}}, {{count}} टॅब",
+    "expandGroup": "{{name}} विस्तारित करा",
+    "collapseGroup": "{{name}} संकुचित करा"
+  },
+  "caption": {
+    "minimize": "किमान करा",
+    "maximize": "जास्तीत जास्त करा",
+    "restore": "पुनर्संचयित करा",
+    "close": "बंद करा"
   },
   "text": {
     "addToDictionary": "शब्दकोशात जोडा",
     "disableSpellCheck": "स्पेलिंग तपासणी अक्षम करा",
     "enableSpellCheck": "स्पेलिंग तपासणी सक्षम करा",
+    "openLinkInNewTab": "नवीन टॅबमध्ये लिंक उघडा",
+    "openLinkInNewWindow": "नवीन विंडोमध्ये लिंक उघडा",
     "openLinkInBrowser": "ब्राउझरमध्ये लिंक उघडा",
     "copyEmail": "ईमेल पत्ता कॉपी करा",
     "copyLink": "लिंक कॉपी करा",

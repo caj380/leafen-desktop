@@ -11,10 +11,18 @@
       "hide": "លាក់ Leafen",
       "hideOthers": "លាក់ផ្សេងទៀត",
       "showAll": "បង្ហាញទាំងអស់",
-      "quit": "ចាកចេញ"
+      "quitWithoutSavingTabs": "ចាកចេញដោយមិនរក្សាទុកថេប",
+      "quit": "ចាកចេញ",
+      "exitWithoutSavingTabs": "ចេញដោយមិនរក្សាទុកថេប",
+      "exit": "ចេញ"
     },
     "file": {
       "title": "ឯកសារ",
+      "newTab": "ថេបថ្មី",
+      "newWindow": "វិនដូថ្មី",
+      "reopenClosedTab": "បើកឡើងវិញថេបចុងក្រោយដែលបានបិទ",
+      "closeTab": "បិទថេប",
+      "print": "បោះពុម្ព…",
       "closeWindow": "បិទបង្អួច"
     },
     "edit": {
@@ -23,6 +31,8 @@
       "redo": "ធ្វើឡើងវិញ",
       "cut": "កាត់",
       "copy": "ចម្លង",
+      "copyPageLink": "ចម្លងតំណទៅទំព័របច្ចុប្បន្ន",
+      "copyPageName": "ចម្លងឈ្មោះទំព័របច្ចុប្បន្ន",
       "paste": "បិទភ្ជាប់",
       "pasteAndMatchStyle": "បិទភ្ជាប់ និងផ្គូផ្គងរចនាប័ទ្ម",
       "selectAll": "ជ្រើសរើសទាំងអស់",
@@ -32,12 +42,27 @@
     },
     "view": {
       "title": "មើល",
-      "developerTools": "បិទ/បើកឧបករណ៍អភិវឌ្ឍន៍"
+      "reload": "ផ្ទុកឡើងវិញ",
+      "forceReload": "បង្ខំផ្ទុកឡើងវិញ",
+      "developerTools": "បិទ/បើកឧបករណ៍អភិវឌ្ឍន៍",
+      "sidebar": "បង្ហាញ/លាក់របារចំហៀង",
+      "zoomIn": "ពង្រីក",
+      "zoomOut": "បង្រួម",
+      "actualSize": "ទំហំពិត",
+      "fullScreen": "បិទ/បើកអេក្រង់ពេញ"
+    },
+    "history": {
+      "title": "ប្រវត្តិ",
+      "back": "ថយក្រោយ",
+      "forward": "ទៅមុខ"
     },
     "window": {
       "title": "វីនដូ",
       "minimize": "ធ្វើឲ្យតូច",
       "zoom": "ពង្រីក",
+      "maximize": "ពង្រីកធំបំផុត",
+      "previousTab": "បង្ហាញផ្ទាំងមុន",
+      "nextTab": "បង្ហាញផ្ទាំងបន្ទាប់",
       "bringAllToFront": "នាំយកទាំងអស់មកខាងមុខ"
     },
     "help": {
@@ -47,7 +72,8 @@
       "showLogsInExplorer": "បង្ហាញកំណត់ហេតុក្នុង Explorer",
       "openConsole": "បើកកុងសូល",
       "documentation": "បើកជំនួយ និងឯកសារ",
-      "whatsNewMac": "បើកអ្វីថ្មីក្នុង Leafen សម្រាប់ macOS"
+      "whatsNewMac": "បើកអ្វីថ្មីក្នុង Leafen សម្រាប់ macOS",
+      "whatsNewWindows": "បើកអ្វីដែលថ្មីក្នុង Leafen សម្រាប់ Windows"
     }
   },
   "update": {
@@ -62,7 +88,6 @@
   },
   "tray": {
     "serving": "កំពុងបម្រើកន្លែងការងារនេះ",
-    "open": "បើក Leafen",
     "toggleCommandSearch": "បិទបើកការស្វែងរកពាក្យបញ្ជា",
     "changeCommandSearchKey": "ប្តូរផ្លូវកាត់ការស្វែងរកពាក្យបញ្ជា",
     "menuBarIcon": "បង្ហាញ Leafen នៅក្នុងរបារម៉ឺនុយ",
@@ -71,12 +96,39 @@
     "openAtLogin": "បើក Leafen នៅពេលចូលប្រើ",
     "quickSearch": "បើកការស្វែងរករហ័ស",
     "keepInBackground": "រក្សាដំណើរការក្នុងផ្ទៃខាងក្រោយ",
-    "showImmediately": "បង្ហាញភ្លាមៗ"
+    "showImmediately": "បង្ហាញភ្លាមៗ",
+    "open": "បើក Leafen"
+  },
+  "tabs": {
+    "newTab": "ថេបថ្មី",
+    "newTabTip": "ផ្ទាំងថ្មី",
+    "back": "ថយក្រោយ",
+    "forward": "ទៅមុខ",
+    "openSidebar": "បើករបារចំហៀង",
+    "closeSidebar": "បិទរបារចំហៀង",
+    "closeTab": "បិទថេប {{title}}",
+    "untitled": "ថេប",
+    "appMenu": "ម៉ឺនុយកម្មវិធី",
+    "inbox": "ប្រអប់ទទួល",
+    "compose": "ថ្មី",
+    "newPage": "ទំព័រថ្មី",
+    "untitledGroup": "ក្រុមគ្មានឈ្មោះ",
+    "groupHead_other": "{{name}}, {{count}} ថេប",
+    "expandGroup": "ពង្រីក {{name}}",
+    "collapseGroup": "បង្រួម {{name}}"
+  },
+  "caption": {
+    "minimize": "បង្រួម",
+    "maximize": "ពង្រីក",
+    "restore": "ស្តារឡើងវិញ",
+    "close": "បិទ"
   },
   "text": {
     "addToDictionary": "បន្ថែមទៅវចនានុក្រម",
     "disableSpellCheck": "បិទការត្រួតពិនិត្យអក្ខរាវិរុទ្ធ",
     "enableSpellCheck": "បើកការត្រួតពិនិត្យអក្ខរាវិរុទ្ធ",
+    "openLinkInNewTab": "បើកតំណក្នុងផ្ទាំងថ្មី",
+    "openLinkInNewWindow": "បើកតំណក្នុងវីនដូថ្មី",
     "openLinkInBrowser": "បើកតំណក្នុងកម្មវិធីរុករក",
     "copyEmail": "ចម្លងអាសយដ្ឋានអ៊ីមែល",
     "copyLink": "ចម្លងតំណ",

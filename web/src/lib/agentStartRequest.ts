@@ -3,6 +3,7 @@ import { request } from "@/apiTransport";
 import type { Session } from "@/types";
 import { takeSignInMadeElsewhere } from "./authSessionStore";
 import { ownClaim } from "./firstAdministratorStart";
+import { wakeTabsBehind } from "./desktopTabs";
 import { followAcrossTabs, hearTabs, tellTabs } from "./followAcrossTabs";
 
 const LOOK_EVERY = 2000;
@@ -19,6 +20,7 @@ const SET_UP = "server-set-up";
  * (useAgentStartSignIn), as a step passed in one tab passes in the others.
  */
 export function tellSetUp(userId: string): void {
+  wakeTabsBehind();
   tellTabs(SET_UP, { userId });
 }
 

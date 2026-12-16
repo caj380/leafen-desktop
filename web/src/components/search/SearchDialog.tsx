@@ -54,6 +54,14 @@ import { useNativeAutocomplete } from "@/lib/nativeAutocomplete";
 import { useCustomEmojiTitles } from "@/components/page/TitleWithCustomEmoji";
 import { usePageNames } from "@/lib/pageNames";
 import { SEARCH_REQUEST, type SearchRequest } from "@/lib/searchRequest";
+import {
+  holdTypingForNewTab, inDesktopTab, letGoOfTypingForNewTab, openNewPageInNewDesktopTab, pickedForNewTab, setSearchingForNewTab, useSearchingForNewTab,
+} from "@/lib/desktopTabs";
+import { matchesKeyboardShortcut } from "@/lib/keyboardShortcuts";
+import { readPageLinkToCopy } from "@/lib/databasePageLink";
+import { copyPageLink } from "@/components/editor/pageLinkClipboard";
+import { useOptionalProductToast } from "@/lib/productToast";
+import { NEW_PAGE_CHOICE, SearchNewPageCard, SearchNewPageRow } from "./SearchNewTab";
 import { editCommandSearchShortcut, leaveQuickSearch, useHeldWhileAway, useQuickSearchComing, useQuickSearchWindow } from "@/lib/quickSearchWindow";
 import { outOfTrashIn, pagesByIdOf } from "@/lib/pageIndex";
 import { fieldEnter } from "@/lib/fieldKeyBoundary";
@@ -77,6 +85,8 @@ type Props = {
   onOpenPage: (page: Page, newTab: boolean) => void;
   /** Opens the trash searching for what the search found nothing for. */
   onSearchTrash?: (query: string) => void;
+  /** Makes a page without opening it, for a search for a new tab's "새 페이지"; none for those who may not. */
+  onCreatePage?: () => Promise<Page | null>;
 };
 
 /**
@@ -96,12 +106,16 @@ export function SearchDialog({
   onClose,
   onOpenPage,
   onSearchTrash,
+  onCreatePage,
 }: Props) {
   const { t } = useTranslation(["searchDialog", "common"]), pageNames = usePageNames();
   // Each page's edit time as last known, while open (lib/pageEditedHere.ts); the pages it had while the command search window is away (quickSearchWindow.ts).
   const pages = useHeldWhileAway(usePagesWithEditTimes(listedPages, open)), coming = useQuickSearchComing();
   const dialogRef = useRef<HTMLDivElement>(null), inputRef = useRef<HTMLInputElement>(null), resultsRef = useRef<HTMLDivElement>(null);
   const newTabIntent = useRef(false);
+  // The Mac and Windows apps' ⌘T and strip "+" (SearchNewTab.tsx).
+  const forNewTab = useSearchingForNewTab();
+  const toast = useOptionalProductToast();
   const closeRef = useRef<() => void>(() => undefined);
   // A modal layer: Escape closes it once nothing opened over it (a filter's
   // menu) takes the key, as its key again and a press beside it do (searchDismissFocus.ts).
@@ -286,12 +300,14 @@ export function SearchDialog({
     if (leaveQuickSearch(openedResult.current)) return;
     if (!openedResult.current) reportSearch(false);
     openedResult.current = false;
+    setSearchingForNewTab(false);
     onClose();
-    // Its words and filters stay for the next search in its tab a while (searchKeptFilters.ts).
+    // Its words and filters stay for the next search in its tab a while (searchKeptFilters.ts); a search for a new tab (⌘T) starts with none.
+    if (forNewTab) setQuery("");
     setAnswer(null); setReadKey(null);
-    const next = kept.onClose({ filters, contentState });
+    const next = kept.onClose({ filters, contentState }, forNewTab);
     setFilters(next.filters); setContentState(next.contentState);
-  }, [contentState, filters, kept, onClose, reportSearch]));
+  }, [contentState, filters, forNewTab, kept, onClose, reportSearch]));
 
   // The block a result found by its body opens at (workspace_search_block.go),
   // asked once it is chosen or pressed, so that opening it waits for no answer.
@@ -476,15 +492,32 @@ export function SearchDialog({
     void loadMore();
   }, [loadMore, loadingMore, nextCursor, remoteCount]);
 
-  const choices: SearchChoice[] = listedHits.map(hit => ({ key: searchHitKey(hit), label: pageNames.title(hit.page), hit }));
+  const newPageRow = forNewTab && !trimmedQuery && !browsing && Boolean(onCreatePage);
+  // The page the "새 페이지" row makes opens in a new tab in front at the end once it can be read there, its title
+  // taking the caret and what was typed since the press, as every page made for a new tab (openNewPageInNewDesktopTab).
+  function createInNewTab() {
+    if (!onCreatePage) return;
+    close(); holdTypingForNewTab();
+    void onCreatePage().then((page) => { if (page) openNewPageInNewDesktopTab(page.id); else letGoOfTypingForNewTab(); }, letGoOfTypingForNewTab);
+  }
+  const choices: SearchChoice[] = [
+    ...(newPageRow ? [{ key: NEW_PAGE_CHOICE, label: t("searchDialog:newTab.newPage"), create: true as const }] : []),
+    ...listedHits.map(hit => ({ key: searchHitKey(hit), label: pageNames.title(hit.page), hit })),
+  ];
   function choose(choice: SearchChoice) {
-    const newTab = newTabIntent.current;
+    // A search for a new tab (the desktop app's ⌘T) opens what it finds in one, in front at the end.
+    const newTab = newTabIntent.current || forNewTab;
     newTabIntent.current = false;
-    if (choice.hit) openHit(choice.hit, newTab);
+    if (choice.create) createInNewTab();
+    else if (choice.hit) {
+      if (forNewTab) pickedForNewTab();
+      openHit(choice.hit, newTab);
+    }
   }
   const picker = useNativeAutocomplete({ items: choices, query, onQuery: setQuery, inputRef, listRef: resultsRef, popoverRef: dialogRef, label: t("searchDialog:quickFind"), open, commitTab: false,
     keyOf: choice => choice.key, textOf: choice => choice.label, onPick: choose, wrap: "stop", onEnterNone: enterBeforeResults, highlightFirst: !phone });
   const focusedHit = choices.find(choice => choice.key === picker.activeKey)?.hit ?? null;
+  const newPageFocused = newPageRow && picker.activeKey === NEW_PAGE_CHOICE;
   // A chosen result found by its body has its block asked once the keys rest on it, as its highlights are.
   const focusedAtBlock = focusedHit && opensAtBlock(focusedHit, trimmedQuery) ? focusedHit : null;
   useEffect(() => {
@@ -510,7 +543,7 @@ export function SearchDialog({
   // While a search reads with nothing to hold, the preview's card is gray.
   const previewLoading = searching && Boolean(trimmedQuery) && listedHits.length === 0;
   // The preview stands from the window's first frame, its rows the frame after: the window keeps its width.
-  const showHighlights = highlightsShown && (!listShown || listedHits.length > 0 || previewLoading);
+  const showHighlights = highlightsShown && (!listShown || listedHits.length > 0 || newPageRow || previewLoading);
   return (
     <div className={styles.overlay} style={{ zIndex }} data-search-overlay>
       <Backdrop className={`${styles.backdrop} ${phoneStyles.shade} ${wideStyles.shade}`} onClick={dismiss} />
@@ -534,6 +567,14 @@ export function SearchDialog({
             const choice = choices.find(choice => choice.key === picker.activeKey);
             if (choice) { event.preventDefault(); event.stopPropagation(); choose(choice); }
           }
+          // The app's ⌘L copies the chosen result's link ("클립보드에 결과 링크 복사됨").
+          if (inDesktopTab() && focusedHit && matchesKeyboardShortcut("copyPageLink", event.nativeEvent)) {
+            event.preventDefault();
+            event.stopPropagation();
+            // A full-page database's names its view, as its preview's "링크 복사" (databasePageLink.ts).
+            void readPageLinkToCopy(session, focusedHit.page).then((link) => copyPageLink(link, focusedHit.page.id, pageNames.title(focusedHit.page)))
+              .then((ok) => { if (ok) toast?.notify(t("searchDialog:copiedResultLink"), "success"); });
+          }
         }}
         data-highlights={highlightsShown ? "shown" : undefined}>
         <div id={titleId} className={styles.srOnly}>{t("searchDialog:quickFind")}</div>{phone ? <SearchPhoneTitle /> : null}
@@ -541,7 +582,7 @@ export function SearchDialog({
           <div className={`${phoneStyles.field} ${wideStyles.field}`} data-search-field>
           <Search size="wide" aria-hidden="true" />
           <input {...picker.inputProps} ref={inputRef}
-            placeholder={scope.everywhere ? t("searchDialog:scope.placeholder")
+            placeholder={forNewTab ? t("searchDialog:newTab.placeholder") : scope.everywhere ? t("searchDialog:scope.placeholder")
               : t("searchDialog:searchPlaceholder", { workspace: workspace.name })} />
           <SearchPhoneFieldEnd phone={phone} query={query} inputRef={inputRef} onClear={() => setQuery("")} session={session} workspace={workspace} filters={filters} onFilters={changeFilters} />
           <SearchScopeButton scope={scope} /><button type="button" className={styles.highlightToggle} aria-pressed={highlightsShown} data-search-highlights-toggle
@@ -587,14 +628,15 @@ export function SearchDialog({
             close();
             onSearchTrash(value);
           } : undefined}
+          before={newPageRow ? <SearchNewPageRow state={picker.state} /> : undefined}
           phone={phone} cards={wide}
         />
-        {showHighlights ? (
+        {showHighlights && newPageFocused ? <SearchNewPageCard /> : showHighlights ? (
           <SearchHighlightPanel hit={focusedHit} loading={previewLoading} onOpen={(hit) => openHit(hit, false)} pagesById={pagesById} emojiTitles={emojiTitles}
             query={trimmedQuery} results={Boolean(trimmedQuery) || browsing} session={session} workspaceId={focusedHit?.page.workspaceId ?? workspace.id} />
         ) : null}
         </div>
-        <SearchFooter keepFilters={kept.keep} onKeepFilters={kept.setKeep}
+        <SearchFooter keepFilters={kept.keep} onKeepFilters={kept.setKeep} copyLink={inDesktopTab()}
           onEditShortcut={() => { close(); editCommandSearchShortcut(); }} />
       </div>
     </div>

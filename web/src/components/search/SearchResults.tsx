@@ -101,8 +101,8 @@ export function HighlightedText({ text, query, strong = false, starts, forms }: 
   );
 }
 
-/** A row of the results: a found page. */
-export type SearchChoice = { key: string; label: string; hit?: SearchHit };
+/** A row of the results: a found page, or a search for a new tab's "새 페이지" (SearchNewTab). */
+export type SearchChoice = { key: string; label: string; hit?: SearchHit; create?: true };
 
 type Props = {
   actors: ReadonlyMap<string, WorkspaceSearchActor>;
@@ -137,6 +137,8 @@ type Props = {
   onLoadMore: () => void;
   /** Searches the trash for what found nothing. */
   onSearchTrash?: (query: string) => void;
+  /** Rows over the results: a search for a new tab's "새 페이지". */
+  before?: ReactNode;
   /** A phone draws each row as a card (SearchDialog.module.css). */
   phone?: boolean;
   /** A wider touch screen's rows are cards too, keeping the window's lines under their names (searchWideSheet.ts). */
@@ -165,6 +167,7 @@ export function SearchResults({
   sectionAction,
   onLoadMore,
   onSearchTrash,
+  before,
   phone = false,
   cards = false,
 }: Props) {
@@ -200,6 +203,7 @@ export function SearchResults({
     <div className={styles.listbox}>
       <div {...listBoxProps} className={styles.results} ref={resultsRef}
         onScroll={(event) => { listBoxProps.onScroll?.(event); readOnNearEnd(event.currentTarget); }}>
+        {before}
         {rowsComing ? null : <>
         {/* The section holding the sort stays as its head counts the results again: its open menu stays with it. */}
         {sections.map((section, sectionIndex) => (
@@ -314,7 +318,7 @@ export function SearchResults({
 
         {/* No earlier searches stand under the visited pages: the last words are kept in
             the field instead. */}
-        {hits.length === 0 && !continuation && (
+        {hits.length === 0 && !continuation && !before && (
           // While a search reads with nothing to hold, its gray rows.
           searching ? <SearchSkeletonRows label={t("searchDialog:searchingPageContent")} /> : !trimmedQuery ? (
             <div className={styles.empty} role="status">{t("searchDialog:noPagesFound")}</div>

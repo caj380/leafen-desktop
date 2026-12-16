@@ -91,6 +91,7 @@
   },
   "footer": {
     "openInNewTab": "Άνοιγμα σε νέα καρτέλα",
+    "copyLink": "Αντιγραφή συνδέσμου",
     "commandSearch": "Αναζήτηση εντολών",
     "commandSearchEdit": "Κάντε κλικ για επεξεργασία της συντόμευσης",
     "commandSearchTipHeader": "Αναζήτηση από οπουδήποτε",
@@ -124,6 +125,17 @@
     "table": "Πίνακας",
     "database": "Βάση δεδομένων",
     "databasePage": "Βάση δεδομένων"
+  },
+  "copiedResultLink": "Ο σύνδεσμος του αποτελέσματος αντιγράφηκε στο πρόχειρο",
+  "newTab": {
+    "placeholder": "Άνοιγμα σε νέα καρτέλα…",
+    "newPage": "Νέα σελίδα",
+    "card": {
+      "badge": "Ρυθμίσεις",
+      "breadcrumb": "Leafen / Δημιουργία νέας σελίδας",
+      "title": "Δημιουργία νέας σελίδας",
+      "description": "Δημιουργία νέας σελίδας Leafen"
+    }
   },
   "moreFiles_one": "και {{count}} ακόμη",
   "moreFiles_other": "και {{count}} ακόμη"

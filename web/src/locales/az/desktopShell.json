@@ -11,10 +11,18 @@
       "hide": "Leafen-i gizlət",
       "hideOthers": "Digərlərini gizlət",
       "showAll": "Hamısını göstər",
-      "quit": "Çıx"
+      "quitWithoutSavingTabs": "Tabları yadda saxlamadan çıx",
+      "quit": "Çıx",
+      "exitWithoutSavingTabs": "Tabları yadda saxlamadan çıxış",
+      "exit": "Çıxış"
     },
     "file": {
       "title": "Fayl",
+      "newTab": "Yeni tab",
+      "newWindow": "Yeni pəncərə",
+      "reopenClosedTab": "Son bağlanmış tabı yenidən aç",
+      "closeTab": "Tabı bağla",
+      "print": "Çap et…",
       "closeWindow": "Pəncərəni bağla"
     },
     "edit": {
@@ -23,6 +31,8 @@
       "redo": "Təkrarla",
       "cut": "Kəs",
       "copy": "Kopyala",
+      "copyPageLink": "Cari səhifənin linkini kopyala",
+      "copyPageName": "Cari səhifənin adını kopyala",
       "paste": "Yapışdır",
       "pasteAndMatchStyle": "Yapışdır və üslubu uyğunlaşdır",
       "selectAll": "Hamısını seç",
@@ -32,12 +42,27 @@
     },
     "view": {
       "title": "Görünüş",
-      "developerTools": "Tərtibatçı alətlərini aç/bağla"
+      "reload": "Yenidən yüklə",
+      "forceReload": "Məcburi yenidən yüklə",
+      "developerTools": "Tərtibatçı alətlərini aç/bağla",
+      "sidebar": "Yan paneli göstər/gizlət",
+      "zoomIn": "Yaxınlaşdır",
+      "zoomOut": "Uzaqlaşdır",
+      "actualSize": "Faktiki ölçü",
+      "fullScreen": "Tam ekranı aç/bağla"
+    },
+    "history": {
+      "title": "Tarixçə",
+      "back": "Geri",
+      "forward": "İrəli"
     },
     "window": {
       "title": "Pəncərə",
       "minimize": "Kiçilt",
       "zoom": "Ölçünü dəyiş",
+      "maximize": "Böyüt",
+      "previousTab": "Əvvəlki tabı göstər",
+      "nextTab": "Növbəti tabı göstər",
       "bringAllToFront": "Hamısını önə gətir"
     },
     "help": {
@@ -47,7 +72,8 @@
       "showLogsInExplorer": "Jurnalları Explorer-də göstər",
       "openConsole": "Konsolu aç",
       "documentation": "Kömək və sənədləri aç",
-      "whatsNewMac": "macOS üçün Leafen yeniliklərini aç"
+      "whatsNewMac": "macOS üçün Leafen yeniliklərini aç",
+      "whatsNewWindows": "Windows üçün Leafen yeniliklərini aç"
     }
   },
   "update": {
@@ -62,7 +88,6 @@
   },
   "tray": {
     "serving": "Bu iş sahəsi təqdim edilir",
-    "open": "Leafen-i aç",
     "toggleCommandSearch": "Əmr axtarışını dəyişdir",
     "changeCommandSearchKey": "Əmr axtarışı qısayolunu dəyişdir",
     "menuBarIcon": "Leafen-i menyu çubuğunda göstər",
@@ -71,12 +96,40 @@
     "openAtLogin": "Girişdə Leafen-i aç",
     "quickSearch": "Sürətli axtarışı aç",
     "keepInBackground": "Arxa planda saxla",
-    "showImmediately": "Dərhal göstər"
+    "showImmediately": "Dərhal göstər",
+    "open": "Leafen-i aç"
+  },
+  "tabs": {
+    "newTab": "Yeni tab",
+    "newTabTip": "Yeni tab",
+    "back": "Geri",
+    "forward": "İrəli",
+    "openSidebar": "Yan paneli aç",
+    "closeSidebar": "Yan paneli bağla",
+    "closeTab": "{{title}} tabını bağla",
+    "untitled": "Tab",
+    "appMenu": "Tətbiq menyusu",
+    "inbox": "Gələnlər",
+    "compose": "Yeni",
+    "newPage": "Yeni səhifə",
+    "untitledGroup": "Adsız qrup",
+    "groupHead_one": "{{name}}, {{count}} tab",
+    "groupHead_other": "{{name}}, {{count}} tab",
+    "expandGroup": "{{name}} genişləndir",
+    "collapseGroup": "{{name}} daralt"
+  },
+  "caption": {
+    "minimize": "Kiçilt",
+    "maximize": "Böyüt",
+    "restore": "Bərpa et",
+    "close": "Bağla"
   },
   "text": {
     "addToDictionary": "Lüğətə əlavə et",
     "disableSpellCheck": "Orfoqrafiya yoxlamasını deaktivləşdir",
     "enableSpellCheck": "Orfoqrafiya yoxlamasını aktivləşdir",
+    "openLinkInNewTab": "Linki yeni tabda aç",
+    "openLinkInNewWindow": "Linki yeni pəncərədə aç",
     "openLinkInBrowser": "Linki brauzerdə aç",
     "copyEmail": "E-poçt ünvanını kopyala",
     "copyLink": "Linki kopyala",

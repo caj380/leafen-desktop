@@ -91,6 +91,7 @@
   },
   "footer": {
     "openInNewTab": "Fungua kwenye kichupo kipya",
+    "copyLink": "Nakili kiungo",
     "commandSearch": "Utafutaji wa amri",
     "commandSearchEdit": "Bofya ili kuhariri njia ya mkato",
     "commandSearchTipHeader": "Tumia utafutaji popote",
@@ -124,6 +125,17 @@
     "table": "Jedwali",
     "database": "Hifadhidata",
     "databasePage": "Hifadhidata"
+  },
+  "copiedResultLink": "Kiungo cha matokeo kimenakiliwa kwenye ubao wa kunakili",
+  "newTab": {
+    "placeholder": "Fungua kwenye kichupo kipya…",
+    "newPage": "Ukurasa mpya",
+    "card": {
+      "badge": "Mipangilio",
+      "breadcrumb": "Leafen / Unda ukurasa mpya",
+      "title": "Unda ukurasa mpya",
+      "description": "Unda ukurasa mpya wa Leafen"
+    }
   },
   "moreFiles_one": "na {{count}} zaidi",
   "moreFiles_other": "na {{count}} zaidi"

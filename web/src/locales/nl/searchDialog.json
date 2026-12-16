@@ -91,6 +91,7 @@
   },
   "footer": {
     "openInNewTab": "Open in een nieuw tabblad",
+    "copyLink": "Link kopiëren",
     "commandSearch": "Zoekopdrachten",
     "commandSearchEdit": "Klik om snelkoppeling te bewerken",
     "commandSearchTipHeader": "Overal zoeken",
@@ -124,6 +125,17 @@
     "table": "Tabel",
     "database": "Database",
     "databasePage": "Database"
+  },
+  "copiedResultLink": "Resultaatlink naar klembord gekopieerd",
+  "newTab": {
+    "placeholder": "Openen in een nieuw tabblad",
+    "newPage": "Nieuwe pagina",
+    "card": {
+      "badge": "Instellingen",
+      "breadcrumb": "Leafen/Nieuwe pagina maken",
+      "title": "Nieuwe pagina maken",
+      "description": "Een nieuwe Leafen-pagina maken"
+    }
   },
   "moreFiles_one": "en nog {{count}} meer",
   "moreFiles_other": "en nog {{count}} meer"

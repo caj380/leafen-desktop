@@ -91,6 +91,7 @@
   },
   "footer": {
     "openInNewTab": "కొత్త ట్యాబ్‌లో తెరవండి",
+    "copyLink": "లింక్‌ను కాపీ చేయండి",
     "commandSearch": "కమాండ్ శోధన",
     "commandSearchEdit": "షార్ట్కట్ను సవరించడానికి క్లిక్ చేయండి",
     "commandSearchTipHeader": "ఎక్కడైనా శోధనను ఉపయోగించండి",
@@ -124,6 +125,17 @@
     "table": "టేబుల్",
     "database": "డేటాబేస్",
     "databasePage": "డేటాబేస్"
+  },
+  "copiedResultLink": "ఫలిత లింక్ క్లిప్బోర్డ్కు కాపీ చేయబడింది",
+  "newTab": {
+    "placeholder": "కొత్త ట్యాబ్లో తెరవండి…",
+    "newPage": "కొత్త పేజీ",
+    "card": {
+      "badge": "సెట్టింగ్లు",
+      "breadcrumb": "Leafen / కొత్త పేజీ సృష్టించండి",
+      "title": "కొత్త పేజీని సృష్టించండి",
+      "description": "కొత్త Leafen పేజీని సృష్టించండి"
+    }
   },
   "moreFiles_one": "మరియు మరో {{count}}",
   "moreFiles_other": "మరియు {{count}} మరిన్ని"

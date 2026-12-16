@@ -1,5 +1,5 @@
 import { type KeyboardEvent as ReactKeyboardEvent, type RefObject, useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
-import { enterBeingPressed, goOnToWhatWasPressed, keptFocusWhenPressed, keyCameLast, openerOf } from "./lastPress";
+import { enterBeingPressed, goOnToWhatWasPressed, keptFocusWhenPressed, keyCameLast, notePressOutsidePage, openerOf } from "./lastPress";
 import { pressOnOpener, usePopupOpener } from "./openerPress";
 import { useOverlay } from "react-aria";
 import { afterNextPaint } from "./afterPress";
@@ -288,6 +288,21 @@ function closeHostsOutside(layer: Layer | null, target: Element | null) {
     const shade = host.outsidePress() ? null : host.modalOwned().find(isBackdrop);
     if (shade) window.requestAnimationFrame(() => shade.click()); at = host;
   }
+}
+/**
+ * A press outside the page, on the Mac and Windows apps' strip of tabs over it (desktopTabPage.ts): the top menu, list,
+ * picker or card closes as at a press on nothing of the page — its own close or its shade — and the menus it stands
+ * beside with it, as Notion's page menus close at a press on its tab bar's buttons and tabs (its Windows app, seen
+ * 2026-12-03: "⋯", "신규" and the history menu); a window, a side peek, a panel and the text's toolbar stay.
+ */
+export function pressOutsidePage() {
+  notePressOutsidePage();
+  const top = escapeLayer();
+  if (!top || top.modal || top.followsText() || top.surface()) return;
+  pressedAt = { x: -1, y: -1 };
+  const shade = top.outsidePress() ? null : top.modalOwned().find(isBackdrop);
+  shade?.click();
+  closeHostsOutside(top, document.documentElement);
 }
 // Native ownership picks the top layer and lets a child take a key first.
 // React Aria owns Escape dispatch and outside pointer lifetime; its public

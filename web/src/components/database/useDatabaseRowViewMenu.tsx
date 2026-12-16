@@ -1,7 +1,7 @@
 import { Fragment, useContext, useEffect, useState, type ReactNode } from "react";
 import { useTranslation } from "react-i18next";
 import {
-  ArchiveIcon, BulletedListIcon, CardLayoutIcon, ClockIcon, CommentIcon, ComposeIcon, Copy, Download, EyeIcon, FullPagePeekIcon, LinkIcon, LockIcon, OpenInNew,
+  ArchiveIcon, BulletedListIcon, CardLayoutIcon, ClockIcon, CommentIcon, ComposeIcon, Copy, Download, EyeIcon, FullPagePeekIcon, LinkIcon, LockIcon, NewWindowIcon, OpenInNew,
   Pencil as SuggestIcon, PresentIcon, SidePeekIcon, SmileIcon, Star, StarFilled, SuggestEditIcon, Trash, UnlockIcon, Upload,
 } from "@/icons/leafen";
 import { matchesKeyboardShortcut } from "@/lib/keyboardShortcuts";
@@ -57,7 +57,7 @@ export type DatabaseRowMenuLines = {
  */
 export function useDatabaseRowViewMenu({
   query, busy, readOnly, archived, favorite, lines, lock, suggesting, moveTargets, searchMoveTargets,
-  onFavorite, onOpenMode, onCopyLink, copyLinkLabel, onDuplicate, onMove, onPreviewMove, onOpenMove, onImport, onExport, onHistory,
+  onFavorite, onOpenMode, onOpenWindow, onCopyLink, copyLinkLabel, onDuplicate, onMove, onPreviewMove, onOpenMove, onImport, onExport, onHistory,
   onArchive, onTrash, onClose, moveTip,
 }: {
   query: string;
@@ -72,6 +72,8 @@ export function useDatabaseRowViewMenu({
   searchMoveTargets?: DatabaseRowMoveTargetSearch;
   onFavorite?: (favorite: boolean) => Promise<void>;
   onOpenMode?: (mode: DatabaseRowMenuOpenMode) => void;
+  /** A computer's app's "새 창에서 열기": the row's page in a new window of its own. */
+  onOpenWindow?: () => void;
   onCopyLink: () => Promise<void>;
   copyLinkLabel?: string;
   onDuplicate?: () => Promise<void>;
@@ -139,6 +141,8 @@ export function useDatabaseRowViewMenu({
   const opens = onOpenMode ? [
     item("new-tab", t("rowMenu:actions.openInNewTab"), <OpenInNew size="regular" aria-hidden="true" />, later(() => onOpenMode("new_tab")),
       { hint: menuKeyHint("⌘⇧↵"), data: { "data-row-open-in": "new_tab" } }),
+    pageItem && onOpenWindow ? item("new-window", t("rowMenu:actions.openInNewWindow"), <NewWindowIcon size="regular" aria-hidden="true" />,
+      later(onOpenWindow), { data: { "data-row-open-in": "new_window" } }) : null,
     item("side", t("rowMenu:actions.openInSidePeek"), <SidePeekIcon size="regular" aria-hidden="true" />, later(() => onOpenMode("side")),
       { hint: menuKeyHint("⌥Click"), data: { "data-row-open-in": "side" } }),
   ] : [];

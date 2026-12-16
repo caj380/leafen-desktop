@@ -11,10 +11,18 @@
       "hide": "Nascondi Leafen",
       "hideOthers": "Nascondi altri",
       "showAll": "Mostra tutto",
-      "quit": "Esci"
+      "quitWithoutSavingTabs": "Esci senza salvare le schede",
+      "quit": "Esci",
+      "exitWithoutSavingTabs": "Esci senza salvare le schede",
+      "exit": "Esci"
     },
     "file": {
       "title": "File",
+      "newTab": "Nuova scheda",
+      "newWindow": "Nuova finestra",
+      "reopenClosedTab": "Riapri ultima scheda chiusa",
+      "closeTab": "Chiudi scheda",
+      "print": "Stampa…",
       "closeWindow": "Chiudi finestra"
     },
     "edit": {
@@ -23,6 +31,8 @@
       "redo": "Ripeti",
       "cut": "Taglia",
       "copy": "Copia",
+      "copyPageLink": "Copia link alla pagina corrente",
+      "copyPageName": "Copia nome della pagina corrente",
       "paste": "Incolla",
       "pasteAndMatchStyle": "Incolla e adatta lo stile",
       "selectAll": "Seleziona tutto",
@@ -32,12 +42,27 @@
     },
     "view": {
       "title": "Vista",
-      "developerTools": "Attiva/disattiva gli strumenti per sviluppatori"
+      "reload": "Ricarica",
+      "forceReload": "Ricarica forzatamente",
+      "developerTools": "Attiva/disattiva gli strumenti per sviluppatori",
+      "sidebar": "Mostra/Nascondi barra laterale",
+      "zoomIn": "Ingrandisci",
+      "zoomOut": "Riduci",
+      "actualSize": "Dimensioni reali",
+      "fullScreen": "Attiva/disattiva schermo intero"
+    },
+    "history": {
+      "title": "Cronologia",
+      "back": "Indietro",
+      "forward": "Inoltra"
     },
     "window": {
       "title": "Finestra",
       "minimize": "Riduci",
       "zoom": "Zoom",
+      "maximize": "Massimizza",
+      "previousTab": "Mostra scheda precedente",
+      "nextTab": "Mostra scheda successiva",
       "bringAllToFront": "Porta tutto in primo piano"
     },
     "help": {
@@ -47,7 +72,8 @@
       "showLogsInExplorer": "Mostra i log in Explorer",
       "openConsole": "Apri Console",
       "documentation": "Apri guida e documentazione",
-      "whatsNewMac": "Apri le novità di Leafen per macOS"
+      "whatsNewMac": "Apri le novità di Leafen per macOS",
+      "whatsNewWindows": "Apri le novità di Leafen per Windows"
     }
   },
   "update": {
@@ -62,7 +88,6 @@
   },
   "tray": {
     "serving": "Spazio di lavoro attivo",
-    "open": "Apri Leafen",
     "toggleCommandSearch": "Attiva/disattiva ricerca comandi",
     "changeCommandSearchKey": "Cambia scorciatoia ricerca comandi",
     "menuBarIcon": "Mostra Leafen nella barra dei menu",
@@ -71,12 +96,41 @@
     "openAtLogin": "Apri Leafen all'accesso",
     "quickSearch": "Attiva ricerca rapida",
     "keepInBackground": "Mantieni in background",
-    "showImmediately": "Mostra subito"
+    "showImmediately": "Mostra subito",
+    "open": "Apri Leafen"
+  },
+  "tabs": {
+    "newTab": "Nuova scheda",
+    "newTabTip": "Nuova scheda",
+    "back": "Indietro",
+    "forward": "Avanti",
+    "openSidebar": "Apri barra laterale",
+    "closeSidebar": "Chiudi barra laterale",
+    "closeTab": "Chiudi scheda, {{title}}",
+    "untitled": "Scheda",
+    "appMenu": "Menu dell'app",
+    "inbox": "Posta in arrivo",
+    "compose": "Nuovo",
+    "newPage": "Nuova pagina",
+    "untitledGroup": "Gruppo senza titolo",
+    "groupHead_one": "{{name}}, {{count}} scheda",
+    "groupHead_many": "{{name}}, {{count}} schede",
+    "groupHead_other": "{{name}}, {{count}} schede",
+    "expandGroup": "Espandi {{name}}",
+    "collapseGroup": "Riduci {{name}}"
+  },
+  "caption": {
+    "minimize": "Riduci a icona",
+    "maximize": "Ingrandisci",
+    "restore": "Ripristina",
+    "close": "Chiudi"
   },
   "text": {
     "addToDictionary": "Aggiungi al dizionario",
     "disableSpellCheck": "Disattiva controllo ortografico",
     "enableSpellCheck": "Attiva controllo ortografico",
+    "openLinkInNewTab": "Apri link in una nuova scheda",
+    "openLinkInNewWindow": "Apri link in una nuova finestra",
     "openLinkInBrowser": "Apri link nel browser",
     "copyEmail": "Copia indirizzo e-mail",
     "copyLink": "Copia link",

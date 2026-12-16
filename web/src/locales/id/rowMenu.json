@@ -27,6 +27,7 @@
     "openIn": "Buka di",
     "newTab": "Tab baru",
     "openInNewTab": "Buka di tab baru",
+    "openInNewWindow": "Buka di jendela baru",
     "openInSidePeek": "Buka di side peek",
     "copyLink": "Salin tautan",
     "copyAllLinks": "Salin tautan ke semuanya",
@@ -120,10 +121,6 @@
     "nothingToCopy": "Tidak ada yang bisa disalin di halaman ini",
     "alreadyDuplicatingPage": "Halaman ini sedang diduplikasi. Salinannya akan muncul di bilah sisi setelah selesai.",
     "couldntConvertToTeamspace": "Tidak dapat menjadikan halaman ini ruang tim"
-  },
-  "leaveKeepsFullAccess": {
-    "message": "Anda satu-satunya yang memiliki akses penuh ke halaman ini. Beri orang lain akses penuh sebelum Anda meninggalkannya, atau pindahkan halaman ini ke Tempat Sampah.",
-    "ok": "OKE"
   },
   "notify": {
     "label": "Beri saya notifikasi",
@@ -230,5 +227,9 @@
     "wiki": "Wiki",
     "question": "Jadikan halaman ini ruang tim?",
     "detail": "Halaman ini, subhalaman, dan anggota yang dibagikan halaman ini akan dipindahkan ke ruang tim baru."
+  },
+  "leaveKeepsFullAccess": {
+    "message": "Anda satu-satunya yang memiliki akses penuh ke halaman ini. Beri orang lain akses penuh sebelum Anda meninggalkannya, atau pindahkan halaman ini ke Tempat Sampah.",
+    "ok": "OKE"
   }
 }

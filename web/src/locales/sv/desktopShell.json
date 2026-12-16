@@ -11,10 +11,18 @@
       "hide": "Dölj Leafen",
       "hideOthers": "Dölj övriga",
       "showAll": "Visa alla",
-      "quit": "Avsluta"
+      "quitWithoutSavingTabs": "Avsluta utan att spara flikar",
+      "quit": "Avsluta",
+      "exitWithoutSavingTabs": "Stäng utan att spara flikar",
+      "exit": "Stäng"
     },
     "file": {
       "title": "Fil",
+      "newTab": "Ny flik",
+      "newWindow": "Nytt fönster",
+      "reopenClosedTab": "Öppna senast stängda flik igen",
+      "closeTab": "Stäng flik",
+      "print": "Skriv ut…",
       "closeWindow": "Stäng fönster"
     },
     "edit": {
@@ -23,6 +31,8 @@
       "redo": "Gör om",
       "cut": "Klipp",
       "copy": "Kopiera",
+      "copyPageLink": "Kopiera länk till aktuell sida",
+      "copyPageName": "Kopiera namnet på aktuell sida",
       "paste": "Klistra in",
       "pasteAndMatchStyle": "Klistra in och matcha stil",
       "selectAll": "Markera allt",
@@ -32,12 +42,27 @@
     },
     "view": {
       "title": "Visa",
-      "developerTools": "Växla utvecklarverktyg"
+      "reload": "Läs in igen",
+      "forceReload": "Tvinga omläsning",
+      "developerTools": "Växla utvecklarverktyg",
+      "sidebar": "Visa/dölj sidofält",
+      "zoomIn": "Zooma in",
+      "zoomOut": "Zooma ut",
+      "actualSize": "Faktisk storlek",
+      "fullScreen": "Växla helskärm"
+    },
+    "history": {
+      "title": "Historik",
+      "back": "Tillbaka",
+      "forward": "Nästa"
     },
     "window": {
       "title": "Fönster",
       "minimize": "Minimera",
       "zoom": "Zooma",
+      "maximize": "Maximera",
+      "previousTab": "Visa föregående flik",
+      "nextTab": "Visa nästa flik",
       "bringAllToFront": "Lägg alla fönster överst"
     },
     "help": {
@@ -47,7 +72,8 @@
       "showLogsInExplorer": "Visa loggar i Utforskaren",
       "openConsole": "Öppna Konsol",
       "documentation": "Öppna hjälp och dokumentation",
-      "whatsNewMac": "Öppna nyheter i Leafen för macOS"
+      "whatsNewMac": "Öppna nyheter i Leafen för macOS",
+      "whatsNewWindows": "Öppna nyheter i Leafen för Windows"
     }
   },
   "update": {
@@ -62,7 +88,6 @@
   },
   "tray": {
     "serving": "Visar den här arbetsytan",
-    "open": "Öppna Leafen",
     "toggleCommandSearch": "Växla kommandosökning",
     "changeCommandSearchKey": "Ändra snabbkommando för kommandosökning",
     "menuBarIcon": "Visa Leafen i menyfältet",
@@ -71,12 +96,40 @@
     "openAtLogin": "Öppna Leafen vid inloggning",
     "quickSearch": "Aktivera snabbsökning",
     "keepInBackground": "Behåll i bakgrunden",
-    "showImmediately": "Visa omedelbart"
+    "showImmediately": "Visa omedelbart",
+    "open": "Öppna Leafen"
+  },
+  "tabs": {
+    "newTab": "Ny flik",
+    "newTabTip": "Ny flik",
+    "back": "Tillbaka",
+    "forward": "Framåt",
+    "openSidebar": "Öppna sidofältet",
+    "closeSidebar": "Stäng sidofältet",
+    "closeTab": "Stäng fliken {{title}}",
+    "untitled": "Flik",
+    "appMenu": "Appmeny",
+    "inbox": "Inkorg",
+    "compose": "Ny",
+    "newPage": "Ny sida",
+    "untitledGroup": "Namnlös grupp",
+    "groupHead_one": "{{name}}, {{count}} flik",
+    "groupHead_other": "{{name}}, {{count}} flikar",
+    "expandGroup": "Expandera {{name}}",
+    "collapseGroup": "Dölj {{name}}"
+  },
+  "caption": {
+    "minimize": "Minimera",
+    "maximize": "Maximera",
+    "restore": "Återställ",
+    "close": "Stäng"
   },
   "text": {
     "addToDictionary": "Lägg till i ordlista",
     "disableSpellCheck": "Inaktivera stavningskontroll",
     "enableSpellCheck": "Aktivera stavningskontroll",
+    "openLinkInNewTab": "Öppna länken i en ny flik",
+    "openLinkInNewWindow": "Öppna länken i ett nytt fönster",
     "openLinkInBrowser": "Öppna länk i webbläsaren",
     "copyEmail": "Kopiera e-postadress",
     "copyLink": "Kopiera länk",

@@ -91,6 +91,7 @@
   },
   "footer": {
     "openInNewTab": "புதிய தாவலில் திற",
+    "copyLink": "இணைப்பை நகலெடு",
     "commandSearch": "கட்டளைத் தேடல்",
     "commandSearchEdit": "குறுக்குவழியைத் திருத்த கிளிக் செய்யவும்",
     "commandSearchTipHeader": "எங்கும் தேடல்",
@@ -124,6 +125,17 @@
     "table": "அட்டவணை",
     "database": "தரவுத்தளம்",
     "databasePage": "தரவுத்தளம்"
+  },
+  "copiedResultLink": "முடிவு இணைப்பு கிளிப்போர்டுக்கு நகலெடுக்கப்பட்டது",
+  "newTab": {
+    "placeholder": "புதிய தாவலில் திற…",
+    "newPage": "புதிய பக்கம்",
+    "card": {
+      "badge": "அமைப்புகள்",
+      "breadcrumb": "Leafen / புதிய பக்கம் உருவாக்கு",
+      "title": "புதிய பக்கம் உருவாக்கு",
+      "description": "புதிய Leafen பக்கத்தை உருவாக்கு"
+    }
   },
   "moreFiles_one": "மேலும் {{count}}",
   "moreFiles_other": "மேலும் {{count}}"

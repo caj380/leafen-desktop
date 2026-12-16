@@ -11,10 +11,18 @@
       "hide": "Leafen ausblenden",
       "hideOthers": "Andere ausblenden",
       "showAll": "Alle einblenden",
-      "quit": "Beenden"
+      "quitWithoutSavingTabs": "Beenden, ohne Tabs zu speichern",
+      "quit": "Beenden",
+      "exitWithoutSavingTabs": "Beenden, ohne Tabs zu speichern",
+      "exit": "Beenden"
     },
     "file": {
       "title": "Datei",
+      "newTab": "Neuer Tab",
+      "newWindow": "Neues Fenster",
+      "reopenClosedTab": "Zuletzt geschlossenen Tab wieder öffnen",
+      "closeTab": "Tab schließen",
+      "print": "Drucken …",
       "closeWindow": "Fenster schließen"
     },
     "edit": {
@@ -23,6 +31,8 @@
       "redo": "Wiederholen",
       "cut": "Ausschneiden",
       "copy": "Kopieren",
+      "copyPageLink": "Link zur aktuellen Seite kopieren",
+      "copyPageName": "Namen der aktuellen Seite kopieren",
       "paste": "Einfügen",
       "pasteAndMatchStyle": "Einfügen und Stil anpassen",
       "selectAll": "Alles auswählen",
@@ -32,12 +42,27 @@
     },
     "view": {
       "title": "Ansicht",
-      "developerTools": "Entwicklertools ein-/ausblenden"
+      "reload": "Neu laden",
+      "forceReload": "Neu laden erzwingen",
+      "developerTools": "Entwicklertools ein-/ausblenden",
+      "sidebar": "Seitenleiste ein-/ausblenden",
+      "zoomIn": "Vergrößern",
+      "zoomOut": "Verkleinern",
+      "actualSize": "Tatsächliche Größe",
+      "fullScreen": "Vollbild ein/aus"
+    },
+    "history": {
+      "title": "Verlauf",
+      "back": "Zurück",
+      "forward": "Weiter"
     },
     "window": {
       "title": "Fenster",
       "minimize": "Minimieren",
       "zoom": "Zoomen",
+      "maximize": "Maximieren",
+      "previousTab": "Vorherigen Tab anzeigen",
+      "nextTab": "Nächsten Tab anzeigen",
       "bringAllToFront": "Alle nach vorne bringen"
     },
     "help": {
@@ -47,7 +72,8 @@
       "showLogsInExplorer": "Protokolle im Explorer anzeigen",
       "openConsole": "Konsole öffnen",
       "documentation": "Hilfe und Dokumentation öffnen",
-      "whatsNewMac": "Neuigkeiten in Leafen für macOS öffnen"
+      "whatsNewMac": "Neuigkeiten in Leafen für macOS öffnen",
+      "whatsNewWindows": "Neuigkeiten in Leafen für Windows öffnen"
     }
   },
   "update": {
@@ -62,7 +88,6 @@
   },
   "tray": {
     "serving": "Workspace wird bereitgestellt",
-    "open": "Leafen öffnen",
     "toggleCommandSearch": "Direktsuche umschalten",
     "changeCommandSearchKey": "Tastaturkürzel für die Direktsuche ändern",
     "menuBarIcon": "Leafen in der Menüleiste anzeigen",
@@ -71,12 +96,40 @@
     "openAtLogin": "Leafen bei Anmeldung öffnen",
     "quickSearch": "Schnellsuche aktivieren",
     "keepInBackground": "Im Hintergrund bleiben",
-    "showImmediately": "Sofort anzeigen"
+    "showImmediately": "Sofort anzeigen",
+    "open": "Leafen öffnen"
+  },
+  "tabs": {
+    "newTab": "Neuer Tab",
+    "newTabTip": "Neuer Tab",
+    "back": "Zurück",
+    "forward": "Vorwärts",
+    "openSidebar": "Seitenleiste öffnen",
+    "closeSidebar": "Seitenleiste schließen",
+    "closeTab": "Tab „{{title}}“ schließen",
+    "untitled": "Tab",
+    "appMenu": "App-Menü",
+    "inbox": "Posteingang",
+    "compose": "Neu",
+    "newPage": "Neue Seite",
+    "untitledGroup": "Unbenannte Gruppe",
+    "groupHead_one": "{{name}}, {{count}} Tab",
+    "groupHead_other": "{{name}}, {{count}} Tabs",
+    "expandGroup": "{{name}} erweitern",
+    "collapseGroup": "{{name}} minimieren"
+  },
+  "caption": {
+    "minimize": "Minimieren",
+    "maximize": "Maximieren",
+    "restore": "Wiederherstellen",
+    "close": "Schließen"
   },
   "text": {
     "addToDictionary": "Zum Wörterbuch hinzufügen",
     "disableSpellCheck": "Rechtschreibprüfung deaktivieren",
     "enableSpellCheck": "Rechtschreibprüfung aktivieren",
+    "openLinkInNewTab": "Link in neuem Tab öffnen",
+    "openLinkInNewWindow": "Link in neuem Fenster öffnen",
     "openLinkInBrowser": "Link im Browser öffnen",
     "copyEmail": "E-Mail-Adresse kopieren",
     "copyLink": "Link kopieren",

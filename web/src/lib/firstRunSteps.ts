@@ -1,5 +1,6 @@
 import { request } from "@/apiTransport";
 import type { Session } from "@/types";
+import { wakeTabsBehind } from "./desktopTabs";
 import { desktopFirstRun } from "./desktopFirstRun";
 import { errorField } from "./errorField";
 import { WAITING_BEHIND_MS, followAcrossTabs, hearTabs, tellTabs } from "./followAcrossTabs";
@@ -85,9 +86,10 @@ function keep(session: Session, answer: FirstRunState): FirstRunState {
 }
 
 // A written answer is newer than any read still out: what asks next reads
-// anew.
+// anew. The tabs behind follow it awake (wakeTabsBehind).
 function wrote(session: Session, answer: FirstRunState) {
   writes += 1;
+  wakeTabsBehind();
   reading = null;
   return keep(session, answer);
 }

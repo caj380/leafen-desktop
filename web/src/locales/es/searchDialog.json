@@ -91,6 +91,7 @@
   },
   "footer": {
     "openInNewTab": "Abrir en una pestaña nueva",
+    "copyLink": "Copiar enlace",
     "commandSearch": "Atajo de búsqueda",
     "commandSearchEdit": "Haz clic para editar el atajo",
     "commandSearchTipHeader": "Usa la búsqueda en cualquier lugar",
@@ -124,6 +125,17 @@
     "table": "Tabla",
     "database": "Base de datos",
     "databasePage": "Base de datos"
+  },
+  "copiedResultLink": "El enlace del resultado se copió al portapapeles",
+  "newTab": {
+    "placeholder": "Abrir en una nueva pestaña…",
+    "newPage": "Nueva página",
+    "card": {
+      "badge": "Configuración",
+      "breadcrumb": "Leafen / Crear nueva página",
+      "title": "Crear página nueva",
+      "description": "Crea una nueva página de Leafen"
+    }
   },
   "moreFiles_one": "y {{count}} más",
   "moreFiles_many": "y {{count}} más",

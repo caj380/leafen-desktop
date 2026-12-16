@@ -313,6 +313,14 @@ export function enterBeingPressed(): KeyboardEvent | null {
   return keyDown && keyDown.eventPhase !== Event.NONE && fieldEnter(keyDown) ? keyDown : null;
 }
 
+/** A press outside the page, on the Mac and Windows apps' strip over it (overlayLayer's pressOutsidePage): the last
+ *  thing done is a press on nothing of the page, so what it closes gives the focus back as after a press, unringed. */
+export function notePressOutsidePage() {
+  goingOn = null; keyLast = false; keyPressed = null; keysLead = false; keysLedToPress = false;
+  pressTarget = null; pressed = null; finger = false;
+  markKeyFocus(null);
+}
+
 /** Runs an Escape the page presses for Android's back (deviceBack.ts) as no key of the person's: what led before it —
  *  mostly a finger's tap — still leads, so what it closes gives the focus back as after that, unringed. */
 export function pressNotAsKey(press: () => void) {

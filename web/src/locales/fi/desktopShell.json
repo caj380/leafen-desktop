@@ -11,10 +11,18 @@
       "hide": "Kätke Leafen",
       "hideOthers": "Kätke muut",
       "showAll": "Näytä kaikki",
-      "quit": "Lopeta"
+      "quitWithoutSavingTabs": "Lopeta tallentamatta välilehtiä",
+      "quit": "Lopeta",
+      "exitWithoutSavingTabs": "Poistu tallentamatta välilehtiä",
+      "exit": "Poistu"
     },
     "file": {
       "title": "Tiedosto",
+      "newTab": "Uusi välilehti",
+      "newWindow": "Uusi ikkuna",
+      "reopenClosedTab": "Avaa uudelleen viimeksi suljettu välilehti",
+      "closeTab": "Sulje välilehti",
+      "print": "Tulosta…",
       "closeWindow": "Sulje ikkuna"
     },
     "edit": {
@@ -23,6 +31,8 @@
       "redo": "Toista",
       "cut": "Leikkaa",
       "copy": "Kopioi",
+      "copyPageLink": "Kopioi nykyisen sivun linkki",
+      "copyPageName": "Kopioi nykyisen sivun nimi",
       "paste": "Liitä",
       "pasteAndMatchStyle": "Liitä ja sovita tyyli",
       "selectAll": "Valitse kaikki",
@@ -32,12 +42,27 @@
     },
     "view": {
       "title": "Näytä",
-      "developerTools": "Näytä/piilota kehittäjätyökalut"
+      "reload": "Lataa uudelleen",
+      "forceReload": "Pakota uudelleenlataus",
+      "developerTools": "Näytä/piilota kehittäjätyökalut",
+      "sidebar": "Näytä/piilota sivuvalikko",
+      "zoomIn": "Zoomaa sisään",
+      "zoomOut": "Zoomaa ulos",
+      "actualSize": "Todellinen koko",
+      "fullScreen": "Koko näyttö päälle/pois"
+    },
+    "history": {
+      "title": "Historia",
+      "back": "Takaisin",
+      "forward": "Eteenpäin"
     },
     "window": {
       "title": "Ikkuna",
       "minimize": "Pienennä",
       "zoom": "Zoomaa",
+      "maximize": "Suurenna",
+      "previousTab": "Näytä edellinen välilehti",
+      "nextTab": "Näytä seuraava välilehti",
       "bringAllToFront": "Tuo kaikki eteen"
     },
     "help": {
@@ -47,7 +72,8 @@
       "showLogsInExplorer": "Näytä lokit Resurssienhallinnassa",
       "openConsole": "Avaa konsoli",
       "documentation": "Avaa ohje ja dokumentaatio",
-      "whatsNewMac": "Avaa Leafenin uudet ominaisuudet macOS:lle"
+      "whatsNewMac": "Avaa Leafenin uudet ominaisuudet macOS:lle",
+      "whatsNewWindows": "Avaa Leafenin uudet ominaisuudet Windowsille"
     }
   },
   "update": {
@@ -62,7 +88,6 @@
   },
   "tray": {
     "serving": "Palvellaan tätä työtilaa",
-    "open": "Avaa Leafen",
     "toggleCommandSearch": "Vaihda komentohaun tila",
     "changeCommandSearchKey": "Vaihda komentohaun pikanäppäin",
     "menuBarIcon": "Näytä Leafen valikkopalkissa",
@@ -71,12 +96,40 @@
     "openAtLogin": "Avaa Leafen kirjautuessasi",
     "quickSearch": "Ota pikahaku käyttöön",
     "keepInBackground": "Pidä taustalla",
-    "showImmediately": "Näytä heti"
+    "showImmediately": "Näytä heti",
+    "open": "Avaa Leafen"
+  },
+  "tabs": {
+    "newTab": "Uusi välilehti",
+    "newTabTip": "Uusi välilehti",
+    "back": "Takaisin",
+    "forward": "Eteenpäin",
+    "openSidebar": "Avaa sivuvalikko",
+    "closeSidebar": "Sulje sivuvalikko",
+    "closeTab": "Sulje välilehti, {{title}}",
+    "untitled": "Välilehti",
+    "appMenu": "Sovellusvalikko",
+    "inbox": "Postilaatikko",
+    "compose": "Uusi",
+    "newPage": "Uusi sivu",
+    "untitledGroup": "Nimetön ryhmä",
+    "groupHead_one": "{{name}}, {{count}} välilehti",
+    "groupHead_other": "{{name}}, {{count}} välilehteä",
+    "expandGroup": "Laajenna {{name}}",
+    "collapseGroup": "Tiivistä {{name}}"
+  },
+  "caption": {
+    "minimize": "Pienennä",
+    "maximize": "Suurenna",
+    "restore": "Palauta",
+    "close": "Sulje"
   },
   "text": {
     "addToDictionary": "Lisää sanakirjaan",
     "disableSpellCheck": "Poista oikeinkirjoituksen tarkistus käytöstä",
     "enableSpellCheck": "Ota oikeinkirjoituksen tarkistus käyttöön",
+    "openLinkInNewTab": "Avaa linkki uudessa välilehdessä",
+    "openLinkInNewWindow": "Avaa linkki uudessa ikkunassa",
     "openLinkInBrowser": "Avaa linkki selaimessa",
     "copyEmail": "Kopioi sähköpostiosoite",
     "copyLink": "Kopioi linkki",

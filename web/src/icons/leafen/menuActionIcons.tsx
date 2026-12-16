@@ -141,6 +141,20 @@ export const LinkIcon = (p: LeafenIconProps) => smallMark(p.pixels ?? ICON_SIZES
     </IconSvg>
   );
 
+/**
+ * "새 창에서 열기": a window whose bar is solid, three dots open in it at the
+ * start, as the desktop app's page menus draw a browser window (on the 20
+ * grid, 15.25 by 11.75 with a 1.25 frame, the bar 3.4 deep).
+ */
+export const NewWindowIcon = (p: LeafenIconProps) => (
+  <IconSvg {...p} viewBox="0 0 20 20" glyph="new-window" stroke="none">
+    <path fill="currentColor" fillRule="evenodd" d={"M4.5 4.125h11a2.125 2.125 0 0 1 2.125 2.125v7.5a2.125 2.125 0 0 1-2.125 2.125h-11"
+      + "a2.125 2.125 0 0 1-2.125-2.125v-7.5A2.125 2.125 0 0 1 4.5 4.125ZM3.625 7.5v6.25c0 .483.392.875.875.875h11"
+      + "a.875.875 0 0 0 .875-.875V7.5ZM4.008 5.81a.625.625 0 1 0 1.25 0 .625.625 0 1 0-1.25 0Zm2 0a.625.625 0 1 0 1.25 0"
+      + " .625.625 0 1 0-1.25 0Zm2 0a.625.625 0 1 0 1.25 0 .625.625 0 1 0-1.25 0Z"} />
+  </IconSvg>
+);
+
 /** A button's "효과 클릭": a hand whose raised finger taps, arcs over its tip. */
 export const ClickEffectIcon = (p: LeafenIconProps) => <PhosphorIconSvg {...p} icon={PhosphorHandTap} />;
 

@@ -1,5 +1,3 @@
-import { desktopBackgroundAvailable } from "./desktopBackground";
-import { isQuickSearchWindow } from "./quickSearchWindow";
 import { routeInfoFromPath, type RouteInfo } from "./router";
 
 // The places of the pages the window is asked to show — a link the app was
@@ -9,14 +7,14 @@ const BROWSER_PLACES: ReadonlySet<RouteInfo["kind"]> = new Set(["page", "databas
   "people", "settings", "account", "server", "apps", "app", "developers"]);
 
 /**
- * Whether this page is a Mac or Windows app window's, which shows the app's
- * service chooser (components/serviceChooser) in place of the pages: the
- * window runs the server, its first setup and that screen, and pages open
- * in the browser. The command search's window keeps its search, and a
- * phone's app its pages.
+ * Whether this page is an app window's that shows the app's service chooser
+ * (components/serviceChooser) in place of the pages, opening them in the
+ * browser. None does: the Mac and Windows apps show the pages in their own
+ * windows, in tabs (lib/desktopTabs.ts, desktop/window_tabs.go), as the
+ * command search's window keeps its search and a phone's app its pages.
  */
 export function desktopLandingHere(): boolean {
-  return desktopBackgroundAvailable() && !isQuickSearchWindow();
+  return false;
 }
 
 function addressOf(path: string): URL | null {

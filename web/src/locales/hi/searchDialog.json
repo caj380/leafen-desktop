@@ -91,6 +91,7 @@
   },
   "footer": {
     "openInNewTab": "नए टैब में खोलें",
+    "copyLink": "लिंक कॉपी करें",
     "commandSearch": "कमांड खोज",
     "commandSearchEdit": "शॉर्टकट संपादित करने के लिए क्लिक करें",
     "commandSearchTipHeader": "कहीं भी खोजें",
@@ -124,6 +125,17 @@
     "table": "टेबल",
     "database": "डेटाबेस",
     "databasePage": "डेटाबेस"
+  },
+  "copiedResultLink": "परिणाम का लिंक क्लिपबोर्ड पर कॉपी किया गया",
+  "newTab": {
+    "placeholder": "नए टैब में खोलें…",
+    "newPage": "नया पेज",
+    "card": {
+      "badge": "सेटिंग्स",
+      "breadcrumb": "Leafen / नया पेज बनाएँ",
+      "title": "नया पेज बनाएँ",
+      "description": "नया Leafen पेज बनाएँ"
+    }
   },
   "moreFiles_one": "और {{count}} अन्य",
   "moreFiles_other": "और {{count}} अन्य"

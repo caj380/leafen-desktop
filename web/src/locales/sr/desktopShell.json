@@ -11,10 +11,18 @@
       "hide": "Сакриј Leafen",
       "hideOthers": "Сакриј остале",
       "showAll": "Прикажи све",
-      "quit": "Изађи"
+      "quitWithoutSavingTabs": "Изађи без чувања картица",
+      "quit": "Изађи",
+      "exitWithoutSavingTabs": "Изађи без чувања картица",
+      "exit": "Изађи"
     },
     "file": {
       "title": "Датотека",
+      "newTab": "Нова картица",
+      "newWindow": "Нови прозор",
+      "reopenClosedTab": "Поново отвори последњу затворену картицу",
+      "closeTab": "Затвори картицу",
+      "print": "Штампај…",
       "closeWindow": "Затвори прозор"
     },
     "edit": {
@@ -23,6 +31,8 @@
       "redo": "Понови",
       "cut": "Исеци",
       "copy": "Копирај",
+      "copyPageLink": "Копирај везу до тренутне странице",
+      "copyPageName": "Копирај назив тренутне странице",
       "paste": "Налепи",
       "pasteAndMatchStyle": "Налепи и усклади стил",
       "selectAll": "Изабери све",
@@ -32,12 +42,27 @@
     },
     "view": {
       "title": "Приказ",
-      "developerTools": "Прикажи алатке за програмере"
+      "reload": "Освежи",
+      "forceReload": "Принудно освежавање",
+      "developerTools": "Прикажи алатке за програмере",
+      "sidebar": "Прикажи/сакриј бочну траку",
+      "zoomIn": "Увећај",
+      "zoomOut": "Умањи",
+      "actualSize": "Стварна величина",
+      "fullScreen": "Укључи/искључи цео екран"
+    },
+    "history": {
+      "title": "Историја",
+      "back": "Назад",
+      "forward": "Напред"
     },
     "window": {
       "title": "Прозор",
       "minimize": "Минимизуј",
       "zoom": "Увећај",
+      "maximize": "Максимизуј",
+      "previousTab": "Прикажи претходну картицу",
+      "nextTab": "Прикажи следећу картицу",
       "bringAllToFront": "Доведи све у први план"
     },
     "help": {
@@ -47,7 +72,8 @@
       "showLogsInExplorer": "Прикажи евиденције у програму Експлорер",
       "openConsole": "Отвори конзолу",
       "documentation": "Отвори помоћ и документацију",
-      "whatsNewMac": "Отвори шта је ново у програму Leafen за macOS"
+      "whatsNewMac": "Отвори шта је ново у програму Leafen за macOS",
+      "whatsNewWindows": "Отвори шта је ново у Leafen-у за Windows"
     }
   },
   "update": {
@@ -62,7 +88,6 @@
   },
   "tray": {
     "serving": "Сервирање радног простора",
-    "open": "Отвори Leafen",
     "toggleCommandSearch": "Пребаци претрагу команди",
     "changeCommandSearchKey": "Промени пречицу за претрагу команди",
     "menuBarIcon": "Прикажи Leafen на траци менија",
@@ -71,12 +96,41 @@
     "openAtLogin": "Отвори Leafen при пријави",
     "quickSearch": "Омогући брзу претрагу",
     "keepInBackground": "Задржи у позадини",
-    "showImmediately": "Прикажи одмах"
+    "showImmediately": "Прикажи одмах",
+    "open": "Отвори Leafen"
+  },
+  "tabs": {
+    "newTab": "Нова картица",
+    "newTabTip": "Нови таб",
+    "back": "Назад",
+    "forward": "Напред",
+    "openSidebar": "Отвори бочну траку",
+    "closeSidebar": "Затвори бочну траку",
+    "closeTab": "Затвори картицу, {{title}}",
+    "untitled": "Картица",
+    "appMenu": "Мени апликације",
+    "inbox": "Пријемно сандуче",
+    "compose": "Ново",
+    "newPage": "Нова страница",
+    "untitledGroup": "Група без назива",
+    "groupHead_one": "{{name}}, {{count}} картица",
+    "groupHead_few": "{{name}}, {{count}} картице",
+    "groupHead_other": "{{name}}, {{count}} картица",
+    "expandGroup": "Прошири {{name}}",
+    "collapseGroup": "Скупи {{name}}"
+  },
+  "caption": {
+    "minimize": "Минимизирај",
+    "maximize": "Максимизирај",
+    "restore": "Врати",
+    "close": "Затвори"
   },
   "text": {
     "addToDictionary": "Додај у речник",
     "disableSpellCheck": "Искључи проверу правописа",
     "enableSpellCheck": "Укључи проверу правописа",
+    "openLinkInNewTab": "Отвори везу у новом табу",
+    "openLinkInNewWindow": "Отвори везу у новом прозору",
     "openLinkInBrowser": "Отвори везу у прегледачу",
     "copyEmail": "Копирај адресу е-поште",
     "copyLink": "Копирај везу",

@@ -91,6 +91,7 @@
   },
   "footer": {
     "openInNewTab": "Open in new tab",
+    "copyLink": "Copy link",
     "commandSearch": "Command Search",
     "commandSearchEdit": "Click to edit shortcut",
     "commandSearchTipHeader": "Use search anywhere",
@@ -124,6 +125,17 @@
     "table": "Table",
     "database": "Database",
     "databasePage": "Database"
+  },
+  "copiedResultLink": "Copied result link to clipboard",
+  "newTab": {
+    "placeholder": "Open in new tab…",
+    "newPage": "New page",
+    "card": {
+      "badge": "Settings",
+      "breadcrumb": "Leafen / Create new page",
+      "title": "Create a new page",
+      "description": "Create a new Leafen page"
+    }
   },
   "moreFiles_one": "and {{count}} more",
   "moreFiles_other": "and {{count}} more"
